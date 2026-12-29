@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentHub · Routing under a deadline</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{--ink:#102d36;--green:#007964;--muted:#45616a;--rule:#cbd8d5;margin:0;background:#f6f7f3;color:var(--ink);font:16px/1.53 "Segoe UI",Arial,sans-serif}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+main,header,footer{width:min(1176px,92%);margin:auto}header,nav,.row,.bar header{display:flex;align-items:center;justify-content:space-between}header{min-height:73px;gap:20px}nav{gap:26px;font-size:14px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.brand{font-size:20px;font-weight:750;letter-spacing:-.6px;display:flex;align-items:center;gap:10px}.icon{height:28px;width:28px;display:inline-grid;gap:3px;grid-template-columns:1fr 1fr;transform:rotate(-9deg)}.icon i{border-radius:4px;background:var(--green)}.icon i:nth-child(2){background:#d77749}.icon i:nth-child(3){background:#49958b}.icon i:last-child{background:var(--ink)}
+.hero{background:#0e3039;color:#fff;padding:42px 46px;border-radius:22px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.tag,.mono{font:600 12px/1.4 Consolas,"Courier New",monospace;letter-spacing:1.35px;text-transform:uppercase}.hero .tag{color:#86e9c8}h1,h2,h3,p,figure{margin:0}h1,h2{font-weight:640;letter-spacing:-.042em;line-height:1.08}h1{font-size:clamp(38px,4.3vw,60px);margin:20px 0}h2{font-size:clamp(29px,3.1vw,42px);max-width:790px;margin:11px 0 17px}h3{font-size:20px;line-height:1.3;letter-spacing:-.02em;margin-bottom:10px}p{color:var(--muted);max-width:75ch}p+p{margin-top:12px}.hero p{color:#cbe1e3;max-width:43ch}.hero strong{color:white}.scenario{padding:23px 25px 18px;background:#18434d;border-radius:13px}.scenario label{font-weight:600;font-size:14px}.scenario select{font:inherit;font-size:14px;background:#fff;color:var(--ink);padding:8px 9px;border:none;border-radius:6px;width:min(63%,225px)}.bar{margin:14px 0}.bar header{width:100%;min-height:24px;font-size:14px;gap:4px}.bar strong{font-variant-numeric:tabular-nums}.track{background:#315a63;height:10px;margin-top:4px;border-radius:3px}.fill{background:#b0c8cd;height:100%;border-radius:3px;transition:width .25s}.bar.first .fill{background:#73e2b4}.bar.second .fill{background:#f2ac78}.score{display:flex;align-items:center;gap:20px;border-top:1px solid #47707a;margin-top:20px;padding-top:11px}.score b{font-size:33px;letter-spacing:-1px;color:#86e9c8;white-space:nowrap}.score span{font-size:13px;color:#e2eeee}.fine{font-size:13px;line-height:1.5}.footnote{padding:14px 8px 24px;color:var(--muted)}
+section{padding:40px 0;border-top:1px solid var(--rule)}.tag{color:var(--green)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:19px;margin:24px 0 18px}.panel{background:#fff;border:1px solid #d8e1dc;border-radius:15px;padding:12px;overflow:hidden}.panel svg{display:block;width:100%;height:auto}figcaption{margin:0 10px;padding:15px 3px 8px;border-top:1px solid #e0e6e4;color:var(--muted);font-size:15px}strong{color:var(--ink)}.note{background:#e2efe8;padding:20px 24px;border-left:4px solid var(--green);border-radius:0 9px 9px 0;font-size:15px}.note p{max-width:none}.note.warn{background:#fbebdf;border-color:#b3542f}.kpi{font-size:45px;font-weight:650;letter-spacing:-2px;line-height:1.1;color:var(--green);margin:6px 0 16px}.data{padding:24px;display:flex;flex-direction:column;justify-content:center}.data p{font-size:15px}table{border-collapse:collapse;font-size:14px;margin:15px 0 19px;text-align:right;width:100%;font-variant-numeric:tabular-nums}td,th{padding:9px 6px;border-bottom:1px solid #dce4e2;white-space:nowrap}thead{color:var(--muted)}th:first-child{text-align:left}tbody tr:nth-child(even){color:var(--green);font-weight:650}.scroll{overflow:auto}summary{cursor:pointer;font-weight:650;color:var(--green);padding:9px 0}details{margin-top:20px}details p{font-size:15px}footer{border-top:1px solid var(--rule);padding:23px 0 42px;color:var(--muted)}:focus-visible{outline:3px solid #df7832;outline-offset:4px}
+@media(max-width:950px){.hero{padding:30px;gap:26px;grid-template-columns:1fr}.hero p{max-width:72ch}.pair{grid-template-columns:1fr}.panel svg{max-width:680px;margin:auto}section{padding:28px 0}}@media(max-width:560px){nav{gap:12px;font-size:12px}.brand{font-size:16px}.icon{height:21px;width:21px}header{gap:8px}.hero{padding:22px 17px;border-radius:15px}.scenario{padding:16px 12px}.scenario select{max-width:70%}.score{gap:11px}.score b{font-size:26px}.score span{font-size:12px}.panel{padding:7px}.panel.data{padding:16px}.note{padding:16px}.panel figure{overflow:auto}.panel svg{min-width:425px}.kpi{font-size:36px}figcaption{font-size:14px}.hero .row{gap:5px}.bar header{flex-direction:row}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fill{transition:none}}@media print{body{background:#fff;print-color-adjust:exact}section,.panel,.hero{break-inside:avoid}nav,details{display:none}.hero{padding:22px;grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr 1fr}h1{font-size:32px}h2{font-size:26px}.panel{padding:6px}td,th{padding:4px;font-size:11px}}
+.switch{display:flex;gap:4px;background:#eff3ef;padding:4px;border-radius:9px;margin:6px 10px 2px}.switch button{flex:1;padding:7px 4px;font:600 14px "Segoe UI",Arial,sans-serif;border:0;cursor:pointer;color:var(--muted);background:transparent;border-radius:6px}.switch button[aria-pressed=true]{background:#0e534d;color:white}
+.footnote{max-width:100%}
+@media(max-width:420px){body>header{flex-wrap:wrap;gap:9px;padding:13px 0}nav{width:100%;justify-content:space-between;font-size:14px}.scenario select{font-size:13px}.hero{grid-template-columns:minmax(0,1fr)}.score{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>AgentHub</div>
+<nav aria-label="Study"><a href="#routing">Routing</a><a href="#models">Models</a><a href="#broker">Broker</a><a href="#recovery">Recovery</a></nav></header>
+<main>
+<div id="routing" class="hero">
+<div><div class="tag">01 &nbsp; / &nbsp; Simulated queues</div>
+<h1>Which model can still answer in time?</h1>
+<p>With a <strong>502 ms deadline</strong> and premium calls capped at <strong>30%</strong>, AgentHub estimates the chance each model will answer correctly in the time left after waiting for a slot.</p>
+<p>Change the traffic or capacity to see how many requests get a correct answer on time.</p>
+</div>
+<div class="scenario">
+<div class="row"><label for="case">Scenario</label><select id="case"></select></div>
+<div aria-live="polite">
+<div class="bar first"><header>Queue-aware<strong></strong></header><div class="track"><div class="fill"></div></div></div>
+<div class="bar second"><header>Least-loaded<strong></strong></header><div class="track"><div class="fill"></div></div></div>
+<div class="bar"><header>Fixed router<strong></strong></header><div class="track"><div class="fill"></div></div></div>
+<div class="score"><b id="delta"></b><span id="ci"></span></div>
+</div>
+<noscript>At 10 requests/s, queue-aware routing reached 58.12% versus 48.50% for least-loaded routing. Enable JavaScript to compare scenarios.</noscript>
+</div>
+</div>
+<p class="fine footnote">Each scenario pairs 30 traffic streams on the same 2,150 previously evaluated prompts. The 95% interval resamples traffic streams. The primary case uses 10 requests/s, two slots per model and a 100 ms cancellation delay. Other scenarios change one condition.</p>
+<section id="models"><div class="tag">02 &nbsp; / &nbsp; Recorded model outcomes</div>
+<h2>Where does a premium call help?</h2>
+<p>Two logistic regressions estimated on-time correctness for Gemma and Llama. The router ranked upgrades by the difference in their predictions and reserved one credit per remaining request. The next experiment added choices within each price tier.</p>
+<div class="pair">
+<div class="panel"><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 336" width="590" height="336" role="img" aria-label="Correct within 502 ms by actual spend" font-family="Segoe UI, Arial, sans-serif">
+<title>Correct within 502 ms by actual spend</title><desc>2,150 held-out prompts  /  Mean across 30 recorded replay orders</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20.0" y="29.0" font-size="19" font-weight="700" fill="#102d36" text-anchor="start">Correct within 502 ms by actual spend</text>
+<text x="20.0" y="53.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="start">2,150 held-out prompts  /  Mean across 30 recorded replay orders</text>
+<line x1="68.0" y1="264.0" x2="558.0" y2="264.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="269.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">45%</text>
+<line x1="68.0" y1="233.5" x2="558.0" y2="233.5" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="238.5" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">50%</text>
+<line x1="68.0" y1="203.0" x2="558.0" y2="203.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="208.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">55%</text>
+<line x1="68.0" y1="172.5" x2="558.0" y2="172.5" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="177.5" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">60%</text>
+<line x1="68.0" y1="142.0" x2="558.0" y2="142.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="147.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">65%</text>
+<line x1="68.0" y1="111.5" x2="558.0" y2="111.5" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="116.5" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">70%</text>
+<text x="82.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">2,150</text>
+<text x="128.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">2,580</text>
+<text x="220.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">3,440</text>
+<text x="312.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">4,300</text>
+<text x="542.1" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">6,450</text>
+<text x="310.0" y="321.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">Experimental credits spent per order</text>
+<line x1="69.0" y1="79.0" x2="101.0" y2="79.0" stroke="#007964" stroke-width="3"/>
+<text x="110.0" y="84.0" font-size="15" font-weight="650" fill="#007964" text-anchor="start">Learned router</text>
+<line x1="82.0" y1="250.8" x2="128.0" y2="229.2" stroke="#007964" stroke-width="2.6"/>
+<line x1="128.0" y1="229.2" x2="220.0" y2="190.2" stroke="#007964" stroke-width="2.6"/>
+<line x1="220.0" y1="190.2" x2="312.0" y2="158.7" stroke="#007964" stroke-width="2.6"/>
+<line x1="312.0" y1="158.7" x2="537.2" y2="116.6" stroke="#007964" stroke-width="2.6"/>
+<circle cx="82.0" cy="250.8" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 2,150 credits, 47.16%</title></circle>
+<circle cx="128.0" cy="229.2" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 2,580 credits, 50.71%</title></circle>
+<circle cx="220.0" cy="190.2" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 3,440 credits, 57.10%</title></circle>
+<circle cx="312.0" cy="158.7" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 4,300 credits, 62.27%</title></circle>
+<circle cx="537.2" cy="116.6" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 6,404 credits, 69.16%</title></circle>
+<line x1="279.0" y1="79.0" x2="311.0" y2="79.0" stroke="#ae4627" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="320.0" y="84.0" font-size="15" font-weight="650" fill="#ae4627" text-anchor="start">Prompt length</text>
+<line x1="82.0" y1="250.8" x2="128.0" y2="229.8" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="128.0" y1="229.8" x2="220.0" y2="198.5" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="220.0" y1="198.5" x2="312.0" y2="166.0" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="312.0" y1="166.0" x2="542.1" y2="115.2" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<circle cx="82.0" cy="250.8" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 2,150 credits, 47.16%</title></circle>
+<circle cx="128.0" cy="229.8" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 2,580 credits, 50.60%</title></circle>
+<circle cx="220.0" cy="198.5" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 3,440 credits, 55.74%</title></circle>
+<circle cx="312.0" cy="166.0" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 4,300 credits, 61.07%</title></circle>
+<circle cx="542.1" cy="115.2" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 6,450 credits, 69.40%</title></circle>
+</svg>
+<figcaption><strong>+1.36 percentage points at 3,440 credits.</strong> On the held-out test set, the trained pair scored 57.10% against 55.74% for prompt length. Removing the deadline reduced the mean advantage to 0.01 points.</figcaption></figure></div>
+<div class="panel"><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 336" width="590" height="336" role="img" aria-label="Which candidate pool is worth keeping?" font-family="Segoe UI, Arial, sans-serif">
+<title>Which candidate pool is worth keeping?</title><desc>523 validation prompts  /  Correct within 502 ms under an 835-credit cap</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20.0" y="29.0" font-size="19" font-weight="700" fill="#102d36" text-anchor="start">Which candidate pool is worth keeping?</text>
+<text x="20.0" y="53.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="start">523 validation prompts  /  Correct within 502 ms under an 835-credit cap</text>
+<line x1="151.0" y1="100.0" x2="151.0" y2="288.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="151.0" y="310.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">65%</text>
+<line x1="213.0" y1="100.0" x2="213.0" y2="288.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="213.0" y="310.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">67%</text>
+<line x1="275.0" y1="100.0" x2="275.0" y2="288.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="275.0" y="310.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">69%</text>
+<line x1="337.0" y1="100.0" x2="337.0" y2="288.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="337.0" y="310.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">71%</text>
+<line x1="399.0" y1="100.0" x2="399.0" y2="288.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="399.0" y="310.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">73%</text>
+<line x1="461.0" y1="100.0" x2="461.0" y2="288.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="461.0" y="310.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">75%</text>
+<line x1="523.0" y1="100.0" x2="523.0" y2="288.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="523.0" y="310.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">77%</text>
+<circle cx="150.0" cy="79.0" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Predicted gain</title></circle>
+<text x="162.0" y="84.0" font-size="15" font-weight="650" fill="#007964" text-anchor="start">Predicted gain</text>
+<circle cx="350.0" cy="79.0" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length</title></circle>
+<text x="362.0" y="84.0" font-size="15" font-weight="650" fill="#ae4627" text-anchor="start">Prompt length</text>
+<text x="20.0" y="126.0" font-size="15" font-weight="500" fill="#102d36" text-anchor="start">Qwen–Llama</text>
+<circle cx="271.8" cy="111.0" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>68.90%</title></circle>
+<text x="281.8" y="116.0" font-size="14" font-weight="650" fill="#007964" text-anchor="start">68.90%</text>
+<circle cx="297.3" cy="130.0" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>69.72%</title></circle>
+<text x="307.3" y="135.0" font-size="14" font-weight="650" fill="#ae4627" text-anchor="start">69.72%</text>
+<text x="20.0" y="175.0" font-size="15" font-weight="700" fill="#102d36" text-anchor="start">4 candidates</text>
+<circle cx="460.1" cy="160.0" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>74.97%</title></circle>
+<text x="470.1" y="165.0" font-size="14" font-weight="650" fill="#007964" text-anchor="start">74.97%</text>
+<circle cx="462.1" cy="179.0" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>75.04%</title></circle>
+<text x="472.1" y="184.0" font-size="14" font-weight="650" fill="#ae4627" text-anchor="start">75.04%</text>
+<text x="20.0" y="224.0" font-size="15" font-weight="500" fill="#102d36" text-anchor="start">8 candidates</text>
+<circle cx="460.1" cy="209.0" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>74.97%</title></circle>
+<text x="470.1" y="214.0" font-size="14" font-weight="650" fill="#007964" text-anchor="start">74.97%</text>
+<circle cx="461.9" cy="228.0" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>75.03%</title></circle>
+<text x="471.9" y="233.0" font-size="14" font-weight="650" fill="#ae4627" text-anchor="start">75.03%</text>
+<text x="20.0" y="273.0" font-size="15" font-weight="500" fill="#102d36" text-anchor="start">18 candidates</text>
+<circle cx="448.5" cy="258.0" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>74.60%</title></circle>
+<text x="458.5" y="263.0" font-size="14" font-weight="650" fill="#007964" text-anchor="start">74.60%</text>
+<circle cx="450.0" cy="277.0" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>74.65%</title></circle>
+<text x="460.0" y="282.0" font-size="14" font-weight="650" fill="#ae4627" text-anchor="start">74.65%</text>
+</svg>
+<figcaption><strong>Four models tied eight on validation.</strong> Length pacing with four candidates reached 75.04%, slightly ahead of predicted gain at 74.97%. Choosing Gemma instead of Qwen on standard calls explained the matched-upgrade gain.</figcaption></figure></div>
+</div>
+<div class="note"><p><strong>Two reasons to keep the router simple.</strong> With uncached encoding time included, MiniLM trailed numeric features by 13.78 points on validation. On 500 separate GSM8K questions with a 5.942 s deadline, the four-candidate router scored 52.91% against 33.15% for Qwen–Llama, but used only Gemma and Llama.</p></div>
+<details><summary>How were the comparisons kept separate?</summary>
+<p>We fit on 2,088 prompt groups and selected the model on 523 validation groups. The original pair was evaluated on a separate official test. Later work reused those official prompts for simulated traffic, so the timing experiment measures sensitivity to load on a known workload. Each prompt and model has one historical latency observation. Credits are experimental units. No live LLM endpoints were called.</p>
+<p>Across 30 test orders, the original trained pair beat prompt length every time but cleared a two-point target only once. At the full premium cap it lost 0.23 points. During a controlled slowdown, updating reliability improved performance by 2.90 points versus a matched fixed control. In stable conditions it lost 0.32 points.</p></details>
+</section>
+<section id="broker"><div class="tag">03 &nbsp; / &nbsp; Measured loopback HTTP</div>
+<h2>Finding the bottleneck in SQLite</h2>
+<p>Every expiry check scanned past attempts. A transactionally maintained index now tracks outstanding work and rebuilds from the durable ledger after restart. The benchmark sent sums and sorts to a single writer on four CPU cores.</p>
+<div class="pair">
+<div class="panel"><div class="switch" role="group" aria-label="Throughput axis"><button type="button" aria-pressed="true" aria-controls="offered">Offered load</button><button type="button" aria-pressed="false" aria-controls="useful">Useful throughput</button></div>
+<figure><div id="offered"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 336" width="590" height="336" role="img" aria-label="Offered throughput and client p95 latency" font-family="Segoe UI, Arial, sans-serif">
+<title>Offered throughput and client p95 latency</title><desc>One fresh trial per point  /  10 workers  /  Latency in milliseconds</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20.0" y="29.0" font-size="19" font-weight="700" fill="#102d36" text-anchor="start">Offered throughput and client p95 latency</text>
+<text x="20.0" y="53.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="start">One fresh trial per point  /  10 workers  /  Latency in milliseconds</text>
+<line x1="68.0" y1="264.0" x2="558.0" y2="264.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="269.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">0</text>
+<line x1="68.0" y1="212.7" x2="558.0" y2="212.7" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="217.7" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">500</text>
+<line x1="68.0" y1="161.3" x2="558.0" y2="161.3" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="166.3" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">1,000</text>
+<line x1="68.0" y1="110.0" x2="558.0" y2="110.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="115.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">1,500</text>
+<text x="82.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">5</text>
+<text x="197.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">10</text>
+<text x="312.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">20</text>
+<text x="427.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">40</text>
+<text x="542.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">80</text>
+<text x="310.0" y="321.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">Offered arithmetic tasks per second · doubling scale</text>
+<line x1="68.0" y1="212.7" x2="558.0" y2="212.7" stroke="#48626b" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="75.0" y="205.7" font-size="13" font-weight="500" fill="#102d36" text-anchor="start">500 ms target</text>
+<line x1="69.0" y1="79.0" x2="101.0" y2="79.0" stroke="#007964" stroke-width="3"/>
+<text x="110.0" y="84.0" font-size="15" font-weight="650" fill="#007964" text-anchor="start">Indexed</text>
+<line x1="82.0" y1="228.3" x2="197.0" y2="228.2" stroke="#007964" stroke-width="2.6"/>
+<line x1="197.0" y1="228.2" x2="312.0" y2="227.8" stroke="#007964" stroke-width="2.6"/>
+<line x1="312.0" y1="227.8" x2="427.0" y2="226.7" stroke="#007964" stroke-width="2.6"/>
+<line x1="427.0" y1="226.7" x2="542.0" y2="220.7" stroke="#007964" stroke-width="2.6"/>
+<circle cx="82.0" cy="228.3" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 5/s, useful 5.00/s, p95 348.0 ms</title></circle>
+<circle cx="197.0" cy="228.2" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 10/s, useful 10.00/s, p95 348.3 ms</title></circle>
+<circle cx="312.0" cy="227.8" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 20/s, useful 20.00/s, p95 352.9 ms</title></circle>
+<circle cx="427.0" cy="226.7" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 40/s, useful 40.00/s, p95 363.1 ms</title></circle>
+<circle cx="542.0" cy="220.7" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 80/s, useful 78.90/s, p95 422.2 ms</title></circle>
+<line x1="279.0" y1="79.0" x2="311.0" y2="79.0" stroke="#ae4627" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="320.0" y="84.0" font-size="15" font-weight="650" fill="#ae4627" text-anchor="start">Original</text>
+<line x1="82.0" y1="228.2" x2="197.0" y2="227.6" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="197.0" y1="227.6" x2="312.0" y2="227.8" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="312.0" y1="227.8" x2="427.0" y2="226.1" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="427.0" y1="226.1" x2="542.0" y2="133.3" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<circle cx="82.0" cy="228.2" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 5/s, useful 5.00/s, p95 348.7 ms</title></circle>
+<circle cx="197.0" cy="227.6" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 10/s, useful 10.00/s, p95 354.9 ms</title></circle>
+<circle cx="312.0" cy="227.8" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 20/s, useful 20.00/s, p95 352.6 ms</title></circle>
+<circle cx="427.0" cy="226.1" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 40/s, useful 40.00/s, p95 369.3 ms</title></circle>
+<circle cx="542.0" cy="133.3" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 80/s, useful 29.07/s, p95 1272.9 ms</title></circle>
+</svg>
+</div><div id="useful" hidden><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 336" width="590" height="336" role="img" aria-label="Useful throughput and client p95 latency" font-family="Segoe UI, Arial, sans-serif">
+<title>Useful throughput and client p95 latency</title><desc>Points connected in order of offered load  /  Latency in milliseconds</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20.0" y="29.0" font-size="19" font-weight="700" fill="#102d36" text-anchor="start">Useful throughput and client p95 latency</text>
+<text x="20.0" y="53.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="start">Points connected in order of offered load  /  Latency in milliseconds</text>
+<line x1="68.0" y1="264.0" x2="558.0" y2="264.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="269.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">0</text>
+<line x1="68.0" y1="212.7" x2="558.0" y2="212.7" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="217.7" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">500</text>
+<line x1="68.0" y1="161.3" x2="558.0" y2="161.3" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="166.3" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">1,000</text>
+<line x1="68.0" y1="110.0" x2="558.0" y2="110.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="115.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">1,500</text>
+<text x="74.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">0</text>
+<text x="132.5" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">10</text>
+<text x="191.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">20</text>
+<text x="249.5" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">30</text>
+<text x="308.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">40</text>
+<text x="366.5" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">50</text>
+<text x="425.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">60</text>
+<text x="483.5" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">70</text>
+<text x="542.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">80</text>
+<text x="310.0" y="321.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">Correct arithmetic results per second within 1 s</text>
+<line x1="68.0" y1="212.7" x2="558.0" y2="212.7" stroke="#48626b" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="75.0" y="205.7" font-size="13" font-weight="500" fill="#102d36" text-anchor="start">500 ms target</text>
+<line x1="69.0" y1="79.0" x2="101.0" y2="79.0" stroke="#007964" stroke-width="3"/>
+<text x="110.0" y="84.0" font-size="15" font-weight="650" fill="#007964" text-anchor="start">Indexed</text>
+<line x1="103.2" y1="228.3" x2="132.5" y2="228.2" stroke="#007964" stroke-width="2.6"/>
+<line x1="132.5" y1="228.2" x2="191.0" y2="227.8" stroke="#007964" stroke-width="2.6"/>
+<line x1="191.0" y1="227.8" x2="308.0" y2="226.7" stroke="#007964" stroke-width="2.6"/>
+<line x1="308.0" y1="226.7" x2="535.6" y2="220.7" stroke="#007964" stroke-width="2.6"/>
+<circle cx="103.2" cy="228.3" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 5/s, useful 5.00/s, p95 348.0 ms</title></circle>
+<circle cx="132.5" cy="228.2" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 10/s, useful 10.00/s, p95 348.3 ms</title></circle>
+<circle cx="191.0" cy="227.8" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 20/s, useful 20.00/s, p95 352.9 ms</title></circle>
+<circle cx="308.0" cy="226.7" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 40/s, useful 40.00/s, p95 363.1 ms</title></circle>
+<circle cx="535.6" cy="220.7" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Indexed · Offered 80/s, useful 78.90/s, p95 422.2 ms</title></circle>
+<line x1="279.0" y1="79.0" x2="311.0" y2="79.0" stroke="#ae4627" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="320.0" y="84.0" font-size="15" font-weight="650" fill="#ae4627" text-anchor="start">Original</text>
+<line x1="103.2" y1="228.2" x2="132.5" y2="227.6" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="132.5" y1="227.6" x2="191.0" y2="227.8" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="191.0" y1="227.8" x2="308.0" y2="226.1" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="308.0" y1="226.1" x2="244.0" y2="133.3" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<circle cx="103.2" cy="228.2" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 5/s, useful 5.00/s, p95 348.7 ms</title></circle>
+<circle cx="132.5" cy="227.6" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 10/s, useful 10.00/s, p95 354.9 ms</title></circle>
+<circle cx="191.0" cy="227.8" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 20/s, useful 20.00/s, p95 352.6 ms</title></circle>
+<circle cx="308.0" cy="226.1" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 40/s, useful 40.00/s, p95 369.3 ms</title></circle>
+<circle cx="244.0" cy="133.3" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Original · Offered 80/s, useful 29.07/s, p95 1272.9 ms</title></circle>
+</svg>
+</div><figcaption><strong>Fresh environment check.</strong> Each point uses a new database and 60 seconds of measurement. Switch axes to see how many answers succeeded before the deadline. A line bending back indicates overload.</figcaption></figure></div>
+<div class="panel data"><div class="mono">Week 7 · Highest qualifying rate</div><div class="kpi">40 → 80 tasks/s</div>
+<div class="scroll"><table aria-label="Median results from the repeated boundary tests">
+<thead><tr><th>Broker</th><th>Offered</th><th>Useful</th><th>p95</th><th>CPU¹</th><th>Pass</th></tr></thead>
+<tbody><tr><th scope="row">Baseline</th><td>40/s</td><td>40.00/s</td><td>381 ms</td><td>33.0 s</td><td>4/5</td></tr><tr><th scope="row">Indexed</th><td>40/s</td><td>40.00/s</td><td>365 ms</td><td>15.7 s</td><td>5/5</td></tr><tr><th scope="row">Baseline</th><td>80/s</td><td>7.28/s</td><td>1346 ms</td><td>52.4 s</td><td>0/5</td></tr><tr><th scope="row">Indexed</th><td>80/s</td><td>80.00/s</td><td>393 ms</td><td>31.5 s</td><td>4/5</td></tr></tbody></table></div>
+<p>Four of five trials must pass. In week 7 the indexed broker returned all 24,000 answers at 80/s within one second. One trial failed on backlog growth. At 40/s p95 improved by only 4.15%, below the 20% latency target.</p>
+<p class="fine">¹ Broker CPU seconds in 60 s. Peak combined memory across indexed boundary trials was 98.5 MiB.</p></div>
+</div>
+<div class="note"><p><strong>Clean rebuild at 80/s.</strong> The first indexed run delivered 98.63% on time, below the 99% target. Keeping it as the first of five, the indexed broker passed 4/5 trials with a median p95 of 388 ms. At 40/s, broker CPU time fell from 25.1 s to 12.2 s in the clean sweep.</p></div>
+<details><summary>What counts as a sustainable rate?</summary><p>A trial requires at least 99% of scheduled answers correct within one second, p95 at most 500 ms, stable backlog, a generator that keeps pace and a reconciled database. Warmup lasts ten seconds. All errors count against the result. The highest passing rate depends on the tested grid and hardware. The primary test isolates indexing on the arithmetic service. It does not measure model inference or the full cancellation protocol.</p></details>
+</section>
+<section id="recovery"><div class="tag">04 &nbsp; / &nbsp; Measured fault injection</div><h2>When is it safe to reuse a slot?</h2>
+<div class="pair">
+<div class="panel"><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 336" width="590" height="336" role="img" aria-label="A timeout leaves the worker occupied" font-family="Segoe UI, Arial, sans-serif">
+<title>A timeout leaves the worker occupied</title><desc>Measured local recovery  /  First indexed trial  /  Time from attempt 13 issue</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20.0" y="29.0" font-size="19" font-weight="700" fill="#102d36" text-anchor="start">A timeout leaves the worker occupied</text>
+<text x="20.0" y="53.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="start">Measured local recovery  /  First indexed trial  /  Time from attempt 13 issue</text>
+<text x="35.0" y="98.0" font-size="15" font-weight="650" fill="#102d36" text-anchor="start">Client-visible attempt</text>
+<line x1="35.0" y1="121.0" x2="406.3" y2="121.0" stroke="#102d36" stroke-width="17"/>
+<line x1="406.3" y1="120.0" x2="406.3" y2="229.0" stroke="#102d36" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="399.3" y="150.0" font-size="14" font-weight="500" fill="#102d36" text-anchor="end">Timeout recorded at 702 ms</text>
+<text x="35.0" y="188.0" font-size="15" font-weight="650" fill="#102d36" text-anchor="start">Worker slot</text>
+<line x1="35.0" y1="212.0" x2="406.3" y2="212.0" stroke="#007964" stroke-width="20"/>
+<line x1="406.3" y1="212.0" x2="506.8" y2="212.0" stroke="#ae4627" stroke-width="20"/>
+<line x1="506.8" y1="212.0" x2="511.0" y2="212.0" stroke="#102d36" stroke-width="20"/>
+<line x1="506.8" y1="170.0" x2="506.8" y2="244.0" stroke="#ae4627" stroke-width="1.6"/>
+<text x="506.8" y="162.0" font-size="14" font-weight="700" fill="#ae4627" text-anchor="middle">Ack</text>
+<text x="35.0" y="246.0" font-size="14" font-weight="500" fill="#102d36" text-anchor="start">0 ms</text>
+<text x="506.8" y="264.0" font-size="15" font-weight="700" fill="#102d36" text-anchor="end">892 ms  /  Slot reused</text>
+<text x="35.0" y="302.0" font-size="15" font-weight="650" fill="#ae4627" text-anchor="start">Attempt 13 held capacity for 190 ms after timeout.</text>
+</svg>
+<figcaption><strong>190 ms of extra occupancy.</strong> The client saw a timeout first. The broker released the slot only after cancellation was confirmed. A vanished worker required a fresh session.</figcaption></figure></div>
+<div class="panel data"><h3>One durable outcome per accepted task</h3><p>Six fault trials reconciled every debit and feedback event across 690 submitted IDs. The tests covered stale replies, duplicate requests, paid retries and two clients racing for the last credit.</p>
+<p><strong>Recovery can miss deadlines.</strong> On the indexed broker, 14 of 36 sort attempts already issued before restart timed out. The fresh repeat missed 18 of 36. The service retained the charges. The harness detected no premature slot reuse.</p></div>
+</div>
+<div class="note warn"><p><strong>Where the two experiments meet.</strong> The HTTP broker also replayed 4,300 named-model decisions with a virtual clock. Routes, queue state, charges and release times matched the offline simulation across forced restarts. Measuring a real LLM service would require concurrent inference and repeated latency observations.</p></div>
+</section>
+</main>
+<footer class="fine">AgentHub &nbsp; / &nbsp; Python · scikit-learn · DuckDB · SQLite · PyTorch &nbsp; / &nbsp; Self-contained offline study</footer>
+<script>
+const cases = {"primary": {"title": "10 requests/s", "gain": 9.61860465116279, "low": 9.243410852713177, "high": 10.006240310077521, "wins": 30, "values": [58.12093023255814, 48.50232558139535, 41.93953488372093]}, "light": {"title": "5 requests/s", "gain": 5.065116279069769, "low": 4.834069767441861, "high": 5.296124031007753, "wins": 30, "values": [61.86976744186047, 56.8046511627907, 58.36589147286821]}, "heavy": {"title": "20 requests/s", "gain": 5.835658914728683, "low": 5.471317829457363, "high": 6.182984496124031, "wins": 30, "values": [29.728682170542637, 23.893023255813954, 16.373643410852715]}, "burst": {"title": "Bursts of ten", "gain": 4.289922480620154, "low": 3.9550387596899226, "high": 4.641860465116279, "wins": 30, "values": [41.45426356589147, 37.16434108527132, 29.22015503875969]}, "one_slot": {"title": "One slot per model", "gain": 6.156589147286822, "low": 5.688372093023255, "high": 6.620155038759689, "wins": 30, "values": [30.217054263565892, 24.06046511627907, 16.63875968992248]}, "four_slots": {"title": "Four slots per model", "gain": 5.848062015503874, "low": 5.634108527131784, "high": 6.065116279069768, "wins": 30, "values": [62.61860465116279, 56.77054263565891, 62.010852713178295]}, "slowdown": {"title": "3× premium slowdown", "gain": 8.493023255813954, "low": 8.06356589147287, "high": 8.927131782945736, "wins": 30, "values": [51.651162790697676, 43.15813953488372, 36.3984496124031]}, "no_cancel": {"title": "No cancellation", "gain": 7.747286821705425, "low": 7.21860465116279, "high": 8.306976744186047, "wins": 30, "values": [29.91782945736434, 22.170542635658915, 20.90077519379845]}, "instant_cancel": {"title": "Instant cancellation", "gain": 9.114728682170542, "low": 8.813953488372091, "high": 9.418643410852711, "wins": 30, "values": [59.390697674418604, 50.27596899224806, 46.542635658914726]}};
+const select = document.getElementById('case');
+for (const [key,row] of Object.entries(cases)) select.add(new Option(row.title, key));
+const signed = v => (v>0?'+':'')+v.toFixed(2);
+function render(){
+  const row=cases[select.value];
+  document.querySelectorAll('.bar').forEach((item,index)=>{
+    const score = row.values[index].toFixed(2)+'%';
+    item.querySelector('strong').textContent=score;
+    item.querySelector('.fill').style.width=score;
+  });
+  document.getElementById('delta').textContent=signed(row.gain)+' pp';
+  document.getElementById('ci').textContent='vs least-loaded · '+row.wins+'/30 wins · 95% interval '+signed(row.low)+' to '+signed(row.high)+' points';
+}
+select.addEventListener('change',render);
+render();
+const switches=document.querySelectorAll('.switch button');
+switches.forEach(button=>button.addEventListener('click',()=>{
+  switches.forEach(tab=>{
+    tab.setAttribute('aria-pressed',String(tab===button));
+    document.getElementById(tab.getAttribute('aria-controls')).hidden=tab!==button;
+  });
+}));
+</script>
+</body>
+</html>

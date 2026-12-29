@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" font-family="Segoe UI,Arial,sans-serif">
+<title>Queue-aware routing versus least-loaded routing</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="34" y="41" font-size="24" fill="#162c42" font-weight="700" text-anchor="start">Queue-aware routing versus least-loaded routing</text>
+<text x="34" y="69" font-size="15" fill="#466079" font-weight="400" text-anchor="start">Validation only. Each row pairs 30 traffic runs on the same 523 prompts. Dashed line marks the two-point target.</text>
+<text x="34" y="111" font-size="14" fill="#162c42" font-weight="700" text-anchor="start">Condition</text>
+<text x="742" y="111" font-size="14" fill="#162c42" font-weight="700" text-anchor="start">Gain and 95% interval</text>
+<text x="280" y="111" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">0</text>
+<line x1="280" y1="124" x2="280" y2="467" stroke="#466079"/>
+<text x="386" y="111" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">+2 pp</text>
+<line x1="386" y1="124" x2="386" y2="467" stroke="#dce3ec" stroke-dasharray="5 5"/>
+<text x="492" y="111" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">+4 pp</text>
+<line x1="492" y1="124" x2="492" y2="467" stroke="#dce3ec"/>
+<text x="598" y="111" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">+6 pp</text>
+<line x1="598" y1="124" x2="598" y2="467" stroke="#dce3ec"/>
+<text x="704" y="111" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">+8 pp</text>
+<line x1="704" y1="124" x2="704" y2="467" stroke="#dce3ec"/>
+<text x="34" y="151" font-size="15" fill="#162c42" font-weight="700" text-anchor="start">10 requests/s</text>
+<path d="M532.0 146 H604.3" stroke="#057667" stroke-width="3"/>
+<circle cx="566.4" cy="146" r="5" fill="#057667"/>
+<text x="742" y="151" font-size="14" fill="#162c42" font-weight="700" text-anchor="start">+5.40  [4.75, 6.12]</text>
+<text x="34" y="189" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">5 requests/s</text>
+<path d="M514.8 184 H563.4" stroke="#057667" stroke-width="3"/>
+<circle cx="538.1" cy="184" r="5" fill="#057667"/>
+<text x="742" y="189" font-size="14" fill="#162c42" font-weight="400" text-anchor="start">+4.87  [4.43, 5.35]</text>
+<text x="34" y="227" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">20 requests/s</text>
+<path d="M342.2 222 H430.7" stroke="#057667" stroke-width="3"/>
+<circle cx="384.7" cy="222" r="5" fill="#057667"/>
+<text x="742" y="227" font-size="14" fill="#162c42" font-weight="400" text-anchor="start">+1.98  [1.17, 2.84]</text>
+<text x="34" y="265" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">Bursts of 10</text>
+<path d="M257.4 260 H337.8" stroke="#ae571a" stroke-width="3"/>
+<circle cx="296.6" cy="260" r="5" fill="#ae571a"/>
+<text x="742" y="265" font-size="14" fill="#162c42" font-weight="400" text-anchor="start">+0.31  [-0.43, 1.09]</text>
+<text x="34" y="303" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">1 slot per model</text>
+<path d="M359.7 298 H437.4" stroke="#057667" stroke-width="3"/>
+<circle cx="398.6" cy="298" r="5" fill="#057667"/>
+<text x="742" y="303" font-size="14" fill="#162c42" font-weight="400" text-anchor="start">+2.24  [1.50, 2.97]</text>
+<text x="34" y="341" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">4 slots per model</text>
+<path d="M603.3 336 H657.3" stroke="#057667" stroke-width="3"/>
+<circle cx="630.0" cy="336" r="5" fill="#057667"/>
+<text x="742" y="341" font-size="14" fill="#162c42" font-weight="400" text-anchor="start">+6.60  [6.10, 7.12]</text>
+<text x="34" y="379" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">Premium 3× slower</text>
+<path d="M482.0 374 H553.6" stroke="#057667" stroke-width="3"/>
+<circle cx="516.8" cy="374" r="5" fill="#057667"/>
+<text x="742" y="379" font-size="14" fill="#162c42" font-weight="400" text-anchor="start">+4.47  [3.81, 5.16]</text>
+<text x="34" y="417" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">No cancellation</text>
+<path d="M360.1 412 H545.2" stroke="#057667" stroke-width="3"/>
+<circle cx="453.3" cy="412" r="5" fill="#057667"/>
+<text x="742" y="417" font-size="14" fill="#162c42" font-weight="400" text-anchor="start">+3.27  [1.51, 5.00]</text>
+<text x="34" y="455" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">Instant cancellation</text>
+<path d="M553.3 450 H631.6" stroke="#057667" stroke-width="3"/>
+<circle cx="592.1" cy="450" r="5" fill="#057667"/>
+<text x="742" y="455" font-size="14" fill="#162c42" font-weight="400" text-anchor="start">+5.89  [5.16, 6.63]</text>
+</svg>

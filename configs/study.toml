@@ -1,0 +1,28 @@
+# Week 5 protocol, set before reading official outcomes. No selection or refitting.
+frozen_sha256 = "9ca559dec022d8222f2647c17222a978ab5a0f34b4059b982da20c6949aaf25f"
+cutoffs_sha256 = "301ea92ec702516cc5d07f4e68917c18b943c3c1b4a1cd1c2dd81300e4dd7b03"
+primary = "frozen vs length, original durations, fixed order"
+secondary = "adaptive vs fixed with matched exploration, slowdown, 30 orders"
+# Additional fixed-order bootstrap diagnostics preserve prompt family and time positions.
+interval_scenarios = ["clean", "slow", "stable"]
+sensitivity_deadlines = [0.490, 0.5545]
+
+[simulation]
+pilot_seed = 73
+seed_start = 7000
+seeds = 30
+tasks = 10000
+credits = 11000
+bootstrap_reps = 10000
+bootstrap_seed = 1803
+probabilities = [0.95, 0.80, 0.65, 0.50]
+equal_probability = 0.725
+capacity = 2
+arrival_ms = 10
+service_min_ms = 12
+service_max_ms = 64
+expiry_ms = 60
+deadline_ms = 120
+burst_prices = [3, 2, 1, 1]
+burst_size = 12
+window = 50

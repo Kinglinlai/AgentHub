@@ -1,0 +1,16 @@
+# The primary configuration is fixed before the validation pilot.
+requests_per_second = 10
+slots_per_model = 2
+cancellation_ms = 100
+grid_ms = [100, 200, 250, 300, 350, 400, 450, 475, 490, 502]
+pilot_start = 41000
+pilot_runs = 30
+reserved_start = 81000
+reserved_runs = 30
+bootstrap_seed = 492110
+bootstrap_draws = 10000
+minimum_gain_pp = 2.0
+# Equal policy-processing allowance on top of profiled uncached feature/scoring time.
+dispatch_ms = 0.25
+burst_size = 10
+slowdown = 3.0

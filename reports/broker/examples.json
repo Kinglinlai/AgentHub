@@ -1,0 +1,20 @@
+[
+  {
+    "position": 0,
+    "selected": "premium",
+    "standard_p": 0.25466380023555285,
+    "premium_p": 0.8002872713580192,
+    "standard_ms": 535,
+    "premium_ms": 362,
+    "both_correct": true
+  },
+  {
+    "position": 12,
+    "selected": "standard",
+    "standard_p": 0.6021756946411233,
+    "premium_p": 0.7847589466118283,
+    "standard_ms": 544,
+    "premium_ms": 278,
+    "both_correct": true
+  }
+]

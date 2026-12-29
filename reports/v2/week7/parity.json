@@ -1,0 +1,392 @@
+{
+  "burst": {
+    "cap": 3440,
+    "counts": {
+      "attempts": 1950,
+      "correct": 897,
+      "debits": 1950,
+      "events": 0,
+      "expired": 200,
+      "feedback": 1950,
+      "issued": 1950,
+      "late_release": 853,
+      "pending": 0,
+      "premium": 645,
+      "spent": 3240,
+      "tasks": 2150,
+      "timeout": 853,
+      "wrong": 200
+    },
+    "examples": {
+      "correct": {
+        "arrival": 0,
+        "credits": 3,
+        "finished": 438427,
+        "index": 5,
+        "issued": 427,
+        "model": "deepseek-v3.1",
+        "released": 438427,
+        "status": "correct",
+        "view": {
+          "active": {
+            "deepseek-v3.1": {
+              "4": [
+                381,
+                502000
+              ]
+            },
+            "gemma-2-9b-it": {
+              "1": [
+                416,
+                502000
+              ],
+              "8": [
+                394,
+                502000
+              ]
+            },
+            "llama3-70b-instruct": {
+              "6": [
+                356,
+                502000
+              ],
+              "7": [
+                378,
+                502000
+              ]
+            },
+            "qwen2.5-7b-instruct": {
+              "0": [
+                348,
+                502000
+              ],
+              "9": [
+                343,
+                502000
+              ]
+            }
+          },
+          "credits": 3427,
+          "remaining": 2143,
+          "waiting": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {},
+            "llama3-70b-instruct": {},
+            "qwen2.5-7b-instruct": {}
+          }
+        }
+      },
+      "expired": {
+        "arrival": 2822805,
+        "credits": 0,
+        "finished": 3324805,
+        "index": 37,
+        "issued": null,
+        "model": "qwen2.5-7b-instruct",
+        "released": null,
+        "status": "expired",
+        "view": {
+          "active": {
+            "deepseek-v3.1": {
+              "35": [
+                2823217,
+                3324805
+              ],
+              "38": [
+                2823213,
+                3324805
+              ]
+            },
+            "gemma-2-9b-it": {
+              "32": [
+                2823154,
+                3324805
+              ],
+              "39": [
+                2823183,
+                3324805
+              ]
+            },
+            "llama3-70b-instruct": {
+              "31": [
+                2823211,
+                3324805
+              ],
+              "34": [
+                2823191,
+                3324805
+              ]
+            },
+            "qwen2.5-7b-instruct": {
+              "33": [
+                2823179,
+                3324805
+              ],
+              "36": [
+                2823162,
+                3324805
+              ]
+            }
+          },
+          "credits": 3369,
+          "remaining": 2111,
+          "waiting": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {},
+            "llama3-70b-instruct": {},
+            "qwen2.5-7b-instruct": {
+              "30": 3324805
+            }
+          }
+        }
+      },
+      "timeout": {
+        "arrival": 0,
+        "credits": 1,
+        "finished": 502000,
+        "index": 2,
+        "issued": 266348,
+        "model": "qwen2.5-7b-instruct",
+        "released": 526348,
+        "status": "timeout",
+        "view": {
+          "active": {
+            "deepseek-v3.1": {
+              "4": [
+                381,
+                502000
+              ],
+              "5": [
+                427,
+                502000
+              ]
+            },
+            "gemma-2-9b-it": {
+              "1": [
+                416,
+                502000
+              ],
+              "8": [
+                394,
+                502000
+              ]
+            },
+            "llama3-70b-instruct": {
+              "6": [
+                356,
+                502000
+              ],
+              "7": [
+                378,
+                502000
+              ]
+            },
+            "qwen2.5-7b-instruct": {
+              "0": [
+                348,
+                502000
+              ],
+              "9": [
+                343,
+                502000
+              ]
+            }
+          },
+          "credits": 3423,
+          "remaining": 2141,
+          "waiting": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {},
+            "llama3-70b-instruct": {},
+            "qwen2.5-7b-instruct": {
+              "3": 502000
+            }
+          }
+        }
+      },
+      "wrong": {
+        "arrival": 0,
+        "credits": 1,
+        "finished": 266348,
+        "index": 0,
+        "issued": 348,
+        "model": "qwen2.5-7b-instruct",
+        "released": 266348,
+        "status": "wrong",
+        "view": {
+          "active": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {},
+            "llama3-70b-instruct": {},
+            "qwen2.5-7b-instruct": {
+              "9": [
+                343,
+                502000
+              ]
+            }
+          },
+          "credits": 3439,
+          "remaining": 2149,
+          "waiting": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {},
+            "llama3-70b-instruct": {},
+            "qwen2.5-7b-instruct": {}
+          }
+        }
+      }
+    },
+    "identity": "named-5480162b74fd2f6d3785be7a91b4de0f53fbddbabfbf8332a35a198e7d362c69-burst-81000-0005c770b611464520de58210c44c10dec6edc4ab66de34816773f35024000a7-aware",
+    "mismatches": 0,
+    "restart": {
+      "feedback": 1046,
+      "now": 108738767,
+      "occupied": 6,
+      "position": 1076,
+      "remaining": 1528
+    },
+    "seed": 81000
+  },
+  "primary": {
+    "cap": 3440,
+    "counts": {
+      "attempts": 2150,
+      "correct": 1256,
+      "debits": 2150,
+      "events": 0,
+      "feedback": 2150,
+      "issued": 2150,
+      "late_release": 479,
+      "pending": 0,
+      "premium": 644,
+      "spent": 3438,
+      "tasks": 2150,
+      "timeout": 479,
+      "wrong": 415
+    },
+    "examples": {
+      "correct": {
+        "arrival": 179092,
+        "credits": 1,
+        "finished": 481529,
+        "index": 3,
+        "issued": 179529,
+        "model": "qwen2.5-7b-instruct",
+        "released": 481529,
+        "status": "correct",
+        "view": {
+          "active": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {
+              "1": [
+                63360,
+                564944
+              ]
+            },
+            "llama3-70b-instruct": {
+              "2": [
+                137670,
+                639131
+              ]
+            },
+            "qwen2.5-7b-instruct": {
+              "0": [
+                348,
+                502000
+              ]
+            }
+          },
+          "credits": 3435,
+          "remaining": 2147,
+          "waiting": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {},
+            "llama3-70b-instruct": {},
+            "qwen2.5-7b-instruct": {}
+          }
+        }
+      },
+      "timeout": {
+        "arrival": 197362,
+        "credits": 1,
+        "finished": 699362,
+        "index": 4,
+        "issued": 266348,
+        "model": "qwen2.5-7b-instruct",
+        "released": 799362,
+        "status": "timeout",
+        "view": {
+          "active": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {
+              "1": [
+                63360,
+                564944
+              ]
+            },
+            "llama3-70b-instruct": {
+              "2": [
+                137670,
+                639131
+              ]
+            },
+            "qwen2.5-7b-instruct": {
+              "0": [
+                348,
+                502000
+              ],
+              "3": [
+                179529,
+                681092
+              ]
+            }
+          },
+          "credits": 3434,
+          "remaining": 2146,
+          "waiting": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {},
+            "llama3-70b-instruct": {},
+            "qwen2.5-7b-instruct": {}
+          }
+        }
+      },
+      "wrong": {
+        "arrival": 0,
+        "credits": 1,
+        "finished": 266348,
+        "index": 0,
+        "issued": 348,
+        "model": "qwen2.5-7b-instruct",
+        "released": 266348,
+        "status": "wrong",
+        "view": {
+          "active": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {},
+            "llama3-70b-instruct": {},
+            "qwen2.5-7b-instruct": {}
+          },
+          "credits": 3440,
+          "remaining": 2150,
+          "waiting": {
+            "deepseek-v3.1": {},
+            "gemma-2-9b-it": {},
+            "llama3-70b-instruct": {},
+            "qwen2.5-7b-instruct": {}
+          }
+        }
+      }
+    },
+    "identity": "named-5480162b74fd2f6d3785be7a91b4de0f53fbddbabfbf8332a35a198e7d362c69-primary-81000-0005c770b611464520de58210c44c10dec6edc4ab66de34816773f35024000a7-aware",
+    "mismatches": 0,
+    "restart": {
+      "feedback": 1071,
+      "now": 109182841,
+      "occupied": 4,
+      "position": 1076,
+      "remaining": 1773
+    },
+    "seed": 81000
+  }
+}

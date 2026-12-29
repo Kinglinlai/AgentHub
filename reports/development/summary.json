@@ -1,0 +1,2537 @@
+{
+  "bootstrap": {
+    "high_pp": 3.4416826003824093,
+    "low_pp": -0.3824091778202676,
+    "repetitions": 1000
+  },
+  "calibration": {
+    "premium": {
+      "bins": [
+        {
+          "bin": 2,
+          "n": 1,
+          "observed": 0.0,
+          "predicted": 0.2787899455302899
+        },
+        {
+          "bin": 3,
+          "n": 3,
+          "observed": 0.0,
+          "predicted": 0.34805190668763125
+        },
+        {
+          "bin": 4,
+          "n": 2,
+          "observed": 0.5,
+          "predicted": 0.4338925606762275
+        },
+        {
+          "bin": 5,
+          "n": 3,
+          "observed": 0.3333333333333333,
+          "predicted": 0.5581358921036418
+        },
+        {
+          "bin": 6,
+          "n": 7,
+          "observed": 0.5714285714285714,
+          "predicted": 0.6521144956917847
+        },
+        {
+          "bin": 7,
+          "n": 186,
+          "observed": 0.6989247311827957,
+          "predicted": 0.7776706418429359
+        },
+        {
+          "bin": 8,
+          "n": 304,
+          "observed": 0.8914473684210527,
+          "predicted": 0.8413416094142273
+        },
+        {
+          "bin": 9,
+          "n": 17,
+          "observed": 0.8235294117647058,
+          "predicted": 0.906058199750939
+        }
+      ],
+      "brier": 0.14653471382994138
+    },
+    "standard": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 4,
+          "observed": 0.0,
+          "predicted": 0.08275311603148236
+        },
+        {
+          "bin": 1,
+          "n": 15,
+          "observed": 0.13333333333333333,
+          "predicted": 0.1706392916874697
+        },
+        {
+          "bin": 2,
+          "n": 23,
+          "observed": 0.13043478260869565,
+          "predicted": 0.2636355958907233
+        },
+        {
+          "bin": 3,
+          "n": 31,
+          "observed": 0.3225806451612903,
+          "predicted": 0.3444925968487416
+        },
+        {
+          "bin": 4,
+          "n": 24,
+          "observed": 0.4583333333333333,
+          "predicted": 0.4595669028266905
+        },
+        {
+          "bin": 5,
+          "n": 165,
+          "observed": 0.5757575757575758,
+          "predicted": 0.5686363585807536
+        },
+        {
+          "bin": 6,
+          "n": 191,
+          "observed": 0.6282722513089005,
+          "predicted": 0.6176551918729507
+        },
+        {
+          "bin": 7,
+          "n": 34,
+          "observed": 0.5882352941176471,
+          "predicted": 0.7530556787890382
+        },
+        {
+          "bin": 8,
+          "n": 36,
+          "observed": 0.75,
+          "predicted": 0.8255809955213906
+        }
+      ],
+      "brier": 0.22648253231623144
+    }
+  },
+  "chosen": {
+    "c": 10.0,
+    "mean_credits": 835,
+    "mean_premium": 156,
+    "mean_timeouts": 96.73333333333333,
+    "name": "numeric_C10.0",
+    "success_pct": 68.44486934353091,
+    "text": false
+  },
+  "deadline_s": 0.502,
+  "example": {
+    "hardest": {
+      "gain": 0.22214315729384698,
+      "premium": 0.2787899455302899,
+      "standard": 0.05664678823644292
+    },
+    "larger_upgrade": {
+      "gain": 0.5943448129103699,
+      "premium": 0.7524027908764798,
+      "standard": 0.15805797796610993
+    }
+  },
+  "fit": 2088,
+  "grid": [
+    {
+      "c": 0.1,
+      "mean_credits": 835,
+      "mean_premium": 156,
+      "mean_timeouts": 99.2,
+      "name": "numeric_C0.1",
+      "success_pct": 67.92861695347355,
+      "text": false
+    },
+    {
+      "c": 1.0,
+      "mean_credits": 835,
+      "mean_premium": 156,
+      "mean_timeouts": 97.23333333333333,
+      "name": "numeric_C1.0",
+      "success_pct": 68.31739961759082,
+      "text": false
+    },
+    {
+      "c": 10.0,
+      "mean_credits": 835,
+      "mean_premium": 156,
+      "mean_timeouts": 96.73333333333333,
+      "name": "numeric_C10.0",
+      "success_pct": 68.44486934353091,
+      "text": false
+    },
+    {
+      "c": 0.1,
+      "mean_credits": 835,
+      "mean_premium": 156,
+      "mean_timeouts": 96.83333333333333,
+      "name": "tfidf_C0.1",
+      "success_pct": 68.2727852135118,
+      "text": true
+    },
+    {
+      "c": 1.0,
+      "mean_credits": 834.9333333333333,
+      "mean_premium": 155.96666666666667,
+      "mean_timeouts": 98.7,
+      "name": "tfidf_C1.0",
+      "success_pct": 67.69279796048438,
+      "text": true
+    },
+    {
+      "c": 10.0,
+      "mean_credits": 834.8,
+      "mean_premium": 155.9,
+      "mean_timeouts": 105.1,
+      "name": "tfidf_C10.0",
+      "success_pct": 66.01657106437222,
+      "text": true
+    }
+  ],
+  "max_probability_error": 2.220446049250313e-16,
+  "meets_target": false,
+  "online": {
+    "chosen": "eta_0.05",
+    "eta": 0.05,
+    "paired_vs_exploring": {
+      "slow": {
+        "max_pp": 6.1185468451242855,
+        "mean_pp": 2.848948374760994,
+        "min_pp": 0.5736137667304035,
+        "ties": 0,
+        "wins": 30
+      },
+      "slow_sparse": {
+        "max_pp": 2.8680688336520035,
+        "mean_pp": 0.7966857871255565,
+        "min_pp": -1.3384321223709392,
+        "ties": 2,
+        "wins": 23
+      },
+      "stable": {
+        "max_pp": 1.5296367112810714,
+        "mean_pp": -0.19757807520713727,
+        "min_pp": -1.5296367112810714,
+        "ties": 2,
+        "wins": 8
+      },
+      "stable_sparse": {
+        "max_pp": 0.7648183556405428,
+        "mean_pp": -0.031867431485021316,
+        "min_pp": -1.147227533460807,
+        "ties": 3,
+        "wins": 14
+      }
+    },
+    "scenarios": {
+      "slow": {
+        "eta_0.05": {
+          "after": {
+            "credits": 312.6666666666667,
+            "n": 175,
+            "premium_pct": 39.333333333333336,
+            "success_pct": 69.46666666666667,
+            "timeouts": 30.533333333333335
+          },
+          "before": {
+            "credits": 287.2,
+            "n": 174,
+            "premium_pct": 32.52873563218391,
+            "success_pct": 68.73563218390804,
+            "timeouts": 31.4
+          },
+          "block_1": {
+            "credits": 165.06666666666666,
+            "n": 100,
+            "premium_pct": 32.53333333333333,
+            "success_pct": 69.06666666666666,
+            "timeouts": 17.8
+          },
+          "block_101": {
+            "credits": 162.2,
+            "n": 100,
+            "premium_pct": 31.1,
+            "success_pct": 62.53333333333333,
+            "timeouts": 25.233333333333334
+          },
+          "block_201": {
+            "credits": 133.26666666666668,
+            "n": 100,
+            "premium_pct": 16.633333333333333,
+            "success_pct": 49.63333333333333,
+            "timeouts": 41.03333333333333
+          },
+          "block_301": {
+            "credits": 131.13333333333333,
+            "n": 100,
+            "premium_pct": 15.566666666666666,
+            "success_pct": 58.53333333333333,
+            "timeouts": 31.166666666666668
+          },
+          "block_401": {
+            "credits": 182,
+            "n": 100,
+            "premium_pct": 41.0,
+            "success_pct": 70.53333333333333,
+            "timeouts": 15.6
+          },
+          "block_501": {
+            "credits": 60.06666666666667,
+            "n": 23,
+            "premium_pct": 80.57971014492753,
+            "success_pct": 74.92753623188406,
+            "timeouts": 2.1
+          },
+          "first_50": {
+            "credits": 81.6,
+            "n": 50,
+            "premium_pct": 31.6,
+            "success_pct": 67.93333333333334,
+            "timeouts": 9.433333333333334
+          },
+          "middle": {
+            "credits": 233.86666666666667,
+            "n": 174,
+            "premium_pct": 17.203065134099617,
+            "success_pct": 49.6360153256705,
+            "timeouts": 71
+          },
+          "overall": {
+            "credits": 833.7333333333333,
+            "n": 523,
+            "premium_pct": 29.706819630337797,
+            "success_pct": 62.625876354365836,
+            "timeouts": 132.93333333333334
+          },
+          "restart_50": {
+            "credits": 67.26666666666667,
+            "n": 50,
+            "premium_pct": 17.266666666666666,
+            "success_pct": 65.0,
+            "timeouts": 12.3
+          }
+        },
+        "eta_0.2": {
+          "after": {
+            "credits": 309.8666666666667,
+            "n": 175,
+            "premium_pct": 38.53333333333333,
+            "success_pct": 67.35238095238095,
+            "timeouts": 34.63333333333333
+          },
+          "before": {
+            "credits": 319.26666666666665,
+            "n": 174,
+            "premium_pct": 41.74329501915709,
+            "success_pct": 70.11494252873563,
+            "timeouts": 28.833333333333332
+          },
+          "block_1": {
+            "credits": 184.66666666666666,
+            "n": 100,
+            "premium_pct": 42.333333333333336,
+            "success_pct": 70.6,
+            "timeouts": 16.233333333333334
+          },
+          "block_101": {
+            "credits": 172.33333333333334,
+            "n": 100,
+            "premium_pct": 36.166666666666664,
+            "success_pct": 63.666666666666664,
+            "timeouts": 23.9
+          },
+          "block_201": {
+            "credits": 110.8,
+            "n": 100,
+            "premium_pct": 5.4,
+            "success_pct": 53.13333333333333,
+            "timeouts": 36.56666666666667
+          },
+          "block_301": {
+            "credits": 111.26666666666667,
+            "n": 100,
+            "premium_pct": 5.633333333333334,
+            "success_pct": 56.93333333333333,
+            "timeouts": 32.5
+          },
+          "block_401": {
+            "credits": 193.93333333333334,
+            "n": 100,
+            "premium_pct": 46.96666666666667,
+            "success_pct": 70.0,
+            "timeouts": 16.266666666666666
+          },
+          "block_501": {
+            "credits": 56.266666666666666,
+            "n": 23,
+            "premium_pct": 72.31884057971014,
+            "success_pct": 73.47826086956522,
+            "timeouts": 2.566666666666667
+          },
+          "first_50": {
+            "credits": 90.4,
+            "n": 50,
+            "premium_pct": 40.4,
+            "success_pct": 69.13333333333334,
+            "timeouts": 8.933333333333334
+          },
+          "middle": {
+            "credits": 200.13333333333333,
+            "n": 174,
+            "premium_pct": 7.509578544061303,
+            "success_pct": 52.509578544061306,
+            "timeouts": 64.56666666666666
+          },
+          "overall": {
+            "credits": 829.2666666666667,
+            "n": 523,
+            "premium_pct": 29.279796048438495,
+            "success_pct": 63.333333333333336,
+            "timeouts": 128.03333333333333
+          },
+          "restart_50": {
+            "credits": 56.86666666666667,
+            "n": 50,
+            "premium_pct": 6.866666666666666,
+            "success_pct": 59.53333333333333,
+            "timeouts": 15.166666666666666
+          }
+        },
+        "eta_0.5": {
+          "after": {
+            "credits": 290.06666666666666,
+            "n": 175,
+            "premium_pct": 32.87619047619047,
+            "success_pct": 64.4952380952381,
+            "timeouts": 39.86666666666667
+          },
+          "before": {
+            "credits": 350.1333333333333,
+            "n": 174,
+            "premium_pct": 50.61302681992337,
+            "success_pct": 70.99616858237547,
+            "timeouts": 26.9
+          },
+          "block_1": {
+            "credits": 198.33333333333334,
+            "n": 100,
+            "premium_pct": 49.166666666666664,
+            "success_pct": 71.2,
+            "timeouts": 15.333333333333334
+          },
+          "block_101": {
+            "credits": 184.73333333333332,
+            "n": 100,
+            "premium_pct": 42.36666666666667,
+            "success_pct": 65.26666666666667,
+            "timeouts": 21.8
+          },
+          "block_201": {
+            "credits": 104.26666666666667,
+            "n": 100,
+            "premium_pct": 2.1333333333333333,
+            "success_pct": 54.0,
+            "timeouts": 35.5
+          },
+          "block_301": {
+            "credits": 105.2,
+            "n": 100,
+            "premium_pct": 2.6,
+            "success_pct": 55.733333333333334,
+            "timeouts": 33.833333333333336
+          },
+          "block_401": {
+            "credits": 184.4,
+            "n": 100,
+            "premium_pct": 42.2,
+            "success_pct": 67.2,
+            "timeouts": 19.1
+          },
+          "block_501": {
+            "credits": 50.333333333333336,
+            "n": 23,
+            "premium_pct": 59.42028985507246,
+            "success_pct": 69.85507246376811,
+            "timeouts": 3.433333333333333
+          },
+          "first_50": {
+            "credits": 96.66666666666667,
+            "n": 50,
+            "premium_pct": 46.666666666666664,
+            "success_pct": 70.46666666666667,
+            "timeouts": 8.233333333333333
+          },
+          "middle": {
+            "credits": 187.06666666666666,
+            "n": 174,
+            "premium_pct": 3.754789272030651,
+            "success_pct": 53.486590038314176,
+            "timeouts": 62.233333333333334
+          },
+          "overall": {
+            "credits": 827.2666666666667,
+            "n": 523,
+            "premium_pct": 29.088591459528363,
+            "success_pct": 62.9955385595921,
+            "timeouts": 129
+          },
+          "restart_50": {
+            "credits": 52.86666666666667,
+            "n": 50,
+            "premium_pct": 2.8666666666666667,
+            "success_pct": 56.93333333333333,
+            "timeouts": 16.6
+          }
+        },
+        "exploring": {
+          "after": {
+            "credits": 271.93333333333334,
+            "n": 175,
+            "premium_pct": 27.695238095238096,
+            "success_pct": 67.5047619047619,
+            "timeouts": 34.03333333333333
+          },
+          "before": {
+            "credits": 283.06666666666666,
+            "n": 174,
+            "premium_pct": 31.340996168582375,
+            "success_pct": 68.63984674329502,
+            "timeouts": 31.5
+          },
+          "block_1": {
+            "credits": 162.86666666666667,
+            "n": 100,
+            "premium_pct": 31.433333333333334,
+            "success_pct": 68.96666666666667,
+            "timeouts": 17.866666666666667
+          },
+          "block_101": {
+            "credits": 161.86666666666667,
+            "n": 100,
+            "premium_pct": 30.933333333333334,
+            "success_pct": 62.1,
+            "timeouts": 25.6
+          },
+          "block_201": {
+            "credits": 161.46666666666667,
+            "n": 100,
+            "premium_pct": 30.733333333333334,
+            "success_pct": 42.733333333333334,
+            "timeouts": 48.43333333333333
+          },
+          "block_301": {
+            "credits": 159.4,
+            "n": 100,
+            "premium_pct": 29.7,
+            "success_pct": 56.9,
+            "timeouts": 32.7
+          },
+          "block_401": {
+            "credits": 154.86666666666667,
+            "n": 100,
+            "premium_pct": 27.433333333333334,
+            "success_pct": 67.1,
+            "timeouts": 19.1
+          },
+          "block_501": {
+            "credits": 34.53333333333333,
+            "n": 23,
+            "premium_pct": 25.07246376811594,
+            "success_pct": 64.4927536231884,
+            "timeouts": 4.866666666666666
+          },
+          "first_50": {
+            "credits": 80.46666666666667,
+            "n": 50,
+            "premium_pct": 30.466666666666665,
+            "success_pct": 67.8,
+            "timeouts": 9.566666666666666
+          },
+          "middle": {
+            "credits": 280,
+            "n": 174,
+            "premium_pct": 30.45977011494253,
+            "success_pct": 43.14176245210728,
+            "timeouts": 83.03333333333333
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 59.77692797960484,
+            "timeouts": 148.56666666666666
+          },
+          "restart_50": {
+            "credits": 78.93333333333334,
+            "n": 50,
+            "premium_pct": 28.933333333333334,
+            "success_pct": 69.86666666666666,
+            "timeouts": 9.566666666666666
+          }
+        },
+        "frozen": {
+          "after": {
+            "credits": 271.93333333333334,
+            "n": 175,
+            "premium_pct": 27.695238095238096,
+            "success_pct": 67.54285714285714,
+            "timeouts": 34.03333333333333
+          },
+          "before": {
+            "credits": 282.53333333333336,
+            "n": 174,
+            "premium_pct": 31.18773946360153,
+            "success_pct": 68.85057471264368,
+            "timeouts": 31.033333333333335
+          },
+          "block_1": {
+            "credits": 162.66666666666666,
+            "n": 100,
+            "premium_pct": 31.333333333333332,
+            "success_pct": 69.06666666666666,
+            "timeouts": 17.633333333333333
+          },
+          "block_101": {
+            "credits": 161.73333333333332,
+            "n": 100,
+            "premium_pct": 30.866666666666667,
+            "success_pct": 62.3,
+            "timeouts": 25.4
+          },
+          "block_201": {
+            "credits": 162,
+            "n": 100,
+            "premium_pct": 31.0,
+            "success_pct": 42.733333333333334,
+            "timeouts": 48.43333333333333
+          },
+          "block_301": {
+            "credits": 159.46666666666667,
+            "n": 100,
+            "premium_pct": 29.733333333333334,
+            "success_pct": 57.266666666666666,
+            "timeouts": 32.43333333333333
+          },
+          "block_401": {
+            "credits": 155,
+            "n": 100,
+            "premium_pct": 27.5,
+            "success_pct": 67.3,
+            "timeouts": 18.9
+          },
+          "block_501": {
+            "credits": 34.13333333333333,
+            "n": 23,
+            "premium_pct": 24.202898550724637,
+            "success_pct": 63.333333333333336,
+            "timeouts": 5.1
+          },
+          "first_50": {
+            "credits": 80.6,
+            "n": 50,
+            "premium_pct": 30.6,
+            "success_pct": 68.06666666666666,
+            "timeouts": 9.4
+          },
+          "middle": {
+            "credits": 280.53333333333336,
+            "n": 174,
+            "premium_pct": 30.613026819923373,
+            "success_pct": 43.23754789272031,
+            "timeouts": 82.83333333333333
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 59.89165073295092,
+            "timeouts": 147.9
+          },
+          "restart_50": {
+            "credits": 79.26666666666667,
+            "n": 50,
+            "premium_pct": 29.266666666666666,
+            "success_pct": 70.06666666666666,
+            "timeouts": 9.533333333333333
+          }
+        },
+        "thompson": {
+          "after": {
+            "credits": 304.26666666666665,
+            "n": 175,
+            "premium_pct": 36.93333333333333,
+            "success_pct": 64.70476190476191,
+            "timeouts": 39.9
+          },
+          "before": {
+            "credits": 301.6,
+            "n": 174,
+            "premium_pct": 36.666666666666664,
+            "success_pct": 64.21455938697318,
+            "timeouts": 39.86666666666667
+          },
+          "block_1": {
+            "credits": 172.86666666666667,
+            "n": 100,
+            "premium_pct": 36.43333333333333,
+            "success_pct": 63.96666666666667,
+            "timeouts": 23.633333333333333
+          },
+          "block_101": {
+            "credits": 166.33333333333334,
+            "n": 100,
+            "premium_pct": 33.166666666666664,
+            "success_pct": 58.53333333333333,
+            "timeouts": 29.066666666666666
+          },
+          "block_201": {
+            "credits": 111.66666666666667,
+            "n": 100,
+            "premium_pct": 5.833333333333333,
+            "success_pct": 51.6,
+            "timeouts": 38.2
+          },
+          "block_301": {
+            "credits": 117.93333333333334,
+            "n": 100,
+            "premium_pct": 8.966666666666667,
+            "success_pct": 55.96666666666667,
+            "timeouts": 33.93333333333333
+          },
+          "block_401": {
+            "credits": 185.2,
+            "n": 100,
+            "premium_pct": 42.6,
+            "success_pct": 65.7,
+            "timeouts": 21
+          },
+          "block_501": {
+            "credits": 54.4,
+            "n": 23,
+            "premium_pct": 68.26086956521739,
+            "success_pct": 72.02898550724638,
+            "timeouts": 2.8666666666666667
+          },
+          "first_50": {
+            "credits": 81.73333333333333,
+            "n": 50,
+            "premium_pct": 31.733333333333334,
+            "success_pct": 61.8,
+            "timeouts": 12.9
+          },
+          "middle": {
+            "credits": 202.53333333333333,
+            "n": 174,
+            "premium_pct": 8.199233716475096,
+            "success_pct": 50.21072796934866,
+            "timeouts": 68.93333333333334
+          },
+          "overall": {
+            "credits": 808.4,
+            "n": 523,
+            "premium_pct": 27.2848948374761,
+            "success_pct": 59.719566602931806,
+            "timeouts": 148.7
+          },
+          "restart_50": {
+            "credits": 61.93333333333333,
+            "n": 50,
+            "premium_pct": 11.933333333333334,
+            "success_pct": 59.53333333333333,
+            "timeouts": 15.4
+          }
+        }
+      },
+      "slow_sparse": {
+        "eta_0.05": {
+          "after": {
+            "credits": 284.53333333333336,
+            "n": 175,
+            "premium_pct": 31.295238095238094,
+            "success_pct": 68.34285714285714,
+            "timeouts": 33.06666666666667
+          },
+          "before": {
+            "credits": 283.6666666666667,
+            "n": 174,
+            "premium_pct": 31.513409961685824,
+            "success_pct": 68.75478927203065,
+            "timeouts": 31.333333333333332
+          },
+          "block_1": {
+            "credits": 163,
+            "n": 100,
+            "premium_pct": 31.5,
+            "success_pct": 69.0,
+            "timeouts": 17.833333333333332
+          },
+          "block_101": {
+            "credits": 162.93333333333334,
+            "n": 100,
+            "premium_pct": 31.466666666666665,
+            "success_pct": 62.06666666666667,
+            "timeouts": 25.733333333333334
+          },
+          "block_201": {
+            "credits": 154.66666666666666,
+            "n": 100,
+            "premium_pct": 27.333333333333332,
+            "success_pct": 44.0,
+            "timeouts": 47.03333333333333
+          },
+          "block_301": {
+            "credits": 146.26666666666668,
+            "n": 100,
+            "premium_pct": 23.133333333333333,
+            "success_pct": 57.2,
+            "timeouts": 32.333333333333336
+          },
+          "block_401": {
+            "credits": 161.93333333333334,
+            "n": 100,
+            "premium_pct": 30.966666666666665,
+            "success_pct": 68.23333333333333,
+            "timeouts": 18.166666666666668
+          },
+          "block_501": {
+            "credits": 45.93333333333333,
+            "n": 23,
+            "premium_pct": 49.85507246376812,
+            "success_pct": 70.86956521739131,
+            "timeouts": 3.6
+          },
+          "first_50": {
+            "credits": 80.33333333333333,
+            "n": 50,
+            "premium_pct": 30.333333333333332,
+            "success_pct": 67.93333333333334,
+            "timeouts": 9.5
+          },
+          "middle": {
+            "credits": 266.53333333333336,
+            "n": 174,
+            "premium_pct": 26.590038314176248,
+            "success_pct": 44.57854406130268,
+            "timeouts": 80.3
+          },
+          "overall": {
+            "credits": 834.7333333333333,
+            "n": 523,
+            "premium_pct": 29.802421924792863,
+            "success_pct": 60.5736137667304,
+            "timeouts": 144.7
+          },
+          "restart_50": {
+            "credits": 73.26666666666667,
+            "n": 50,
+            "premium_pct": 23.266666666666666,
+            "success_pct": 67.53333333333333,
+            "timeouts": 10.766666666666667
+          }
+        },
+        "eta_0.2": {
+          "after": {
+            "credits": 273.06666666666666,
+            "n": 175,
+            "premium_pct": 28.01904761904762,
+            "success_pct": 65.80952380952381,
+            "timeouts": 37.733333333333334
+          },
+          "before": {
+            "credits": 295.4,
+            "n": 174,
+            "premium_pct": 34.88505747126437,
+            "success_pct": 69.11877394636015,
+            "timeouts": 30.966666666666665
+          },
+          "block_1": {
+            "credits": 166.06666666666666,
+            "n": 100,
+            "premium_pct": 33.03333333333333,
+            "success_pct": 69.13333333333334,
+            "timeouts": 17.933333333333334
+          },
+          "block_101": {
+            "credits": 175.4,
+            "n": 100,
+            "premium_pct": 37.7,
+            "success_pct": 61.03333333333333,
+            "timeouts": 26.9
+          },
+          "block_201": {
+            "credits": 138.73333333333332,
+            "n": 100,
+            "premium_pct": 19.366666666666667,
+            "success_pct": 47.53333333333333,
+            "timeouts": 43.2
+          },
+          "block_301": {
+            "credits": 123.13333333333334,
+            "n": 100,
+            "premium_pct": 11.566666666666666,
+            "success_pct": 57.13333333333333,
+            "timeouts": 32.6
+          },
+          "block_401": {
+            "credits": 156.93333333333334,
+            "n": 100,
+            "premium_pct": 28.466666666666665,
+            "success_pct": 66.36666666666666,
+            "timeouts": 20.233333333333334
+          },
+          "block_501": {
+            "credits": 51.6,
+            "n": 23,
+            "premium_pct": 62.17391304347826,
+            "success_pct": 71.44927536231884,
+            "timeouts": 3.066666666666667
+          },
+          "first_50": {
+            "credits": 80.4,
+            "n": 50,
+            "premium_pct": 30.4,
+            "success_pct": 67.66666666666667,
+            "timeouts": 9.633333333333333
+          },
+          "middle": {
+            "credits": 243.4,
+            "n": 174,
+            "premium_pct": 19.942528735632184,
+            "success_pct": 47.241379310344826,
+            "timeouts": 75.23333333333333
+          },
+          "overall": {
+            "credits": 811.8666666666667,
+            "n": 523,
+            "premium_pct": 27.61631612492033,
+            "success_pct": 60.73295092415551,
+            "timeouts": 143.93333333333334
+          },
+          "restart_50": {
+            "credits": 61.86666666666667,
+            "n": 50,
+            "premium_pct": 11.866666666666667,
+            "success_pct": 62.333333333333336,
+            "timeouts": 13.833333333333334
+          }
+        },
+        "eta_0.5": {
+          "after": {
+            "credits": 219.8,
+            "n": 175,
+            "premium_pct": 12.8,
+            "success_pct": 59.25714285714286,
+            "timeouts": 50.43333333333333
+          },
+          "before": {
+            "credits": 318.2,
+            "n": 174,
+            "premium_pct": 41.4367816091954,
+            "success_pct": 69.67432950191571,
+            "timeouts": 29.633333333333333
+          },
+          "block_1": {
+            "credits": 175.2,
+            "n": 100,
+            "premium_pct": 37.6,
+            "success_pct": 69.53333333333333,
+            "timeouts": 17.466666666666665
+          },
+          "block_101": {
+            "credits": 195.73333333333332,
+            "n": 100,
+            "premium_pct": 47.86666666666667,
+            "success_pct": 59.6,
+            "timeouts": 28.866666666666667
+          },
+          "block_201": {
+            "credits": 123.73333333333333,
+            "n": 100,
+            "premium_pct": 11.866666666666667,
+            "success_pct": 49.53333333333333,
+            "timeouts": 40.9
+          },
+          "block_301": {
+            "credits": 111.8,
+            "n": 100,
+            "premium_pct": 5.9,
+            "success_pct": 55.833333333333336,
+            "timeouts": 33.833333333333336
+          },
+          "block_401": {
+            "credits": 125.6,
+            "n": 100,
+            "premium_pct": 12.8,
+            "success_pct": 59.0,
+            "timeouts": 28.5
+          },
+          "block_501": {
+            "credits": 35.2,
+            "n": 23,
+            "premium_pct": 26.52173913043478,
+            "success_pct": 62.028985507246375,
+            "timeouts": 5.433333333333334
+          },
+          "first_50": {
+            "credits": 81.86666666666666,
+            "n": 50,
+            "premium_pct": 31.866666666666667,
+            "success_pct": 68.0,
+            "timeouts": 9.466666666666667
+          },
+          "middle": {
+            "credits": 229.26666666666668,
+            "n": 174,
+            "premium_pct": 15.881226053639846,
+            "success_pct": 47.60536398467433,
+            "timeouts": 74.93333333333334
+          },
+          "overall": {
+            "credits": 767.2666666666667,
+            "n": 523,
+            "premium_pct": 23.352453792224345,
+            "success_pct": 58.84639898024219,
+            "timeouts": 155
+          },
+          "restart_50": {
+            "credits": 56.53333333333333,
+            "n": 50,
+            "premium_pct": 6.533333333333333,
+            "success_pct": 58.53333333333333,
+            "timeouts": 15.833333333333334
+          }
+        },
+        "exploring": {
+          "after": {
+            "credits": 271.93333333333334,
+            "n": 175,
+            "premium_pct": 27.695238095238096,
+            "success_pct": 67.5047619047619,
+            "timeouts": 34.03333333333333
+          },
+          "before": {
+            "credits": 283.06666666666666,
+            "n": 174,
+            "premium_pct": 31.340996168582375,
+            "success_pct": 68.63984674329502,
+            "timeouts": 31.5
+          },
+          "block_1": {
+            "credits": 162.86666666666667,
+            "n": 100,
+            "premium_pct": 31.433333333333334,
+            "success_pct": 68.96666666666667,
+            "timeouts": 17.866666666666667
+          },
+          "block_101": {
+            "credits": 161.86666666666667,
+            "n": 100,
+            "premium_pct": 30.933333333333334,
+            "success_pct": 62.1,
+            "timeouts": 25.6
+          },
+          "block_201": {
+            "credits": 161.46666666666667,
+            "n": 100,
+            "premium_pct": 30.733333333333334,
+            "success_pct": 42.733333333333334,
+            "timeouts": 48.43333333333333
+          },
+          "block_301": {
+            "credits": 159.4,
+            "n": 100,
+            "premium_pct": 29.7,
+            "success_pct": 56.9,
+            "timeouts": 32.7
+          },
+          "block_401": {
+            "credits": 154.86666666666667,
+            "n": 100,
+            "premium_pct": 27.433333333333334,
+            "success_pct": 67.1,
+            "timeouts": 19.1
+          },
+          "block_501": {
+            "credits": 34.53333333333333,
+            "n": 23,
+            "premium_pct": 25.07246376811594,
+            "success_pct": 64.4927536231884,
+            "timeouts": 4.866666666666666
+          },
+          "first_50": {
+            "credits": 80.46666666666667,
+            "n": 50,
+            "premium_pct": 30.466666666666665,
+            "success_pct": 67.8,
+            "timeouts": 9.566666666666666
+          },
+          "middle": {
+            "credits": 280,
+            "n": 174,
+            "premium_pct": 30.45977011494253,
+            "success_pct": 43.14176245210728,
+            "timeouts": 83.03333333333333
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 59.77692797960484,
+            "timeouts": 148.56666666666666
+          },
+          "restart_50": {
+            "credits": 78.93333333333334,
+            "n": 50,
+            "premium_pct": 28.933333333333334,
+            "success_pct": 69.86666666666666,
+            "timeouts": 9.566666666666666
+          }
+        },
+        "frozen": {
+          "after": {
+            "credits": 271.93333333333334,
+            "n": 175,
+            "premium_pct": 27.695238095238096,
+            "success_pct": 67.54285714285714,
+            "timeouts": 34.03333333333333
+          },
+          "before": {
+            "credits": 282.53333333333336,
+            "n": 174,
+            "premium_pct": 31.18773946360153,
+            "success_pct": 68.85057471264368,
+            "timeouts": 31.033333333333335
+          },
+          "block_1": {
+            "credits": 162.66666666666666,
+            "n": 100,
+            "premium_pct": 31.333333333333332,
+            "success_pct": 69.06666666666666,
+            "timeouts": 17.633333333333333
+          },
+          "block_101": {
+            "credits": 161.73333333333332,
+            "n": 100,
+            "premium_pct": 30.866666666666667,
+            "success_pct": 62.3,
+            "timeouts": 25.4
+          },
+          "block_201": {
+            "credits": 162,
+            "n": 100,
+            "premium_pct": 31.0,
+            "success_pct": 42.733333333333334,
+            "timeouts": 48.43333333333333
+          },
+          "block_301": {
+            "credits": 159.46666666666667,
+            "n": 100,
+            "premium_pct": 29.733333333333334,
+            "success_pct": 57.266666666666666,
+            "timeouts": 32.43333333333333
+          },
+          "block_401": {
+            "credits": 155,
+            "n": 100,
+            "premium_pct": 27.5,
+            "success_pct": 67.3,
+            "timeouts": 18.9
+          },
+          "block_501": {
+            "credits": 34.13333333333333,
+            "n": 23,
+            "premium_pct": 24.202898550724637,
+            "success_pct": 63.333333333333336,
+            "timeouts": 5.1
+          },
+          "first_50": {
+            "credits": 80.6,
+            "n": 50,
+            "premium_pct": 30.6,
+            "success_pct": 68.06666666666666,
+            "timeouts": 9.4
+          },
+          "middle": {
+            "credits": 280.53333333333336,
+            "n": 174,
+            "premium_pct": 30.613026819923373,
+            "success_pct": 43.23754789272031,
+            "timeouts": 82.83333333333333
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 59.89165073295092,
+            "timeouts": 147.9
+          },
+          "restart_50": {
+            "credits": 79.26666666666667,
+            "n": 50,
+            "premium_pct": 29.266666666666666,
+            "success_pct": 70.06666666666666,
+            "timeouts": 9.533333333333333
+          }
+        },
+        "thompson": {
+          "after": {
+            "credits": 270,
+            "n": 175,
+            "premium_pct": 27.142857142857142,
+            "success_pct": 61.44761904761905,
+            "timeouts": 46.166666666666664
+          },
+          "before": {
+            "credits": 269.6666666666667,
+            "n": 174,
+            "premium_pct": 27.490421455938698,
+            "success_pct": 61.89655172413793,
+            "timeouts": 45.233333333333334
+          },
+          "block_1": {
+            "credits": 149.26666666666668,
+            "n": 100,
+            "premium_pct": 24.633333333333333,
+            "success_pct": 60.93333333333333,
+            "timeouts": 27.3
+          },
+          "block_101": {
+            "credits": 162.66666666666666,
+            "n": 100,
+            "premium_pct": 31.333333333333332,
+            "success_pct": 56.4,
+            "timeouts": 31.866666666666667
+          },
+          "block_201": {
+            "credits": 134.66666666666666,
+            "n": 100,
+            "premium_pct": 17.333333333333332,
+            "success_pct": 46.1,
+            "timeouts": 45.36666666666667
+          },
+          "block_301": {
+            "credits": 118.66666666666667,
+            "n": 100,
+            "premium_pct": 9.333333333333334,
+            "success_pct": 54.233333333333334,
+            "timeouts": 35.666666666666664
+          },
+          "block_401": {
+            "credits": 160.06666666666666,
+            "n": 100,
+            "premium_pct": 30.033333333333335,
+            "success_pct": 61.93333333333333,
+            "timeouts": 25.333333333333332
+          },
+          "block_501": {
+            "credits": 47.666666666666664,
+            "n": 23,
+            "premium_pct": 53.6231884057971,
+            "success_pct": 66.95652173913044,
+            "timeouts": 4.2
+          },
+          "first_50": {
+            "credits": 72.06666666666666,
+            "n": 50,
+            "premium_pct": 22.066666666666666,
+            "success_pct": 60.2,
+            "timeouts": 14.366666666666667
+          },
+          "middle": {
+            "credits": 233.33333333333334,
+            "n": 174,
+            "premium_pct": 17.049808429118773,
+            "success_pct": 45.842911877394634,
+            "timeouts": 78.33333333333333
+          },
+          "overall": {
+            "credits": 773,
+            "n": 523,
+            "premium_pct": 23.90057361376673,
+            "success_pct": 56.40535372848948,
+            "timeouts": 169.73333333333332
+          },
+          "restart_50": {
+            "credits": 59.93333333333333,
+            "n": 50,
+            "premium_pct": 9.933333333333334,
+            "success_pct": 58.06666666666667,
+            "timeouts": 15.933333333333334
+          }
+        }
+      },
+      "stable": {
+        "eta_0.05": {
+          "after": {
+            "credits": 263.2,
+            "n": 175,
+            "premium_pct": 25.2,
+            "success_pct": 66.28571428571429,
+            "timeouts": 36.43333333333333
+          },
+          "before": {
+            "credits": 287.2,
+            "n": 174,
+            "premium_pct": 32.52873563218391,
+            "success_pct": 68.73563218390804,
+            "timeouts": 31.4
+          },
+          "block_1": {
+            "credits": 165.06666666666666,
+            "n": 100,
+            "premium_pct": 32.53333333333333,
+            "success_pct": 69.06666666666666,
+            "timeouts": 17.8
+          },
+          "block_101": {
+            "credits": 164.93333333333334,
+            "n": 100,
+            "premium_pct": 32.46666666666667,
+            "success_pct": 68.46666666666667,
+            "timeouts": 17.933333333333334
+          },
+          "block_201": {
+            "credits": 163.4,
+            "n": 100,
+            "premium_pct": 31.7,
+            "success_pct": 69.1,
+            "timeouts": 18.6
+          },
+          "block_301": {
+            "credits": 161.2,
+            "n": 100,
+            "premium_pct": 30.6,
+            "success_pct": 69.53333333333333,
+            "timeouts": 18.533333333333335
+          },
+          "block_401": {
+            "credits": 149,
+            "n": 100,
+            "premium_pct": 24.5,
+            "success_pct": 65.6,
+            "timeouts": 20.766666666666666
+          },
+          "block_501": {
+            "credits": 31.4,
+            "n": 23,
+            "premium_pct": 18.26086956521739,
+            "success_pct": 61.88405797101449,
+            "timeouts": 5.466666666666667
+          },
+          "first_50": {
+            "credits": 81.6,
+            "n": 50,
+            "premium_pct": 31.6,
+            "success_pct": 67.93333333333334,
+            "timeouts": 9.433333333333334
+          },
+          "middle": {
+            "credits": 284.6,
+            "n": 174,
+            "premium_pct": 31.7816091954023,
+            "success_pct": 69.19540229885058,
+            "timeouts": 31.266666666666666
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 68.06883365200765,
+            "timeouts": 99.1
+          },
+          "restart_50": {
+            "credits": 79.2,
+            "n": 50,
+            "premium_pct": 29.2,
+            "success_pct": 69.8,
+            "timeouts": 9.666666666666666
+          }
+        },
+        "eta_0.2": {
+          "after": {
+            "credits": 229.06666666666666,
+            "n": 175,
+            "premium_pct": 15.447619047619048,
+            "success_pct": 62.78095238095238,
+            "timeouts": 43.86666666666667
+          },
+          "before": {
+            "credits": 319.26666666666665,
+            "n": 174,
+            "premium_pct": 41.74329501915709,
+            "success_pct": 70.11494252873563,
+            "timeouts": 28.833333333333332
+          },
+          "block_1": {
+            "credits": 184.66666666666666,
+            "n": 100,
+            "premium_pct": 42.333333333333336,
+            "success_pct": 70.6,
+            "timeouts": 16.233333333333334
+          },
+          "block_101": {
+            "credits": 182.66666666666666,
+            "n": 100,
+            "premium_pct": 41.333333333333336,
+            "success_pct": 69.53333333333333,
+            "timeouts": 16.833333333333332
+          },
+          "block_201": {
+            "credits": 164.26666666666668,
+            "n": 100,
+            "premium_pct": 32.13333333333333,
+            "success_pct": 67.73333333333333,
+            "timeouts": 19.966666666666665
+          },
+          "block_301": {
+            "credits": 149.6,
+            "n": 100,
+            "premium_pct": 24.8,
+            "success_pct": 66.76666666666667,
+            "timeouts": 21.733333333333334
+          },
+          "block_401": {
+            "credits": 126.86666666666666,
+            "n": 100,
+            "premium_pct": 13.433333333333334,
+            "success_pct": 61.766666666666666,
+            "timeouts": 25.333333333333332
+          },
+          "block_501": {
+            "credits": 26.933333333333334,
+            "n": 23,
+            "premium_pct": 8.550724637681158,
+            "success_pct": 58.69565217391305,
+            "timeouts": 6.5
+          },
+          "first_50": {
+            "credits": 90.4,
+            "n": 50,
+            "premium_pct": 40.4,
+            "success_pct": 69.13333333333334,
+            "timeouts": 8.933333333333334
+          },
+          "middle": {
+            "credits": 286.6666666666667,
+            "n": 174,
+            "premium_pct": 32.37547892720306,
+            "success_pct": 67.83524904214559,
+            "timeouts": 33.9
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 66.90248565965584,
+            "timeouts": 106.6
+          },
+          "restart_50": {
+            "credits": 72.46666666666667,
+            "n": 50,
+            "premium_pct": 22.466666666666665,
+            "success_pct": 66.93333333333334,
+            "timeouts": 11.333333333333334
+          }
+        },
+        "eta_0.5": {
+          "after": {
+            "credits": 209.33333333333334,
+            "n": 175,
+            "premium_pct": 9.80952380952381,
+            "success_pct": 59.695238095238096,
+            "timeouts": 50.266666666666666
+          },
+          "before": {
+            "credits": 350.1333333333333,
+            "n": 174,
+            "premium_pct": 50.61302681992337,
+            "success_pct": 70.99616858237547,
+            "timeouts": 26.9
+          },
+          "block_1": {
+            "credits": 198.33333333333334,
+            "n": 100,
+            "premium_pct": 49.166666666666664,
+            "success_pct": 71.2,
+            "timeouts": 15.333333333333334
+          },
+          "block_101": {
+            "credits": 201.53333333333333,
+            "n": 100,
+            "premium_pct": 50.766666666666666,
+            "success_pct": 70.23333333333333,
+            "timeouts": 16.033333333333335
+          },
+          "block_201": {
+            "credits": 159.46666666666667,
+            "n": 100,
+            "premium_pct": 29.733333333333334,
+            "success_pct": 65.4,
+            "timeouts": 22.066666666666666
+          },
+          "block_301": {
+            "credits": 134.8,
+            "n": 100,
+            "premium_pct": 17.4,
+            "success_pct": 63.1,
+            "timeouts": 25.7
+          },
+          "block_401": {
+            "credits": 116.33333333333333,
+            "n": 100,
+            "premium_pct": 8.166666666666666,
+            "success_pct": 58.766666666666666,
+            "timeouts": 29.1
+          },
+          "block_501": {
+            "credits": 24.533333333333335,
+            "n": 23,
+            "premium_pct": 3.333333333333333,
+            "success_pct": 55.94202898550725,
+            "timeouts": 7.166666666666667
+          },
+          "first_50": {
+            "credits": 96.66666666666667,
+            "n": 50,
+            "premium_pct": 46.666666666666664,
+            "success_pct": 70.46666666666667,
+            "timeouts": 8.233333333333333
+          },
+          "middle": {
+            "credits": 275.53333333333336,
+            "n": 174,
+            "premium_pct": 29.17624521072797,
+            "success_pct": 65.26819923371647,
+            "timeouts": 38.233333333333334
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 65.30911408540472,
+            "timeouts": 115.4
+          },
+          "restart_50": {
+            "credits": 66.13333333333334,
+            "n": 50,
+            "premium_pct": 16.133333333333333,
+            "success_pct": 63.4,
+            "timeouts": 13.266666666666667
+          }
+        },
+        "exploring": {
+          "after": {
+            "credits": 271.93333333333334,
+            "n": 175,
+            "premium_pct": 27.695238095238096,
+            "success_pct": 67.5047619047619,
+            "timeouts": 34.03333333333333
+          },
+          "before": {
+            "credits": 283.06666666666666,
+            "n": 174,
+            "premium_pct": 31.340996168582375,
+            "success_pct": 68.63984674329502,
+            "timeouts": 31.5
+          },
+          "block_1": {
+            "credits": 162.86666666666667,
+            "n": 100,
+            "premium_pct": 31.433333333333334,
+            "success_pct": 68.96666666666667,
+            "timeouts": 17.866666666666667
+          },
+          "block_101": {
+            "credits": 161.86666666666667,
+            "n": 100,
+            "premium_pct": 30.933333333333334,
+            "success_pct": 68.26666666666667,
+            "timeouts": 18.033333333333335
+          },
+          "block_201": {
+            "credits": 161.46666666666667,
+            "n": 100,
+            "premium_pct": 30.733333333333334,
+            "success_pct": 68.73333333333333,
+            "timeouts": 19.033333333333335
+          },
+          "block_301": {
+            "credits": 159.4,
+            "n": 100,
+            "premium_pct": 29.7,
+            "success_pct": 69.13333333333334,
+            "timeouts": 18.733333333333334
+          },
+          "block_401": {
+            "credits": 154.86666666666667,
+            "n": 100,
+            "premium_pct": 27.433333333333334,
+            "success_pct": 67.1,
+            "timeouts": 19.1
+          },
+          "block_501": {
+            "credits": 34.53333333333333,
+            "n": 23,
+            "premium_pct": 25.07246376811594,
+            "success_pct": 64.4927536231884,
+            "timeouts": 4.866666666666666
+          },
+          "first_50": {
+            "credits": 80.46666666666667,
+            "n": 50,
+            "premium_pct": 30.466666666666665,
+            "success_pct": 67.8,
+            "timeouts": 9.566666666666666
+          },
+          "middle": {
+            "credits": 280,
+            "n": 174,
+            "premium_pct": 30.45977011494253,
+            "success_pct": 68.65900383141762,
+            "timeouts": 32.1
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 68.26641172721479,
+            "timeouts": 97.63333333333334
+          },
+          "restart_50": {
+            "credits": 78.93333333333334,
+            "n": 50,
+            "premium_pct": 28.933333333333334,
+            "success_pct": 69.86666666666666,
+            "timeouts": 9.566666666666666
+          }
+        },
+        "frozen": {
+          "after": {
+            "credits": 271.93333333333334,
+            "n": 175,
+            "premium_pct": 27.695238095238096,
+            "success_pct": 67.54285714285714,
+            "timeouts": 34.03333333333333
+          },
+          "before": {
+            "credits": 282.53333333333336,
+            "n": 174,
+            "premium_pct": 31.18773946360153,
+            "success_pct": 68.85057471264368,
+            "timeouts": 31.033333333333335
+          },
+          "block_1": {
+            "credits": 162.66666666666666,
+            "n": 100,
+            "premium_pct": 31.333333333333332,
+            "success_pct": 69.06666666666666,
+            "timeouts": 17.633333333333333
+          },
+          "block_101": {
+            "credits": 161.73333333333332,
+            "n": 100,
+            "premium_pct": 30.866666666666667,
+            "success_pct": 68.63333333333334,
+            "timeouts": 17.733333333333334
+          },
+          "block_201": {
+            "credits": 162,
+            "n": 100,
+            "premium_pct": 31.0,
+            "success_pct": 68.93333333333334,
+            "timeouts": 18.833333333333332
+          },
+          "block_301": {
+            "credits": 159.46666666666667,
+            "n": 100,
+            "premium_pct": 29.733333333333334,
+            "success_pct": 69.46666666666667,
+            "timeouts": 18.533333333333335
+          },
+          "block_401": {
+            "credits": 155,
+            "n": 100,
+            "premium_pct": 27.5,
+            "success_pct": 67.3,
+            "timeouts": 18.9
+          },
+          "block_501": {
+            "credits": 34.13333333333333,
+            "n": 23,
+            "premium_pct": 24.202898550724637,
+            "success_pct": 63.333333333333336,
+            "timeouts": 5.1
+          },
+          "first_50": {
+            "credits": 80.6,
+            "n": 50,
+            "premium_pct": 30.6,
+            "success_pct": 68.06666666666666,
+            "timeouts": 9.4
+          },
+          "middle": {
+            "credits": 280.53333333333336,
+            "n": 174,
+            "premium_pct": 30.613026819923373,
+            "success_pct": 68.9463601532567,
+            "timeouts": 31.666666666666668
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 68.44486934353091,
+            "timeouts": 96.73333333333333
+          },
+          "restart_50": {
+            "credits": 79.26666666666667,
+            "n": 50,
+            "premium_pct": 29.266666666666666,
+            "success_pct": 70.06666666666666,
+            "timeouts": 9.533333333333333
+          }
+        },
+        "thompson": {
+          "after": {
+            "credits": 265.26666666666665,
+            "n": 175,
+            "premium_pct": 25.79047619047619,
+            "success_pct": 62.87619047619047,
+            "timeouts": 44.1
+          },
+          "before": {
+            "credits": 301.6,
+            "n": 174,
+            "premium_pct": 36.666666666666664,
+            "success_pct": 64.21455938697318,
+            "timeouts": 39.86666666666667
+          },
+          "block_1": {
+            "credits": 172.86666666666667,
+            "n": 100,
+            "premium_pct": 36.43333333333333,
+            "success_pct": 63.96666666666667,
+            "timeouts": 23.633333333333333
+          },
+          "block_101": {
+            "credits": 172.06666666666666,
+            "n": 100,
+            "premium_pct": 36.03333333333333,
+            "success_pct": 64.0,
+            "timeouts": 22.5
+          },
+          "block_201": {
+            "credits": 154.13333333333333,
+            "n": 100,
+            "premium_pct": 27.066666666666666,
+            "success_pct": 62.46666666666667,
+            "timeouts": 26.066666666666666
+          },
+          "block_301": {
+            "credits": 150,
+            "n": 100,
+            "premium_pct": 25.0,
+            "success_pct": 63.46666666666667,
+            "timeouts": 25.4
+          },
+          "block_401": {
+            "credits": 151.2,
+            "n": 100,
+            "premium_pct": 25.6,
+            "success_pct": 62.733333333333334,
+            "timeouts": 24.9
+          },
+          "block_501": {
+            "credits": 34.06666666666667,
+            "n": 23,
+            "premium_pct": 24.057971014492754,
+            "success_pct": 61.15942028985507,
+            "timeouts": 5.766666666666667
+          },
+          "first_50": {
+            "credits": 81.73333333333333,
+            "n": 50,
+            "premium_pct": 31.733333333333334,
+            "success_pct": 61.8,
+            "timeouts": 12.9
+          },
+          "middle": {
+            "credits": 267.46666666666664,
+            "n": 174,
+            "premium_pct": 26.85823754789272,
+            "success_pct": 62.60536398467433,
+            "timeouts": 44.3
+          },
+          "overall": {
+            "credits": 834.3333333333334,
+            "n": 523,
+            "premium_pct": 29.764181007010837,
+            "success_pct": 63.231357552581265,
+            "timeouts": 128.26666666666668
+          },
+          "restart_50": {
+            "credits": 76.4,
+            "n": 50,
+            "premium_pct": 26.4,
+            "success_pct": 63.8,
+            "timeouts": 12.966666666666667
+          }
+        }
+      },
+      "stable_sparse": {
+        "eta_0.05": {
+          "after": {
+            "credits": 267.93333333333334,
+            "n": 175,
+            "premium_pct": 26.552380952380954,
+            "success_pct": 66.95238095238095,
+            "timeouts": 35
+          },
+          "before": {
+            "credits": 283.6666666666667,
+            "n": 174,
+            "premium_pct": 31.513409961685824,
+            "success_pct": 68.75478927203065,
+            "timeouts": 31.333333333333332
+          },
+          "block_1": {
+            "credits": 163,
+            "n": 100,
+            "premium_pct": 31.5,
+            "success_pct": 69.0,
+            "timeouts": 17.833333333333332
+          },
+          "block_101": {
+            "credits": 162.93333333333334,
+            "n": 100,
+            "premium_pct": 31.466666666666665,
+            "success_pct": 68.5,
+            "timeouts": 17.9
+          },
+          "block_201": {
+            "credits": 163.26666666666668,
+            "n": 100,
+            "premium_pct": 31.633333333333333,
+            "success_pct": 69.13333333333334,
+            "timeouts": 18.9
+          },
+          "block_301": {
+            "credits": 160.4,
+            "n": 100,
+            "premium_pct": 30.2,
+            "success_pct": 69.33333333333333,
+            "timeouts": 18.533333333333335
+          },
+          "block_401": {
+            "credits": 151.93333333333334,
+            "n": 100,
+            "premium_pct": 25.966666666666665,
+            "success_pct": 66.2,
+            "timeouts": 20
+          },
+          "block_501": {
+            "credits": 33.4,
+            "n": 23,
+            "premium_pct": 22.608695652173914,
+            "success_pct": 63.91304347826087,
+            "timeouts": 5.066666666666666
+          },
+          "first_50": {
+            "credits": 80.33333333333333,
+            "n": 50,
+            "premium_pct": 30.333333333333332,
+            "success_pct": 67.93333333333334,
+            "timeouts": 9.5
+          },
+          "middle": {
+            "credits": 283.3333333333333,
+            "n": 174,
+            "premium_pct": 31.417624521072796,
+            "success_pct": 69.00383141762453,
+            "timeouts": 31.9
+          },
+          "overall": {
+            "credits": 834.9333333333333,
+            "n": 523,
+            "premium_pct": 29.821542383683877,
+            "success_pct": 68.23454429572976,
+            "timeouts": 98.23333333333333
+          },
+          "restart_50": {
+            "credits": 79,
+            "n": 50,
+            "premium_pct": 29.0,
+            "success_pct": 70.0,
+            "timeouts": 9.433333333333334
+          }
+        },
+        "eta_0.2": {
+          "after": {
+            "credits": 247.86666666666667,
+            "n": 175,
+            "premium_pct": 20.81904761904762,
+            "success_pct": 64.36190476190475,
+            "timeouts": 40.6
+          },
+          "before": {
+            "credits": 295.4,
+            "n": 174,
+            "premium_pct": 34.88505747126437,
+            "success_pct": 69.11877394636015,
+            "timeouts": 30.966666666666665
+          },
+          "block_1": {
+            "credits": 166.06666666666666,
+            "n": 100,
+            "premium_pct": 33.03333333333333,
+            "success_pct": 69.13333333333334,
+            "timeouts": 17.933333333333334
+          },
+          "block_101": {
+            "credits": 175.4,
+            "n": 100,
+            "premium_pct": 37.7,
+            "success_pct": 68.86666666666666,
+            "timeouts": 17.166666666666668
+          },
+          "block_201": {
+            "credits": 170,
+            "n": 100,
+            "premium_pct": 35.0,
+            "success_pct": 69.46666666666667,
+            "timeouts": 18.1
+          },
+          "block_301": {
+            "credits": 154.6,
+            "n": 100,
+            "premium_pct": 27.3,
+            "success_pct": 67.26666666666667,
+            "timeouts": 21.066666666666666
+          },
+          "block_401": {
+            "credits": 139.4,
+            "n": 100,
+            "premium_pct": 19.7,
+            "success_pct": 63.833333333333336,
+            "timeouts": 22.833333333333332
+          },
+          "block_501": {
+            "credits": 29.466666666666665,
+            "n": 23,
+            "premium_pct": 14.057971014492754,
+            "success_pct": 59.130434782608695,
+            "timeouts": 6.266666666666667
+          },
+          "first_50": {
+            "credits": 80.4,
+            "n": 50,
+            "premium_pct": 30.4,
+            "success_pct": 67.66666666666667,
+            "timeouts": 9.633333333333333
+          },
+          "middle": {
+            "credits": 291.6666666666667,
+            "n": 174,
+            "premium_pct": 33.81226053639847,
+            "success_pct": 68.544061302682,
+            "timeouts": 31.8
+          },
+          "overall": {
+            "credits": 834.9333333333333,
+            "n": 523,
+            "premium_pct": 29.821542383683877,
+            "success_pct": 67.33588272785214,
+            "timeouts": 103.36666666666666
+          },
+          "restart_50": {
+            "credits": 75.73333333333333,
+            "n": 50,
+            "premium_pct": 25.733333333333334,
+            "success_pct": 67.86666666666666,
+            "timeouts": 10.933333333333334
+          }
+        },
+        "eta_0.5": {
+          "after": {
+            "credits": 218.6,
+            "n": 175,
+            "premium_pct": 12.457142857142857,
+            "success_pct": 60.38095238095238,
+            "timeouts": 49.03333333333333
+          },
+          "before": {
+            "credits": 318.2,
+            "n": 174,
+            "premium_pct": 41.4367816091954,
+            "success_pct": 69.67432950191571,
+            "timeouts": 29.633333333333333
+          },
+          "block_1": {
+            "credits": 175.2,
+            "n": 100,
+            "premium_pct": 37.6,
+            "success_pct": 69.53333333333333,
+            "timeouts": 17.466666666666665
+          },
+          "block_101": {
+            "credits": 195.73333333333332,
+            "n": 100,
+            "premium_pct": 47.86666666666667,
+            "success_pct": 69.8,
+            "timeouts": 16.033333333333335
+          },
+          "block_201": {
+            "credits": 171.26666666666668,
+            "n": 100,
+            "premium_pct": 35.63333333333333,
+            "success_pct": 67.2,
+            "timeouts": 20.033333333333335
+          },
+          "block_301": {
+            "credits": 144.66666666666666,
+            "n": 100,
+            "premium_pct": 22.333333333333332,
+            "success_pct": 63.53333333333333,
+            "timeouts": 25
+          },
+          "block_401": {
+            "credits": 116.86666666666666,
+            "n": 100,
+            "premium_pct": 8.433333333333334,
+            "success_pct": 58.96666666666667,
+            "timeouts": 28.833333333333332
+          },
+          "block_501": {
+            "credits": 30,
+            "n": 23,
+            "premium_pct": 15.217391304347826,
+            "success_pct": 59.130434782608695,
+            "timeouts": 6.433333333333334
+          },
+          "first_50": {
+            "credits": 81.86666666666666,
+            "n": 50,
+            "premium_pct": 31.866666666666667,
+            "success_pct": 68.0,
+            "timeouts": 9.466666666666667
+          },
+          "middle": {
+            "credits": 296.93333333333334,
+            "n": 174,
+            "premium_pct": 35.32567049808429,
+            "success_pct": 66.51340996168582,
+            "timeouts": 35.13333333333333
+          },
+          "overall": {
+            "credits": 833.7333333333333,
+            "n": 523,
+            "premium_pct": 29.706819630337797,
+            "success_pct": 65.51306564690886,
+            "timeouts": 113.8
+          },
+          "restart_50": {
+            "credits": 69,
+            "n": 50,
+            "premium_pct": 19.0,
+            "success_pct": 63.93333333333333,
+            "timeouts": 13.1
+          }
+        },
+        "exploring": {
+          "after": {
+            "credits": 271.93333333333334,
+            "n": 175,
+            "premium_pct": 27.695238095238096,
+            "success_pct": 67.5047619047619,
+            "timeouts": 34.03333333333333
+          },
+          "before": {
+            "credits": 283.06666666666666,
+            "n": 174,
+            "premium_pct": 31.340996168582375,
+            "success_pct": 68.63984674329502,
+            "timeouts": 31.5
+          },
+          "block_1": {
+            "credits": 162.86666666666667,
+            "n": 100,
+            "premium_pct": 31.433333333333334,
+            "success_pct": 68.96666666666667,
+            "timeouts": 17.866666666666667
+          },
+          "block_101": {
+            "credits": 161.86666666666667,
+            "n": 100,
+            "premium_pct": 30.933333333333334,
+            "success_pct": 68.26666666666667,
+            "timeouts": 18.033333333333335
+          },
+          "block_201": {
+            "credits": 161.46666666666667,
+            "n": 100,
+            "premium_pct": 30.733333333333334,
+            "success_pct": 68.73333333333333,
+            "timeouts": 19.033333333333335
+          },
+          "block_301": {
+            "credits": 159.4,
+            "n": 100,
+            "premium_pct": 29.7,
+            "success_pct": 69.13333333333334,
+            "timeouts": 18.733333333333334
+          },
+          "block_401": {
+            "credits": 154.86666666666667,
+            "n": 100,
+            "premium_pct": 27.433333333333334,
+            "success_pct": 67.1,
+            "timeouts": 19.1
+          },
+          "block_501": {
+            "credits": 34.53333333333333,
+            "n": 23,
+            "premium_pct": 25.07246376811594,
+            "success_pct": 64.4927536231884,
+            "timeouts": 4.866666666666666
+          },
+          "first_50": {
+            "credits": 80.46666666666667,
+            "n": 50,
+            "premium_pct": 30.466666666666665,
+            "success_pct": 67.8,
+            "timeouts": 9.566666666666666
+          },
+          "middle": {
+            "credits": 280,
+            "n": 174,
+            "premium_pct": 30.45977011494253,
+            "success_pct": 68.65900383141762,
+            "timeouts": 32.1
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 68.26641172721479,
+            "timeouts": 97.63333333333334
+          },
+          "restart_50": {
+            "credits": 78.93333333333334,
+            "n": 50,
+            "premium_pct": 28.933333333333334,
+            "success_pct": 69.86666666666666,
+            "timeouts": 9.566666666666666
+          }
+        },
+        "frozen": {
+          "after": {
+            "credits": 271.93333333333334,
+            "n": 175,
+            "premium_pct": 27.695238095238096,
+            "success_pct": 67.54285714285714,
+            "timeouts": 34.03333333333333
+          },
+          "before": {
+            "credits": 282.53333333333336,
+            "n": 174,
+            "premium_pct": 31.18773946360153,
+            "success_pct": 68.85057471264368,
+            "timeouts": 31.033333333333335
+          },
+          "block_1": {
+            "credits": 162.66666666666666,
+            "n": 100,
+            "premium_pct": 31.333333333333332,
+            "success_pct": 69.06666666666666,
+            "timeouts": 17.633333333333333
+          },
+          "block_101": {
+            "credits": 161.73333333333332,
+            "n": 100,
+            "premium_pct": 30.866666666666667,
+            "success_pct": 68.63333333333334,
+            "timeouts": 17.733333333333334
+          },
+          "block_201": {
+            "credits": 162,
+            "n": 100,
+            "premium_pct": 31.0,
+            "success_pct": 68.93333333333334,
+            "timeouts": 18.833333333333332
+          },
+          "block_301": {
+            "credits": 159.46666666666667,
+            "n": 100,
+            "premium_pct": 29.733333333333334,
+            "success_pct": 69.46666666666667,
+            "timeouts": 18.533333333333335
+          },
+          "block_401": {
+            "credits": 155,
+            "n": 100,
+            "premium_pct": 27.5,
+            "success_pct": 67.3,
+            "timeouts": 18.9
+          },
+          "block_501": {
+            "credits": 34.13333333333333,
+            "n": 23,
+            "premium_pct": 24.202898550724637,
+            "success_pct": 63.333333333333336,
+            "timeouts": 5.1
+          },
+          "first_50": {
+            "credits": 80.6,
+            "n": 50,
+            "premium_pct": 30.6,
+            "success_pct": 68.06666666666666,
+            "timeouts": 9.4
+          },
+          "middle": {
+            "credits": 280.53333333333336,
+            "n": 174,
+            "premium_pct": 30.613026819923373,
+            "success_pct": 68.9463601532567,
+            "timeouts": 31.666666666666668
+          },
+          "overall": {
+            "credits": 835,
+            "n": 523,
+            "premium_pct": 29.82791586998088,
+            "success_pct": 68.44486934353091,
+            "timeouts": 96.73333333333333
+          },
+          "restart_50": {
+            "credits": 79.26666666666667,
+            "n": 50,
+            "premium_pct": 29.266666666666666,
+            "success_pct": 70.06666666666666,
+            "timeouts": 9.533333333333333
+          }
+        },
+        "thompson": {
+          "after": {
+            "credits": 274.46666666666664,
+            "n": 175,
+            "premium_pct": 28.41904761904762,
+            "success_pct": 62.13333333333333,
+            "timeouts": 44.4
+          },
+          "before": {
+            "credits": 269.6666666666667,
+            "n": 174,
+            "premium_pct": 27.490421455938698,
+            "success_pct": 61.89655172413793,
+            "timeouts": 45.233333333333334
+          },
+          "block_1": {
+            "credits": 149.26666666666668,
+            "n": 100,
+            "premium_pct": 24.633333333333333,
+            "success_pct": 60.93333333333333,
+            "timeouts": 27.3
+          },
+          "block_101": {
+            "credits": 162.66666666666666,
+            "n": 100,
+            "premium_pct": 31.333333333333332,
+            "success_pct": 62.93333333333333,
+            "timeouts": 24.1
+          },
+          "block_201": {
+            "credits": 166,
+            "n": 100,
+            "premium_pct": 33.0,
+            "success_pct": 63.2,
+            "timeouts": 23.9
+          },
+          "block_301": {
+            "credits": 157.93333333333334,
+            "n": 100,
+            "premium_pct": 28.966666666666665,
+            "success_pct": 63.3,
+            "timeouts": 25.133333333333333
+          },
+          "block_401": {
+            "credits": 154.73333333333332,
+            "n": 100,
+            "premium_pct": 27.366666666666667,
+            "success_pct": 61.266666666666666,
+            "timeouts": 25.466666666666665
+          },
+          "block_501": {
+            "credits": 39,
+            "n": 23,
+            "premium_pct": 34.78260869565217,
+            "success_pct": 62.028985507246375,
+            "timeouts": 5.466666666666667
+          },
+          "first_50": {
+            "credits": 72.06666666666666,
+            "n": 50,
+            "premium_pct": 22.066666666666666,
+            "success_pct": 60.2,
+            "timeouts": 14.366666666666667
+          },
+          "middle": {
+            "credits": 285.46666666666664,
+            "n": 174,
+            "premium_pct": 32.030651340996165,
+            "success_pct": 62.911877394636015,
+            "timeouts": 41.733333333333334
+          },
+          "overall": {
+            "credits": 829.6,
+            "n": 523,
+            "premium_pct": 29.31166347992352,
+            "success_pct": 62.31357552581262,
+            "timeouts": 131.36666666666667
+          },
+          "restart_50": {
+            "credits": 78,
+            "n": 50,
+            "premium_pct": 28.0,
+            "success_pct": 64.13333333333334,
+            "timeouts": 12.733333333333333
+          }
+        }
+      }
+    }
+  },
+  "static": {
+    "accuracy_only_30": {
+      "deadline_s": null,
+      "frozen": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 0,
+        "success_pct": 83.09114085404715
+      },
+      "length": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 0,
+        "success_pct": 83.67112810707457
+      },
+      "no_family": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 0,
+        "success_pct": 83.05927342256214
+      },
+      "paired": {
+        "max_pp": -0.19120458891013384,
+        "mean_pp": -0.579987253027406,
+        "min_pp": -0.9560229445506692,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "p70_30": {
+      "deadline_s": 0.49,
+      "frozen": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 181.33333333333334,
+        "success_pct": 53.8559592096877
+      },
+      "length": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 184.4,
+        "success_pct": 53.970681963033776
+      },
+      "no_family": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 181.8,
+        "success_pct": 53.7093690248566
+      },
+      "paired": {
+        "max_pp": 0.7648183556405354,
+        "mean_pp": -0.1147227533460803,
+        "min_pp": -0.9560229445506692,
+        "ties": 6,
+        "wins": 8
+      }
+    },
+    "p90_30": {
+      "deadline_s": 0.5545,
+      "frozen": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 48.86666666666667,
+        "success_pct": 76.04843849585724
+      },
+      "length": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 63.96666666666667,
+        "success_pct": 74.11089866156787
+      },
+      "no_family": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 52.266666666666666,
+        "success_pct": 75.36647546207776
+      },
+      "paired": {
+        "max_pp": 2.48565965583174,
+        "mean_pp": 1.9375398342893562,
+        "min_pp": 1.147227533460803,
+        "ties": 0,
+        "wins": 30
+      }
+    },
+    "primary_0": {
+      "deadline_s": 0.502,
+      "frozen": {
+        "mean_credits": 523,
+        "mean_premium": 0,
+        "mean_timeouts": 177,
+        "success_pct": 55.06692160611855
+      },
+      "length": {
+        "mean_credits": 523,
+        "mean_premium": 0,
+        "mean_timeouts": 177,
+        "success_pct": 55.06692160611855
+      },
+      "no_family": {
+        "mean_credits": 523,
+        "mean_premium": 0,
+        "mean_timeouts": 177,
+        "success_pct": 55.06692160611855
+      },
+      "paired": {
+        "max_pp": 0.0,
+        "mean_pp": 0.0,
+        "min_pp": 0.0,
+        "ties": 30,
+        "wins": 0
+      }
+    },
+    "primary_10": {
+      "deadline_s": 0.502,
+      "frozen": {
+        "mean_credits": 627,
+        "mean_premium": 52,
+        "mean_timeouts": 140.86666666666667,
+        "success_pct": 60.879541108986615
+      },
+      "length": {
+        "mean_credits": 627,
+        "mean_premium": 52,
+        "mean_timeouts": 141.83333333333334,
+        "success_pct": 60.72657743785851
+      },
+      "no_family": {
+        "mean_credits": 627,
+        "mean_premium": 52,
+        "mean_timeouts": 140.7,
+        "success_pct": 60.91778202676864
+      },
+      "paired": {
+        "max_pp": 0.7648183556405354,
+        "mean_pp": 0.15296367112810708,
+        "min_pp": -0.3824091778202677,
+        "ties": 13,
+        "wins": 15
+      }
+    },
+    "primary_100": {
+      "deadline_s": 0.502,
+      "frozen": {
+        "mean_credits": 1559,
+        "mean_premium": 518,
+        "mean_timeouts": 23,
+        "success_pct": 80.30592734225621
+      },
+      "length": {
+        "mean_credits": 1569,
+        "mean_premium": 523,
+        "mean_timeouts": 22,
+        "success_pct": 80.49713193116635
+      },
+      "no_family": {
+        "mean_credits": 1561,
+        "mean_premium": 519,
+        "mean_timeouts": 23,
+        "success_pct": 80.30592734225621
+      },
+      "paired": {
+        "max_pp": -0.19120458891013384,
+        "mean_pp": -0.19120458891013384,
+        "min_pp": -0.19120458891013384,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "primary_30": {
+      "deadline_s": 0.502,
+      "frozen": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 96.73333333333333,
+        "success_pct": 68.44486934353091
+      },
+      "length": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 107.16666666666667,
+        "success_pct": 67.02358189929892
+      },
+      "no_family": {
+        "mean_credits": 835,
+        "mean_premium": 156,
+        "mean_timeouts": 99.1,
+        "success_pct": 67.95411089866157
+      },
+      "paired": {
+        "max_pp": 2.294455066921606,
+        "mean_pp": 1.421287444231995,
+        "min_pp": 0.3824091778202677,
+        "ties": 0,
+        "wins": 30
+      }
+    },
+    "primary_50": {
+      "deadline_s": 0.502,
+      "frozen": {
+        "mean_credits": 1045,
+        "mean_premium": 261,
+        "mean_timeouts": 64.43333333333334,
+        "success_pct": 75.04142766093052
+      },
+      "length": {
+        "mean_credits": 1045,
+        "mean_premium": 261,
+        "mean_timeouts": 76.63333333333334,
+        "success_pct": 72.02039515615041
+      },
+      "no_family": {
+        "mean_credits": 1045,
+        "mean_premium": 261,
+        "mean_timeouts": 63.233333333333334,
+        "success_pct": 74.18738049713193
+      },
+      "paired": {
+        "max_pp": 3.8240917782026767,
+        "mean_pp": 3.0210325047801145,
+        "min_pp": 2.294455066921606,
+        "ties": 0,
+        "wins": 30
+      }
+    }
+  },
+  "validation": 523
+}

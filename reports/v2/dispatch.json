@@ -1,0 +1,17 @@
+{
+  "profile": {
+    "aware": {
+      "calls": 2615,
+      "p95_ms": 0.07812999999999998
+    },
+    "fixed": {
+      "calls": 2615,
+      "p95_ms": 0.07562999999999998
+    },
+    "least_loaded": {
+      "calls": 2615,
+      "p95_ms": 0.0589
+    }
+  },
+  "unlimited_matches": 30
+}

@@ -1,0 +1,32 @@
+# Week 4 decision, fixed before generating any reserved workload.
+version = 1
+split = "previously_evaluated_em_mc"
+candidate = "aware"
+comparator = "least_loaded"
+secondary_control = "fixed"
+model = "numeric"
+pool = "pool_4"
+upgrade = "gain"
+calibration_reference = "validation"
+deadline_ms = 502
+primary = "primary"
+timing = "per-request median of 3 warm uncached numeric passes plus 0.25 ms"
+statistic = "mean paired change in correct-by-deadline percentage of all submissions"
+interval = "central 95% paired bootstrap over 30 whole traffic streams"
+rule = "at least 2 pp, interval strictly above zero, no accounting violations"
+seed_start = 81000
+seed_count = 30
+# The original validation receipt is informational. Fresh timing measurements vary.
+pilot_receipt_sha256 = "879f3c83a6ba1198c127c7239127d734a3b20c062a64da2e2e691d07935ea11c"
+
+[sha256]
+"configs/frozen.toml" = "9ca559dec022d8222f2647c17222a978ab5a0f34b4059b982da20c6949aaf25f"
+"configs/v2/pools.toml" = "f4d75c96acfc57cca6644d7e53ea9046662c1ea2f0f8015026fc203ceff4ffee"
+"configs/v2/queues.toml" = "e634cb87708d02f19834f61fd761103d7f530415b87e1f90f055affd9060cff4"
+"configs/v2/semantics.toml" = "b2e54cff120aefc196766fa3632b5b317716faf1bdc045eb591036bf33ab5e66"
+"data/local/v2/deadline_grid.npz" = "ac6017858e67434d9a70e0455dd212482bf67eead3a915d62275b8a99237434e"
+"data/local/v2/selection.json" = "d0b478f44cb5b76ed494089987dbc18db3a27470783ccf18960323ccf916df62"
+"data/local/v2/numeric.json" = "a6d0057c544318d9fb8d326bb134d7260a4570c955e4ad1a7a01e1005ad601f6"
+"src/agenthub/experiments/queue_pilot.py" = "44e6d3054a44ea481fc23f30f0d144d690f5ed1ea84f6b28849f0837aa5b1790"
+"src/agenthub/experiments/queueing.py" = "ef07584b1f4f6d44ada7061a5b0f177da421d8f2eaf0a79a320c088c06eac2c1"
+"src/agenthub/policies.py" = "7985557f8a56e49cbaa77e0a8b5a9010a110f1b4e004c78a99e5e5377914ef89"

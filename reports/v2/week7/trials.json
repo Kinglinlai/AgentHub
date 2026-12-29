@@ -1,0 +1,4313 @@
+{
+  "launches": {
+    "boundary": {
+      "args": {
+        "mode": "paired",
+        "name": "boundary",
+        "rates": [
+          80,
+          40
+        ],
+        "rounds": 5,
+        "smoke": false,
+        "workers": null
+      },
+      "sources": {
+        "__init__.py": "9f0cd5aa1ee0d01f105b1a3d305bdba88d33831108dd97505b264b007348acf4",
+        "broker.py": "95af0cc875cef7e7677880f7006a5bf66e6f4f03b8b7d12499dd5c7fd39af469",
+        "driver.py": "1cae0bf28cd24ac1174c2f79ac04182fec6e55d03797d1b94a6f3ddfbf364116",
+        "http.py": "c546c59a42fb46ae8e2478885a01aec45b9fc0e7ffeb8a056e36765a1e288bdf",
+        "indexed.py": "9a748c083c3fe7c67f94aca11ddfdfef6a5a3c7642dd68ceb8a5a516f1d92d06",
+        "load.toml": "ed5bd947eab081add4284574dc3b93bf7b31bdce93241911b6a039b0c2e95045",
+        "metrics.py": "af37166c66a767999602ee3d77e9ba46dc905b502d1e7b83aff61e4e1367d604",
+        "profile.py": "4d9f69c116e96715e2ef306f9c592a81116f2909a3220153194d540270f868d4",
+        "run.py": "42f6b63e8f29d01b9acab7dbd5d61f98e250f4150ec42ca4fe0ab4a33a0312fc"
+      }
+    },
+    "registry": {
+      "args": {
+        "mode": "paired",
+        "name": "registry",
+        "rates": [
+          40
+        ],
+        "rounds": 1,
+        "smoke": false,
+        "workers": [
+          4,
+          25,
+          50,
+          100
+        ]
+      },
+      "sources": {
+        "__init__.py": "9f0cd5aa1ee0d01f105b1a3d305bdba88d33831108dd97505b264b007348acf4",
+        "broker.py": "95af0cc875cef7e7677880f7006a5bf66e6f4f03b8b7d12499dd5c7fd39af469",
+        "driver.py": "1cae0bf28cd24ac1174c2f79ac04182fec6e55d03797d1b94a6f3ddfbf364116",
+        "http.py": "c546c59a42fb46ae8e2478885a01aec45b9fc0e7ffeb8a056e36765a1e288bdf",
+        "indexed.py": "9a748c083c3fe7c67f94aca11ddfdfef6a5a3c7642dd68ceb8a5a516f1d92d06",
+        "load.toml": "ed5bd947eab081add4284574dc3b93bf7b31bdce93241911b6a039b0c2e95045",
+        "metrics.py": "af37166c66a767999602ee3d77e9ba46dc905b502d1e7b83aff61e4e1367d604",
+        "parity.py": "2423018bbeaaab829af9de724459f4d07df57c259f376d1fbcd5e512a7c62dce",
+        "profile.py": "4d9f69c116e96715e2ef306f9c592a81116f2909a3220153194d540270f868d4",
+        "recovery.py": "ce3ed91e07e054d0676c75eaac1505b7193523a055bf534c653a4008053de6a2",
+        "report.py": "8660c84dabe483273d2c6639470258c3a56ed7f7d0efac9d20bcf25cca640099",
+        "run.py": "42f6b63e8f29d01b9acab7dbd5d61f98e250f4150ec42ca4fe0ab4a33a0312fc"
+      }
+    },
+    "scan": {
+      "args": {
+        "mode": "baseline",
+        "name": "scan",
+        "rates": null,
+        "rounds": 1,
+        "smoke": false,
+        "workers": null
+      },
+      "sources": {
+        "broker.py": "95af0cc875cef7e7677880f7006a5bf66e6f4f03b8b7d12499dd5c7fd39af469",
+        "http.py": "c546c59a42fb46ae8e2478885a01aec45b9fc0e7ffeb8a056e36765a1e288bdf",
+        "load.toml": "ed5bd947eab081add4284574dc3b93bf7b31bdce93241911b6a039b0c2e95045"
+      }
+    }
+  },
+  "trials": {
+    "boundary/baseline-10-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.6999999999999993,
+      "backlog_peak": 11,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 16.192110092702162,
+          "n": 5717,
+          "p95": 32.91140000510495,
+          "total": 92570.29339997825
+        },
+        "/register": {
+          "mean": 9.090920000744518,
+          "n": 10,
+          "p95": 27.195599999686237,
+          "total": 90.90920000744518
+        },
+        "/renew": {
+          "mean": 15.29029333323706,
+          "n": 60,
+          "p95": 26.478399995539803,
+          "total": 917.4175999942236
+        },
+        "/result": {
+          "mean": 18.528182107131993,
+          "n": 2800,
+          "p95": 37.04029999789782,
+          "total": 51878.909899969585
+        },
+        "/status": {
+          "mean": 16.591119501986196,
+          "n": 5020,
+          "p95": 35.635300002468284,
+          "total": 83287.4198999707
+        },
+        "/tasks": {
+          "mean": 17.407796714357705,
+          "n": 2800,
+          "p95": 36.024900000484195,
+          "total": 48741.83080020157
+        }
+      },
+      "cpu_s": [
+        18.84375,
+        34.46875
+      ],
+      "db_growth_bytes": 1048696,
+      "db_peak_bytes": 5435088,
+      "drain_s": 0.25109060000249883,
+      "errors": {},
+      "lag_ms": 1.676900006714277,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 254.90600000193808,
+      "p95_ms": 388.9481999940472,
+      "p99_ms": 430.9687999993912,
+      "peak_threads": 51,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.032405744345775894,
+          "n": 32815,
+          "p95": 0.05179999425308779,
+          "total": 1063.3945007066359
+        },
+        "commit_or_rollback": {
+          "mean": 0.23372540299759167,
+          "n": 32815,
+          "p95": 0.9027999985846691,
+          "total": 7669.699099365971
+        },
+        "dispatch": {
+          "mean": 0.09628263043353354,
+          "n": 32816,
+          "p95": 0.8378000056836754,
+          "total": 3159.6108003068366
+        },
+        "expire": {
+          "mean": 0.5565722939860653,
+          "n": 32816,
+          "p95": 1.171800002339296,
+          "total": 18264.47639944672
+        },
+        "http_owner": {
+          "mean": 1.3270462424693539,
+          "n": 16407,
+          "p95": 3.0544000037480146,
+          "total": 21772.84770019469
+        },
+        "tick": {
+          "mean": 0.6439181363726044,
+          "n": 16409,
+          "p95": 1.2867999976151623,
+          "total": 10566.052699738066
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "2fdb4639696495f431a715127483fd5442102a5fc28d987bd651f45662c3fd15",
+      "rss_mib": 85.9921875,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.0662425,
+      "workers": 10
+    },
+    "boundary/baseline-10-40-2": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.09999999999999964,
+      "backlog_peak": 9,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 15.273585458067164,
+          "n": 5742,
+          "p95": 29.30960000230698,
+          "total": 87700.92770022165
+        },
+        "/register": {
+          "mean": 3.93106000192347,
+          "n": 10,
+          "p95": 19.451300002401695,
+          "total": 39.3106000192347
+        },
+        "/renew": {
+          "mean": 17.762165000264456,
+          "n": 60,
+          "p95": 27.821900002891198,
+          "total": 1065.7299000158673
+        },
+        "/result": {
+          "mean": 16.696436285653494,
+          "n": 2800,
+          "p95": 31.40539999731118,
+          "total": 46750.02159982978
+        },
+        "/status": {
+          "mean": 15.379102125100259,
+          "n": 4988,
+          "p95": 29.324700000870507,
+          "total": 76710.96140000009
+        },
+        "/tasks": {
+          "mean": 15.854634214340747,
+          "n": 2800,
+          "p95": 30.301700004201848,
+          "total": 44392.97580015409
+        }
+      },
+      "cpu_s": [
+        20.265625,
+        33.34375
+      ],
+      "db_growth_bytes": 1032192,
+      "db_peak_bytes": 5422704,
+      "drain_s": 0.3223223000022699,
+      "errors": {},
+      "lag_ms": 1.6279000046779402,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 253.04550000146264,
+      "p95_ms": 381.6464000046835,
+      "p99_ms": 412.6611000028788,
+      "peak_threads": 50,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03129691779186072,
+          "n": 32801,
+          "p95": 0.04920000355923548,
+          "total": 1026.5702004908235
+        },
+        "commit_or_rollback": {
+          "mean": 0.22614840097657432,
+          "n": 32801,
+          "p95": 0.8681000035721809,
+          "total": 7417.893700432614
+        },
+        "dispatch": {
+          "mean": 0.09315590819955785,
+          "n": 32802,
+          "p95": 0.8041000037337653,
+          "total": 3055.7001007618965
+        },
+        "expire": {
+          "mean": 0.532596155698135,
+          "n": 32802,
+          "p95": 1.108099997509271,
+          "total": 17470.219099210226
+        },
+        "http_owner": {
+          "mean": 1.2731618353671632,
+          "n": 16400,
+          "p95": 3.0031999995117076,
+          "total": 20879.854100021475
+        },
+        "tick": {
+          "mean": 0.6209851298304069,
+          "n": 16402,
+          "p95": 1.2224999954923987,
+          "total": 10185.398099478334
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "4d14d1d90804799afaa461e8762704412dab6c06144c14d80096bd81bd78b421",
+      "rss_mib": 86.1328125,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.06475483333333333,
+      "workers": 10
+    },
+    "boundary/baseline-10-40-3": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 1.9000000000000004,
+      "backlog_peak": 9,
+      "checks": {
+        "accounting": true,
+        "backlog": false,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 14.609736008300855,
+          "n": 5757,
+          "p95": 29.3457000007038,
+          "total": 84108.25019978802
+        },
+        "/register": {
+          "mean": 2.6730399986263365,
+          "n": 10,
+          "p95": 5.104099996970035,
+          "total": 26.730399986263365
+        },
+        "/renew": {
+          "mean": 14.099831666559718,
+          "n": 60,
+          "p95": 23.900200001662597,
+          "total": 845.9898999935831
+        },
+        "/result": {
+          "mean": 16.07347175000541,
+          "n": 2800,
+          "p95": 30.48549999948591,
+          "total": 45005.72090001515
+        },
+        "/status": {
+          "mean": 14.982835992686052,
+          "n": 4926,
+          "p95": 29.090000003634486,
+          "total": 73805.4500999715
+        },
+        "/tasks": {
+          "mean": 15.432036178585154,
+          "n": 2800,
+          "p95": 30.027599997993093,
+          "total": 43209.70130003843
+        }
+      },
+      "cpu_s": [
+        18.3125,
+        33.046875
+      ],
+      "db_growth_bytes": 1048648,
+      "db_peak_bytes": 5447352,
+      "drain_s": 0.20136169999750564,
+      "errors": {},
+      "lag_ms": 1.6904000003705733,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "baseline",
+      "ok": false,
+      "on_time": 2400,
+      "p50_ms": 251.31559999863384,
+      "p95_ms": 380.79529999231454,
+      "p99_ms": 410.4845999972895,
+      "peak_threads": 48,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03082230952397545,
+          "n": 32708,
+          "p95": 0.04839999746764079,
+          "total": 1008.1360999101889
+        },
+        "commit_or_rollback": {
+          "mean": 0.22744434696657934,
+          "n": 32708,
+          "p95": 0.865699999849312,
+          "total": 7439.249700582877
+        },
+        "dispatch": {
+          "mean": 0.09138715337264602,
+          "n": 32709,
+          "p95": 0.7781000022077933,
+          "total": 2989.1823996658786
+        },
+        "expire": {
+          "mean": 0.5299074658286804,
+          "n": 32709,
+          "p95": 1.0808000006363727,
+          "total": 17332.74329979031
+        },
+        "http_owner": {
+          "mean": 1.2684245031724393,
+          "n": 16353,
+          "p95": 2.981600002385676,
+          "total": 20742.5459003789
+        },
+        "tick": {
+          "mean": 0.6163617754849496,
+          "n": 16356,
+          "p95": 1.1973000000580214,
+          "total": 10081.213199831836
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "c589be05d91caccba6eab5dced7cc80b38fee4afd6f30379eff39fa538765b1c",
+      "rss_mib": 86.4921875,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.06402516666666666,
+      "workers": 10
+    },
+    "boundary/baseline-10-40-4": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": -0.39999999999999947,
+      "backlog_peak": 10,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 12.08912220700086,
+          "n": 5827,
+          "p95": 25.78940000239527,
+          "total": 70443.31510019401
+        },
+        "/register": {
+          "mean": 6.697940000594826,
+          "n": 10,
+          "p95": 25.461299999733455,
+          "total": 66.97940000594826
+        },
+        "/renew": {
+          "mean": 13.275128333528604,
+          "n": 60,
+          "p95": 24.93479999975534,
+          "total": 796.5077000117162
+        },
+        "/result": {
+          "mean": 14.039639107109647,
+          "n": 2800,
+          "p95": 27.349399999366142,
+          "total": 39310.98949990701
+        },
+        "/status": {
+          "mean": 12.395129343859367,
+          "n": 4938,
+          "p95": 24.9928000048385,
+          "total": 61207.14869997755
+        },
+        "/tasks": {
+          "mean": 12.955231857078095,
+          "n": 2800,
+          "p95": 26.995100000931416,
+          "total": 36274.64919981867
+        }
+      },
+      "cpu_s": [
+        19.53125,
+        29.28125
+      ],
+      "db_growth_bytes": 1044600,
+      "db_peak_bytes": 5422776,
+      "drain_s": 0.2416083999996772,
+      "errors": {},
+      "lag_ms": 1.6038000030675903,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 242.45750000409316,
+      "p95_ms": 372.04030000430066,
+      "p99_ms": 398.92320000217296,
+      "peak_threads": 48,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.027339490756883,
+          "n": 32871,
+          "p95": 0.0461999952676706,
+          "total": 898.6764006695012
+        },
+        "commit_or_rollback": {
+          "mean": 0.20178930364464595,
+          "n": 32871,
+          "p95": 0.7962000017869286,
+          "total": 6633.016200103157
+        },
+        "dispatch": {
+          "mean": 0.07716849598632296,
+          "n": 32872,
+          "p95": 0.6785999939893372,
+          "total": 2536.682800062408
+        },
+        "expire": {
+          "mean": 0.44471277381169644,
+          "n": 32872,
+          "p95": 0.8944000001065433,
+          "total": 14618.598300738086
+        },
+        "http_owner": {
+          "mean": 1.0980189412935217,
+          "n": 16435,
+          "p95": 2.478399997926317,
+          "total": 18045.94130015903
+        },
+        "tick": {
+          "mean": 0.5158387965903299,
+          "n": 16437,
+          "p95": 0.9925000049406663,
+          "total": 8478.842299555254
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "83e249f9443a2c1ff6820016fed0504bed333df6c1d8129e152d968f95f11607",
+      "rss_mib": 83.3828125,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.062405,
+      "workers": 10
+    },
+    "boundary/baseline-10-40-5": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.2999999999999998,
+      "backlog_peak": 9,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 12.590112611841356,
+          "n": 5812,
+          "p95": 26.56629999546567,
+          "total": 73173.73450002196
+        },
+        "/register": {
+          "mean": 8.42590999964159,
+          "n": 10,
+          "p95": 24.710600002435967,
+          "total": 84.2590999964159
+        },
+        "/renew": {
+          "mean": 12.86051499992027,
+          "n": 60,
+          "p95": 27.425699998275377,
+          "total": 771.6308999952162
+        },
+        "/result": {
+          "mean": 14.288042500029405,
+          "n": 2800,
+          "p95": 27.643100002023857,
+          "total": 40006.519000082335
+        },
+        "/status": {
+          "mean": 13.137920258332104,
+          "n": 4877,
+          "p95": 25.69980000407668,
+          "total": 64073.63709988567
+        },
+        "/tasks": {
+          "mean": 13.491013892850917,
+          "n": 2800,
+          "p95": 27.81169999798294,
+          "total": 37774.83889998257
+        }
+      },
+      "cpu_s": [
+        17.828125,
+        30.234375
+      ],
+      "db_growth_bytes": 1065104,
+      "db_peak_bytes": 5455592,
+      "drain_s": 0.26461639999615727,
+      "errors": {},
+      "lag_ms": 1.6073999940999784,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 243.89869999868097,
+      "p95_ms": 374.02759999531554,
+      "p99_ms": 396.12209999904735,
+      "peak_threads": 53,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.028745276441334656,
+          "n": 32719,
+          "p95": 0.05199999577598646,
+          "total": 940.5166998840286
+        },
+        "commit_or_rollback": {
+          "mean": 0.21105993765048778,
+          "n": 32719,
+          "p95": 0.8393000025535002,
+          "total": 6905.67009998631
+        },
+        "dispatch": {
+          "mean": 0.07974461797172756,
+          "n": 32720,
+          "p95": 0.742500000342261,
+          "total": 2609.243900034926
+        },
+        "expire": {
+          "mean": 0.45829794622179515,
+          "n": 32720,
+          "p95": 0.9040000004461035,
+          "total": 14995.508800377138
+        },
+        "http_owner": {
+          "mean": 1.1399209242921098,
+          "n": 16359,
+          "p95": 2.5763000012375414,
+          "total": 18647.966400494624
+        },
+        "tick": {
+          "mean": 0.53267433531859,
+          "n": 16361,
+          "p95": 1.004300000204239,
+          "total": 8715.084800147451
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "136d7a1828cef61349e9325c9efacf1f4d944d3bd7471d91d2bae4cc6019f65c",
+      "rss_mib": 84.75,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.06199116666666667,
+      "workers": 10
+    },
+    "boundary/baseline-10-80-1": {
+      "accepted": 4014,
+      "accounting": true,
+      "backlog_delta": 12.900000000000002,
+      "backlog_peak": 55,
+      "checks": {
+        "accounting": true,
+        "backlog": false,
+        "generator": true,
+        "latency": false,
+        "quality": false
+      },
+      "completed": 1252,
+      "correct_pct": 24.583,
+      "costs": {
+        "/claim": {
+          "mean": 146.20144469097264,
+          "n": 3381,
+          "p95": 410.4810000062571,
+          "total": 494307.08450017846
+        },
+        "/register": {
+          "mean": 8.506530000886414,
+          "n": 10,
+          "p95": 26.959700000588782,
+          "total": 85.06530000886414
+        },
+        "/renew": {
+          "mean": 643.4728816668212,
+          "n": 60,
+          "p95": 2006.4639000047464,
+          "total": 38608.37290000927
+        },
+        "/result": {
+          "mean": 166.71637626914998,
+          "n": 2482,
+          "p95": 459.04909999808297,
+          "total": 413790.04590003024
+        },
+        "/status": {
+          "mean": 394.3996305975649,
+          "n": 9187,
+          "p95": 2007.9181999972207,
+          "total": 3623349.406299829
+        },
+        "/tasks": {
+          "mean": 462.85441237506086,
+          "n": 5600,
+          "p95": 2010.8084000021336,
+          "total": 2591984.709300341
+        }
+      },
+      "cpu_s": [
+        17.515625,
+        52.515625
+      ],
+      "db_growth_bytes": 1396760,
+      "db_peak_bytes": 5959352,
+      "drain_s": 2.020728199997393,
+      "errors": {
+        "/claimTimeoutError": 115,
+        "/renewTimeoutError": 15,
+        "/result409": 328,
+        "/resultTimeoutError": 102,
+        "/statusTimeoutError": 1055,
+        "/tasksTimeoutError": 786
+      },
+      "lag_ms": 1.5779000023030676,
+      "ledger": {
+        "attempts": 4814,
+        "debits": 4814,
+        "feedback": 4814,
+        "spent": 4814,
+        "tasks": 4814
+      },
+      "mode": "baseline",
+      "ok": false,
+      "on_time": 1180,
+      "p50_ms": 1000,
+      "p95_ms": 1355.1516000006814,
+      "p99_ms": 1489.0707999948063,
+      "peak_threads": 238,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03217955184682191,
+          "n": 37309,
+          "p95": 0.05299999611452222,
+          "total": 1200.5868998530786
+        },
+        "commit_or_rollback": {
+          "mean": 0.2819606341562152,
+          "n": 37309,
+          "p95": 0.950000001466833,
+          "total": 10519.669299734232
+        },
+        "dispatch": {
+          "mean": 0.21183993023946912,
+          "n": 36982,
+          "p95": 1.796600001398474,
+          "total": 7834.264300116047
+        },
+        "expire": {
+          "mean": 0.7996437818282915,
+          "n": 37310,
+          "p95": 1.993999998376239,
+          "total": 29834.70950001356
+        },
+        "http_owner": {
+          "mean": 1.991362546292996,
+          "n": 18647,
+          "p95": 5.429899996670429,
+          "total": 37132.937400725496
+        },
+        "tick": {
+          "mean": 0.9751434335486286,
+          "n": 18663,
+          "p95": 2.5290999983553775,
+          "total": 18199.101900318055
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "af6d8ab9f5dc6f533395963e381da8dc26de1008968e47d3a4dad7f0b3ea9f6c",
+      "rss_mib": 94.08984375,
+      "scheduled": 4800,
+      "statuses": {
+        "send_error": 786,
+        "status_error": 1055,
+        "success": 1215,
+        "timeout": 1733,
+        "unobserved": 11
+      },
+      "useful_s": 19.666666666666668,
+      "utilization": 0.3654091666666667,
+      "workers": 10
+    },
+    "boundary/baseline-10-80-2": {
+      "accepted": 4006,
+      "accounting": true,
+      "backlog_delta": -5.200000000000003,
+      "backlog_peak": 65,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": false,
+        "quality": false
+      },
+      "completed": 552,
+      "correct_pct": 8.812,
+      "costs": {
+        "/claim": {
+          "mean": 212.22429289504038,
+          "n": 2646,
+          "p95": 2000.903100000869,
+          "total": 561545.4790002769
+        },
+        "/register": {
+          "mean": 4.752379999990808,
+          "n": 10,
+          "p95": 24.188299998058937,
+          "total": 47.52379999990808
+        },
+        "/renew": {
+          "mean": 461.30274166680465,
+          "n": 60,
+          "p95": 2004.4424000006984,
+          "total": 27678.16450000828
+        },
+        "/result": {
+          "mean": 253.2550842835708,
+          "n": 2017,
+          "p95": 2004.8717000026954,
+          "total": 510815.5049999623
+        },
+        "/status": {
+          "mean": 409.5978181197228,
+          "n": 10541,
+          "p95": 2008.0403000029037,
+          "total": 4317570.600799998
+        },
+        "/tasks": {
+          "mean": 473.29491608929465,
+          "n": 5600,
+          "p95": 2011.056400006055,
+          "total": 2650451.5301000504
+        }
+      },
+      "cpu_s": [
+        18.421875,
+        52.359375
+      ],
+      "db_growth_bytes": 1323032,
+      "db_peak_bytes": 5881504,
+      "drain_s": 2.0098235000041313,
+      "errors": {
+        "/claim409": 7,
+        "/claimTimeoutError": 136,
+        "/renewTimeoutError": 8,
+        "/result409": 526,
+        "/resultTimeoutError": 139,
+        "/statusTimeoutError": 1217,
+        "/tasksTimeoutError": 794
+      },
+      "lag_ms": 1.7716000002110377,
+      "ledger": {
+        "attempts": 4806,
+        "debits": 4806,
+        "feedback": 4806,
+        "spent": 4806,
+        "tasks": 4806
+      },
+      "mode": "baseline",
+      "ok": false,
+      "on_time": 423,
+      "p50_ms": 1000,
+      "p95_ms": 1323.1326999957673,
+      "p99_ms": 1399.5373000070686,
+      "peak_threads": 246,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.031999690625243105,
+          "n": 37173,
+          "p95": 0.049700000090524554,
+          "total": 1189.524499612162
+        },
+        "commit_or_rollback": {
+          "mean": 0.27504399970687193,
+          "n": 37173,
+          "p95": 0.9241000007023104,
+          "total": 10224.21060110355
+        },
+        "dispatch": {
+          "mean": 0.20652117300774497,
+          "n": 36641,
+          "p95": 1.7051999966497533,
+          "total": 7567.1423001767835
+        },
+        "expire": {
+          "mean": 0.819836420595285,
+          "n": 37174,
+          "p95": 1.8759000013233162,
+          "total": 30476.599099209125
+        },
+        "http_owner": {
+          "mean": 2.001729903164542,
+          "n": 18580,
+          "p95": 5.2830999993602745,
+          "total": 37192.141600797186
+        },
+        "tick": {
+          "mean": 1.0143475099039998,
+          "n": 18594,
+          "p95": 2.4381999974139035,
+          "total": 18860.77759915497
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "c78826246026b70d124aeb63f99e33897188c571139050433f1bc319be077aa7",
+      "rss_mib": 97.62890625,
+      "scheduled": 4800,
+      "statuses": {
+        "send_error": 794,
+        "status_error": 1217,
+        "success": 500,
+        "timeout": 2269,
+        "unobserved": 20
+      },
+      "useful_s": 7.05,
+      "utilization": 0.46242633333333333,
+      "workers": 10
+    },
+    "boundary/baseline-10-80-3": {
+      "accepted": 3940,
+      "accounting": true,
+      "backlog_delta": -1.2999999999999972,
+      "backlog_peak": 61,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": false,
+        "quality": false
+      },
+      "completed": 549,
+      "correct_pct": 8.688,
+      "costs": {
+        "/claim": {
+          "mean": 200.34688799710983,
+          "n": 2716,
+          "p95": 487.53759999817703,
+          "total": 544142.1478001503
+        },
+        "/register": {
+          "mean": 2.6255199998558965,
+          "n": 10,
+          "p95": 3.8859000051161274,
+          "total": 26.255199998558965
+        },
+        "/renew": {
+          "mean": 494.5284183332357,
+          "n": 60,
+          "p95": 2006.1193000001367,
+          "total": 29671.705099994142
+        },
+        "/result": {
+          "mean": 245.56773300353078,
+          "n": 2021,
+          "p95": 2005.7904000059352,
+          "total": 496292.3884001357
+        },
+        "/status": {
+          "mean": 435.79077909423745,
+          "n": 10069,
+          "p95": 2007.4674999996205,
+          "total": 4387977.354699877
+        },
+        "/tasks": {
+          "mean": 494.16150507142186,
+          "n": 5600,
+          "p95": 2011.2848999997368,
+          "total": 2767304.4283999624
+        }
+      },
+      "cpu_s": [
+        19.734375,
+        52.875
+      ],
+      "db_growth_bytes": 1306744,
+      "db_peak_bytes": 5852880,
+      "drain_s": 2.120207500003744,
+      "errors": {
+        "/claim409": 11,
+        "/claimTimeoutError": 131,
+        "/renewTimeoutError": 9,
+        "/result409": 538,
+        "/resultTimeoutError": 134,
+        "/statusTimeoutError": 1301,
+        "/tasksTimeoutError": 860
+      },
+      "lag_ms": 1.7117999959737062,
+      "ledger": {
+        "attempts": 4740,
+        "debits": 4740,
+        "feedback": 4740,
+        "spent": 4740,
+        "tasks": 4740
+      },
+      "mode": "baseline",
+      "ok": false,
+      "on_time": 417,
+      "p50_ms": 1000,
+      "p95_ms": 1375.519199995324,
+      "p99_ms": 1484.9933000004967,
+      "peak_threads": 238,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03264586982400952,
+          "n": 36100,
+          "p95": 0.05029999738326296,
+          "total": 1178.5159006467438
+        },
+        "commit_or_rollback": {
+          "mean": 0.29313336843621485,
+          "n": 36100,
+          "p95": 0.9417000037501566,
+          "total": 10582.114600547357
+        },
+        "dispatch": {
+          "mean": 0.21246014851096579,
+          "n": 35552,
+          "p95": 1.74459999834653,
+          "total": 7553.383199861855
+        },
+        "expire": {
+          "mean": 0.8308326528369749,
+          "n": 36101,
+          "p95": 1.9060999984503724,
+          "total": 29993.889600067632
+        },
+        "http_owner": {
+          "mean": 2.098357929149049,
+          "n": 18041,
+          "p95": 5.482199994730763,
+          "total": 37856.47539977799
+        },
+        "tick": {
+          "mean": 1.0213685769761862,
+          "n": 18060,
+          "p95": 2.428100000543054,
+          "total": 18445.916500189924
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "d544cc7154f0f931acb201baedbc3108cd68b06ae07041bddf594f44afc468f6",
+      "rss_mib": 97.875,
+      "scheduled": 4800,
+      "statuses": {
+        "send_error": 860,
+        "status_error": 1301,
+        "success": 491,
+        "timeout": 2131,
+        "unobserved": 17
+      },
+      "useful_s": 6.95,
+      "utilization": 0.44120116666666664,
+      "workers": 10
+    },
+    "boundary/baseline-10-80-4": {
+      "accepted": 4007,
+      "accounting": true,
+      "backlog_delta": 12.799999999999997,
+      "backlog_peak": 60,
+      "checks": {
+        "accounting": true,
+        "backlog": false,
+        "generator": true,
+        "latency": false,
+        "quality": false
+      },
+      "completed": 847,
+      "correct_pct": 15.896,
+      "costs": {
+        "/claim": {
+          "mean": 181.44377642867,
+          "n": 2940,
+          "p95": 508.0718000026536,
+          "total": 533444.7027002898
+        },
+        "/register": {
+          "mean": 2.6073999986692797,
+          "n": 10,
+          "p95": 4.065699999046046,
+          "total": 26.073999986692797
+        },
+        "/renew": {
+          "mean": 380.6021849997099,
+          "n": 60,
+          "p95": 2006.9341999987955,
+          "total": 22836.131099982595
+        },
+        "/result": {
+          "mean": 202.00465828705057,
+          "n": 2160,
+          "p95": 2001.8008000042755,
+          "total": 436330.06190002925
+        },
+        "/status": {
+          "mean": 410.98368631165965,
+          "n": 9541,
+          "p95": 2007.7787000045646,
+          "total": 3921195.3510995447
+        },
+        "/tasks": {
+          "mean": 474.3520966964167,
+          "n": 5600,
+          "p95": 2010.4901000013342,
+          "total": 2656371.741499934
+        }
+      },
+      "cpu_s": [
+        19.828125,
+        51.65625
+      ],
+      "db_growth_bytes": 1376448,
+      "db_peak_bytes": 5922584,
+      "drain_s": 1.8699386000007507,
+      "errors": {
+        "/claimTimeoutError": 138,
+        "/renewTimeoutError": 5,
+        "/result409": 399,
+        "/resultTimeoutError": 114,
+        "/statusTimeoutError": 1119,
+        "/tasksTimeoutError": 793
+      },
+      "lag_ms": 1.5924000035738572,
+      "ledger": {
+        "attempts": 4807,
+        "debits": 4807,
+        "feedback": 4807,
+        "spent": 4807,
+        "tasks": 4807
+      },
+      "mode": "baseline",
+      "ok": false,
+      "on_time": 763,
+      "p50_ms": 1000,
+      "p95_ms": 1345.5439000026672,
+      "p99_ms": 1464.9425000025076,
+      "peak_threads": 232,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03279003277087232,
+          "n": 36299,
+          "p95": 0.051399998483248055,
+          "total": 1190.2453995498945
+        },
+        "commit_or_rollback": {
+          "mean": 0.28611233920086054,
+          "n": 36299,
+          "p95": 0.9502999964752235,
+          "total": 10385.591800652037
+        },
+        "dispatch": {
+          "mean": 0.2177604690809003,
+          "n": 35901,
+          "p95": 1.7886999994516373,
+          "total": 7817.818600473402
+        },
+        "expire": {
+          "mean": 0.8266893636120018,
+          "n": 36300,
+          "p95": 1.963800001249183,
+          "total": 30008.82389911567
+        },
+        "http_owner": {
+          "mean": 2.047042459503644,
+          "n": 18142,
+          "p95": 5.461300002934877,
+          "total": 37137.44430031511
+        },
+        "tick": {
+          "mean": 1.0169003304412658,
+          "n": 18158,
+          "p95": 2.5415999989490956,
+          "total": 18464.876200152503
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "4fa3d11b1fae8ab995169019a4be09d71456733476a618d7e2a3b2ffe051957b",
+      "rss_mib": 97.5,
+      "scheduled": 4800,
+      "statuses": {
+        "send_error": 793,
+        "status_error": 1119,
+        "success": 815,
+        "timeout": 2064,
+        "unobserved": 9
+      },
+      "useful_s": 12.716666666666667,
+      "utilization": 0.40524583333333336,
+      "workers": 10
+    },
+    "boundary/baseline-10-80-5": {
+      "accepted": 4002,
+      "accounting": true,
+      "backlog_delta": -0.10000000000000142,
+      "backlog_peak": 64,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": false,
+        "quality": false
+      },
+      "completed": 563,
+      "correct_pct": 9.104,
+      "costs": {
+        "/claim": {
+          "mean": 202.61423484621682,
+          "n": 2666,
+          "p95": 2002.1120000019437,
+          "total": 540169.5501000141
+        },
+        "/register": {
+          "mean": 2.5668300011602696,
+          "n": 10,
+          "p95": 4.125300001760479,
+          "total": 25.668300011602696
+        },
+        "/renew": {
+          "mean": 488.6807850003,
+          "n": 60,
+          "p95": 2007.1828000000096,
+          "total": 29320.847100018
+        },
+        "/result": {
+          "mean": 230.4056305155793,
+          "n": 1940,
+          "p95": 2004.0150999993784,
+          "total": 446986.9232002238
+        },
+        "/status": {
+          "mean": 423.22547267759273,
+          "n": 10248,
+          "p95": 2007.8549000027124,
+          "total": 4337214.6439999705
+        },
+        "/tasks": {
+          "mean": 473.81362473208486,
+          "n": 5600,
+          "p95": 2011.3445000024512,
+          "total": 2653356.298499675
+        }
+      },
+      "cpu_s": [
+        24.078125,
+        52.25
+      ],
+      "db_growth_bytes": 1364136,
+      "db_peak_bytes": 5914392,
+      "drain_s": 2.0270768999980646,
+      "errors": {
+        "/claimTimeoutError": 142,
+        "/renewTimeoutError": 9,
+        "/result409": 456,
+        "/resultTimeoutError": 121,
+        "/statusTimeoutError": 1256,
+        "/tasksTimeoutError": 798
+      },
+      "lag_ms": 1.589899999089539,
+      "ledger": {
+        "attempts": 4802,
+        "debits": 4802,
+        "feedback": 4802,
+        "spent": 4802,
+        "tasks": 4802
+      },
+      "mode": "baseline",
+      "ok": false,
+      "on_time": 437,
+      "p50_ms": 1000,
+      "p95_ms": 1343.1479999926523,
+      "p99_ms": 1471.057100003236,
+      "peak_threads": 234,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03260789409001446,
+          "n": 36407,
+          "p95": 0.051099996198900044,
+          "total": 1187.1556001351564
+        },
+        "commit_or_rollback": {
+          "mean": 0.2773934106036637,
+          "n": 36407,
+          "p95": 0.9374000001116656,
+          "total": 10099.061899847584
+        },
+        "dispatch": {
+          "mean": 0.21534393359712267,
+          "n": 35952,
+          "p95": 1.7606999972485937,
+          "total": 7742.045100683754
+        },
+        "expire": {
+          "mean": 0.8315942182840396,
+          "n": 36408,
+          "p95": 1.901800002087839,
+          "total": 30276.682299285312
+        },
+        "http_owner": {
+          "mean": 2.0229565501831743,
+          "n": 18198,
+          "p95": 5.292499998176936,
+          "total": 36813.763300233404
+        },
+        "tick": {
+          "mean": 1.025810126302451,
+          "n": 18210,
+          "p95": 2.462999997078441,
+          "total": 18680.002399967634
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "ec30ec4167465adb852125b2e8eebc5cf7044bb7b6bcd12906dad4b8226fd5f6",
+      "rss_mib": 95.0703125,
+      "scheduled": 4800,
+      "statuses": {
+        "send_error": 798,
+        "status_error": 1256,
+        "success": 510,
+        "timeout": 2212,
+        "unobserved": 24
+      },
+      "useful_s": 7.283333333333333,
+      "utilization": 0.4469985,
+      "workers": 10
+    },
+    "boundary/indexed-10-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": -1.5,
+      "backlog_peak": 10,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 11.114342353764068,
+          "n": 5846,
+          "p95": 23.961599996255245,
+          "total": 64974.44540010474
+        },
+        "/register": {
+          "mean": 6.651829999464098,
+          "n": 10,
+          "p95": 27.586799995333422,
+          "total": 66.51829999464098
+        },
+        "/renew": {
+          "mean": 14.941235000757539,
+          "n": 60,
+          "p95": 23.352299998805393,
+          "total": 896.4741000454524
+        },
+        "/result": {
+          "mean": 12.855821714227725,
+          "n": 2800,
+          "p95": 26.07700000226032,
+          "total": 35996.30079983763
+        },
+        "/status": {
+          "mean": 11.499747484907184,
+          "n": 4970,
+          "p95": 22.003600002790336,
+          "total": 57153.7449999887
+        },
+        "/tasks": {
+          "mean": 11.960872071441761,
+          "n": 2800,
+          "p95": 26.27059999940684,
+          "total": 33490.44180003693
+        }
+      },
+      "cpu_s": [
+        18.625,
+        16.875
+      ],
+      "db_growth_bytes": 1056864,
+      "db_peak_bytes": 5439136,
+      "drain_s": 0.3539415999985067,
+      "errors": {},
+      "lag_ms": 1.8103999973391183,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 239.55489999207202,
+      "p95_ms": 365.31459999241633,
+      "p99_ms": 386.4599999942584,
+      "peak_threads": 53,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.032139040513687996,
+          "n": 32976,
+          "p95": 0.05200000305194408,
+          "total": 1059.8169999793754
+        },
+        "commit_or_rollback": {
+          "mean": 0.22852247091146158,
+          "n": 32976,
+          "p95": 0.8980999991763383,
+          "total": 7535.757000776357
+        },
+        "dispatch": {
+          "mean": 0.04875147528573787,
+          "n": 32977,
+          "p95": 0.38359999598469585,
+          "total": 1607.6774004977779
+        },
+        "expire": {
+          "mean": 0.01700791458401868,
+          "n": 32977,
+          "p95": 0.0259000007645227,
+          "total": 560.869999237184
+        },
+        "http_owner": {
+          "mean": 0.6707962088858332,
+          "n": 16486,
+          "p95": 1.5851999996812083,
+          "total": 11058.746299691848
+        },
+        "tick": {
+          "mean": 0.09388929114434214,
+          "n": 16491,
+          "p95": 0.1421999986632727,
+          "total": 1548.3283002613462
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "6a1bd13a042592a23f0e56c4531391c846e926b5279d9254500283dfc34077a7",
+      "rss_mib": 86.83203125,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.06195283333333333,
+      "workers": 10
+    },
+    "boundary/indexed-10-40-2": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.20000000000000018,
+      "backlog_peak": 9,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 10.844439747125573,
+          "n": 5852,
+          "p95": 23.649800001294352,
+          "total": 63461.661400178855
+        },
+        "/register": {
+          "mean": 2.455689997441368,
+          "n": 10,
+          "p95": 4.015599995909724,
+          "total": 24.55689997441368
+        },
+        "/renew": {
+          "mean": 12.343383333670014,
+          "n": 60,
+          "p95": 21.546600000874605,
+          "total": 740.6030000202009
+        },
+        "/result": {
+          "mean": 12.57935700001326,
+          "n": 2800,
+          "p95": 25.87360000325134,
+          "total": 35222.19960003713
+        },
+        "/status": {
+          "mean": 11.327914194323563,
+          "n": 5002,
+          "p95": 21.822699993208516,
+          "total": 56662.226800006465
+        },
+        "/tasks": {
+          "mean": 11.491468678557014,
+          "n": 2800,
+          "p95": 25.78400000493275,
+          "total": 32176.11229995964
+        }
+      },
+      "cpu_s": [
+        24.625,
+        15.671875
+      ],
+      "db_growth_bytes": 1048672,
+      "db_peak_bytes": 5439160,
+      "drain_s": 0.2513309999994817,
+      "errors": {},
+      "lag_ms": 1.6816999923321418,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 239.99979999643983,
+      "p95_ms": 365.27409999689553,
+      "p99_ms": 384.3962999962969,
+      "peak_threads": 48,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03223795533249145,
+          "n": 33052,
+          "p95": 0.052100003813393414,
+          "total": 1065.5288996495074
+        },
+        "commit_or_rollback": {
+          "mean": 0.22730019967506934,
+          "n": 33052,
+          "p95": 0.8845999982440844,
+          "total": 7512.726199660392
+        },
+        "dispatch": {
+          "mean": 0.04725125709399602,
+          "n": 33053,
+          "p95": 0.37879999581491575,
+          "total": 1561.7958007278503
+        },
+        "expire": {
+          "mean": 0.01719349530254573,
+          "n": 33053,
+          "p95": 0.0259000007645227,
+          "total": 568.296600235044
+        },
+        "http_owner": {
+          "mean": 0.6664749515596602,
+          "n": 16524,
+          "p95": 1.564199999847915,
+          "total": 11012.832099571824
+        },
+        "tick": {
+          "mean": 0.09297236978215064,
+          "n": 16529,
+          "p95": 0.14340000052470714,
+          "total": 1536.7403001291677
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "b65edfb51a4d5f547320a1be39853b9552140f97e6a37033b48446de644e8ece",
+      "rss_mib": 86.15625,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.061928166666666666,
+      "workers": 10
+    },
+    "boundary/indexed-10-40-3": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.40000000000000036,
+      "backlog_peak": 10,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 11.035883900742512,
+          "n": 5845,
+          "p95": 23.43519999703858,
+          "total": 64504.741399839986
+        },
+        "/register": {
+          "mean": 3.735719999531284,
+          "n": 10,
+          "p95": 5.211099996813573,
+          "total": 37.35719999531284
+        },
+        "/renew": {
+          "mean": 11.178845000176807,
+          "n": 60,
+          "p95": 22.651999999652617,
+          "total": 670.7307000106084
+        },
+        "/result": {
+          "mean": 12.896556178522067,
+          "n": 2800,
+          "p95": 25.838200002908707,
+          "total": 36110.35729986179
+        },
+        "/status": {
+          "mean": 11.471465066562283,
+          "n": 4958,
+          "p95": 21.776000001409557,
+          "total": 56875.5238000158
+        },
+        "/tasks": {
+          "mean": 11.930596607152049,
+          "n": 2800,
+          "p95": 26.35030000237748,
+          "total": 33405.670500025735
+        }
+      },
+      "cpu_s": [
+        17.90625,
+        17.21875
+      ],
+      "db_growth_bytes": 1044552,
+      "db_peak_bytes": 5430920,
+      "drain_s": 0.3216065000015078,
+      "errors": {},
+      "lag_ms": 1.5716000052634627,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 239.29889999999432,
+      "p95_ms": 365.0044000023627,
+      "p99_ms": 380.4999999993015,
+      "peak_threads": 50,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.032399207935087354,
+          "n": 32951,
+          "p95": 0.05219999729888514,
+          "total": 1067.5863006690633
+        },
+        "commit_or_rollback": {
+          "mean": 0.22872170192305122,
+          "n": 32951,
+          "p95": 0.8897000006982125,
+          "total": 7536.60880006646
+        },
+        "dispatch": {
+          "mean": 0.04845447619232802,
+          "n": 32952,
+          "p95": 0.3814000010606833,
+          "total": 1596.6718994895928
+        },
+        "expire": {
+          "mean": 0.01718904771758616,
+          "n": 32952,
+          "p95": 0.0259000007645227,
+          "total": 566.4135003898991
+        },
+        "http_owner": {
+          "mean": 0.673404704655261,
+          "n": 16473,
+          "p95": 1.5870999995968305,
+          "total": 11092.995699786115
+        },
+        "tick": {
+          "mean": 0.09319852534962583,
+          "n": 16479,
+          "p95": 0.1438000035705045,
+          "total": 1535.818499236484
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "c22c377caf2440c053e5b461a9f73b8e57b86edcfe6847c46a875b72f56c198e",
+      "rss_mib": 86.52734375,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.0608215,
+      "workers": 10
+    },
+    "boundary/indexed-10-40-4": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.0,
+      "backlog_peak": 9,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 10.5669120239538,
+          "n": 5855,
+          "p95": 23.60929999849759,
+          "total": 61869.26990024949
+        },
+        "/register": {
+          "mean": 4.14221999963047,
+          "n": 10,
+          "p95": 18.754100005025975,
+          "total": 41.4221999963047
+        },
+        "/renew": {
+          "mean": 10.863193333595214,
+          "n": 60,
+          "p95": 21.015099999203812,
+          "total": 651.7916000157129
+        },
+        "/result": {
+          "mean": 13.136407321515955,
+          "n": 2800,
+          "p95": 25.887199997669086,
+          "total": 36781.94050024467
+        },
+        "/status": {
+          "mean": 10.899262037563561,
+          "n": 4947,
+          "p95": 21.408000000519678,
+          "total": 53918.64929982694
+        },
+        "/tasks": {
+          "mean": 11.411263357029904,
+          "n": 2800,
+          "p95": 25.613899997551925,
+          "total": 31951.53739968373
+        }
+      },
+      "cpu_s": [
+        19.59375,
+        14.890625
+      ],
+      "db_growth_bytes": 1032192,
+      "db_peak_bytes": 5426800,
+      "drain_s": 0.20767509999859612,
+      "errors": {},
+      "lag_ms": 1.4718000020366162,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 237.772300002689,
+      "p95_ms": 362.323400004243,
+      "p99_ms": 380.1789000062854,
+      "peak_threads": 57,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.029204543650307297,
+          "n": 32947,
+          "p95": 0.049100002797786146,
+          "total": 962.2020996466745
+        },
+        "commit_or_rollback": {
+          "mean": 0.20613478010812453,
+          "n": 32947,
+          "p95": 0.8168999993358739,
+          "total": 6791.522600222379
+        },
+        "dispatch": {
+          "mean": 0.042417676352625965,
+          "n": 32948,
+          "p95": 0.34639999648788944,
+          "total": 1397.5776004663203
+        },
+        "expire": {
+          "mean": 0.0152233489300819,
+          "n": 32948,
+          "p95": 0.02469999890308827,
+          "total": 501.5789005483384
+        },
+        "http_owner": {
+          "mean": 0.606981635514076,
+          "n": 16472,
+          "p95": 1.4162000006763265,
+          "total": 9998.20150018786
+        },
+        "tick": {
+          "mean": 0.07990999029183084,
+          "n": 16476,
+          "p95": 0.1286000042455271,
+          "total": 1316.5970000482048
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "6e2c15fcdf707b10ee4cb28bad3e4bd5d08ebb9b4fb30fff487d7b79273c5587",
+      "rss_mib": 84.29296875,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.061364833333333334,
+      "workers": 10
+    },
+    "boundary/indexed-10-40-5": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.40000000000000036,
+      "backlog_peak": 10,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 10.104764832152348,
+          "n": 5869,
+          "p95": 21.88939999905415,
+          "total": 59304.864799902134
+        },
+        "/register": {
+          "mean": 2.316609999979846,
+          "n": 10,
+          "p95": 4.3340000047464855,
+          "total": 23.166099999798462
+        },
+        "/renew": {
+          "mean": 13.267591667439168,
+          "n": 60,
+          "p95": 22.451199998613447,
+          "total": 796.0555000463501
+        },
+        "/result": {
+          "mean": 12.008312678491555,
+          "n": 2800,
+          "p95": 25.385799999639858,
+          "total": 33623.275499776355
+        },
+        "/status": {
+          "mean": 10.537028806748106,
+          "n": 4978,
+          "p95": 20.85790000273846,
+          "total": 52453.32939999207
+        },
+        "/tasks": {
+          "mean": 10.828208357153406,
+          "n": 2800,
+          "p95": 25.10039999469882,
+          "total": 30318.983400029538
+        }
+      },
+      "cpu_s": [
+        16.484375,
+        14.875
+      ],
+      "db_growth_bytes": 1040432,
+      "db_peak_bytes": 5435064,
+      "drain_s": 0.2599387000009301,
+      "errors": {},
+      "lag_ms": 1.5509000004385598,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 236.02589999791235,
+      "p95_ms": 360.70979999931296,
+      "p99_ms": 378.1423000036739,
+      "peak_threads": 51,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.027251413629838975,
+          "n": 33036,
+          "p95": 0.046200002543628216,
+          "total": 900.2777006753604
+        },
+        "commit_or_rollback": {
+          "mean": 0.19698206502756266,
+          "n": 33036,
+          "p95": 0.781700000516139,
+          "total": 6507.49950025056
+        },
+        "dispatch": {
+          "mean": 0.03947231282422511,
+          "n": 33037,
+          "p95": 0.3269000008003786,
+          "total": 1304.0467987739248
+        },
+        "expire": {
+          "mean": 0.014301486217200067,
+          "n": 33037,
+          "p95": 0.023300002794712782,
+          "total": 472.47820015763864
+        },
+        "http_owner": {
+          "mean": 0.5756386147759627,
+          "n": 16517,
+          "p95": 1.3529000061680563,
+          "total": 9507.823000254575
+        },
+        "tick": {
+          "mean": 0.07479738497963687,
+          "n": 16520,
+          "p95": 0.11399999493733048,
+          "total": 1235.652799863601
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "8890ddeeaac3710aa439f14e64b58b51bc963afee7e02f1517c8183d9e637798",
+      "rss_mib": 84.09375,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.06124983333333334,
+      "workers": 10
+    },
+    "boundary/indexed-10-80-1": {
+      "accepted": 4800,
+      "accounting": true,
+      "backlog_delta": 0.6999999999999993,
+      "backlog_peak": 19,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 4800,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 18.329023828030973,
+          "n": 8234,
+          "p95": 33.622599999944214,
+          "total": 150921.18220000702
+        },
+        "/register": {
+          "mean": 4.800090000208002,
+          "n": 10,
+          "p95": 29.480700002750382,
+          "total": 48.000900002080016
+        },
+        "/renew": {
+          "mean": 21.3645533331146,
+          "n": 60,
+          "p95": 43.85879999608733,
+          "total": 1281.873199986876
+        },
+        "/result": {
+          "mean": 20.402364625045134,
+          "n": 5600,
+          "p95": 36.349199996038806,
+          "total": 114253.24190025276
+        },
+        "/status": {
+          "mean": 18.924383933978408,
+          "n": 9934,
+          "p95": 36.12019999854965,
+          "total": 187994.83000014152
+        },
+        "/tasks": {
+          "mean": 19.577425392905884,
+          "n": 5600,
+          "p95": 37.571000000752974,
+          "total": 109633.58220027294
+        }
+      },
+      "cpu_s": [
+        39.609375,
+        31.171875
+      ],
+      "db_growth_bytes": 2084864,
+      "db_peak_bytes": 6643360,
+      "drain_s": 0.2579944000026444,
+      "errors": {},
+      "lag_ms": 1.828299995395355,
+      "ledger": {
+        "attempts": 5600,
+        "debits": 5600,
+        "feedback": 5600,
+        "spent": 5600,
+        "tasks": 5600
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 4800,
+      "p50_ms": 261.56080000509974,
+      "p95_ms": 393.4082000050694,
+      "p99_ms": 425.4011000011815,
+      "peak_threads": 101,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03262215353162367,
+          "n": 58880,
+          "p95": 0.05219999729888514,
+          "total": 1920.7923999420018
+        },
+        "commit_or_rollback": {
+          "mean": 0.3024683338981296,
+          "n": 58880,
+          "p95": 0.9033999958774075,
+          "total": 17809.33549992187
+        },
+        "dispatch": {
+          "mean": 0.06638386746776136,
+          "n": 58881,
+          "p95": 0.5209000009926967,
+          "total": 3908.7485003692564
+        },
+        "expire": {
+          "mean": 0.018642242811885368,
+          "n": 58881,
+          "p95": 0.02559999848017469,
+          "total": 1097.6738990066224
+        },
+        "http_owner": {
+          "mean": 0.8611228072637347,
+          "n": 29438,
+          "p95": 1.7923999985214323,
+          "total": 25349.73320022982
+        },
+        "tick": {
+          "mean": 0.09817041741141545,
+          "n": 29443,
+          "p95": 0.15239999629557133,
+          "total": 2890.4315998443053
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "0114893db5eedaaf9751eab0ed4eedca85e5e4912af39c27dae77053f7d86452",
+      "rss_mib": 97.71875,
+      "scheduled": 4800,
+      "statuses": {
+        "success": 4800
+      },
+      "useful_s": 80.0,
+      "utilization": 0.13300066666666666,
+      "workers": 10
+    },
+    "boundary/indexed-10-80-2": {
+      "accepted": 4800,
+      "accounting": true,
+      "backlog_delta": 0.6999999999999993,
+      "backlog_peak": 18,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 4800,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 17.07152487308276,
+          "n": 8278,
+          "p95": 28.068999999959487,
+          "total": 141318.08289937908
+        },
+        "/register": {
+          "mean": 5.53555000005872,
+          "n": 10,
+          "p95": 21.90369999880204,
+          "total": 55.3555000005872
+        },
+        "/renew": {
+          "mean": 19.513441666640574,
+          "n": 60,
+          "p95": 28.331200002867263,
+          "total": 1170.8064999984344
+        },
+        "/result": {
+          "mean": 18.960907946416878,
+          "n": 5600,
+          "p95": 29.079399995680433,
+          "total": 106181.08449993451
+        },
+        "/status": {
+          "mean": 17.299765485433724,
+          "n": 9877,
+          "p95": 27.06200000102399,
+          "total": 170869.7836996289
+        },
+        "/tasks": {
+          "mean": 17.818629839309455,
+          "n": 5600,
+          "p95": 28.79140000004554,
+          "total": 99784.32710013294
+        }
+      },
+      "cpu_s": [
+        30.453125,
+        32.96875
+      ],
+      "db_growth_bytes": 2076696,
+      "db_peak_bytes": 6635168,
+      "drain_s": 0.25821739999810234,
+      "errors": {},
+      "lag_ms": 1.933799998369068,
+      "ledger": {
+        "attempts": 5600,
+        "debits": 5600,
+        "feedback": 5600,
+        "spent": 5600,
+        "tasks": 5600
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 4800,
+      "p50_ms": 260.5987999995705,
+      "p95_ms": 393.0689000044367,
+      "p99_ms": 413.85649999574525,
+      "peak_threads": 103,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.0342719730542814,
+          "n": 58854,
+          "p95": 0.05370000144466758,
+          "total": 2017.0427021366777
+        },
+        "commit_or_rollback": {
+          "mean": 0.2583824616911914,
+          "n": 58854,
+          "p95": 0.9307000000262633,
+          "total": 15206.841400373378
+        },
+        "dispatch": {
+          "mean": 0.0715590875810807,
+          "n": 58855,
+          "p95": 0.5461999971885234,
+          "total": 4211.6100995845045
+        },
+        "expire": {
+          "mean": 0.01815414663609088,
+          "n": 58855,
+          "p95": 0.02649999805726111,
+          "total": 1068.4623002671287
+        },
+        "http_owner": {
+          "mean": 0.7877232353538298,
+          "n": 29425,
+          "p95": 1.9620999955805019,
+          "total": 23178.756200286443
+        },
+        "tick": {
+          "mean": 0.10235099900685603,
+          "n": 29430,
+          "p95": 0.15639999764971435,
+          "total": 3012.189900771773
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "96e978ab65f51f27c9873b614d5e82239b6cce8ed2bb2dbe164492d073129599",
+      "rss_mib": 97.984375,
+      "scheduled": 4800,
+      "statuses": {
+        "success": 4800
+      },
+      "useful_s": 80.0,
+      "utilization": 0.130253,
+      "workers": 10
+    },
+    "boundary/indexed-10-80-3": {
+      "accepted": 4800,
+      "accounting": true,
+      "backlog_delta": 1.4000000000000004,
+      "backlog_peak": 19,
+      "checks": {
+        "accounting": true,
+        "backlog": false,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 4800,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 16.330972197483998,
+          "n": 8305,
+          "p95": 27.519999996002298,
+          "total": 135628.7241001046
+        },
+        "/register": {
+          "mean": 10.5015099994489,
+          "n": 10,
+          "p95": 28.72350000689039,
+          "total": 105.01509999448899
+        },
+        "/renew": {
+          "mean": 19.492825000027853,
+          "n": 60,
+          "p95": 33.42569999949774,
+          "total": 1169.5695000016713
+        },
+        "/result": {
+          "mean": 18.273355750018577,
+          "n": 5600,
+          "p95": 28.52149999671383,
+          "total": 102330.79220010404
+        },
+        "/status": {
+          "mean": 16.57090643206378,
+          "n": 9888,
+          "p95": 26.39189999899827,
+          "total": 163853.12280024664
+        },
+        "/tasks": {
+          "mean": 17.15413216071803,
+          "n": 5600,
+          "p95": 28.33210000244435,
+          "total": 96063.14010002097
+        }
+      },
+      "cpu_s": [
+        31.34375,
+        29.5625
+      ],
+      "db_growth_bytes": 2097224,
+      "db_peak_bytes": 6651576,
+      "drain_s": 0.23632740000175545,
+      "errors": {},
+      "lag_ms": 2.091199996357318,
+      "ledger": {
+        "attempts": 5600,
+        "debits": 5600,
+        "feedback": 5600,
+        "spent": 5600,
+        "tasks": 5600
+      },
+      "mode": "indexed",
+      "ok": false,
+      "on_time": 4800,
+      "p50_ms": 256.49949999933597,
+      "p95_ms": 385.8657000018866,
+      "p99_ms": 409.74480000295443,
+      "peak_threads": 113,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.031001545922427078,
+          "n": 58929,
+          "p95": 0.04990000161342323,
+          "total": 1826.8900996627053
+        },
+        "commit_or_rollback": {
+          "mean": 0.24082257631690637,
+          "n": 58929,
+          "p95": 0.8633000034024008,
+          "total": 14191.433599778975
+        },
+        "dispatch": {
+          "mean": 0.061302250140349276,
+          "n": 58930,
+          "p95": 0.49250000301981345,
+          "total": 3612.5416007707827
+        },
+        "expire": {
+          "mean": 0.016381915835157756,
+          "n": 58930,
+          "p95": 0.025200002710334957,
+          "total": 965.3863001658465
+        },
+        "http_owner": {
+          "mean": 0.7214258425712168,
+          "n": 29463,
+          "p95": 1.6559999930905178,
+          "total": 21255.36959967576
+        },
+        "tick": {
+          "mean": 0.09172902910252277,
+          "n": 29467,
+          "p95": 0.1453000004403293,
+          "total": 2702.9793005640386
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "7fced2809554acdf12c16fdef3ee8a80206a1dd855d2fd2d100ed546947f78d0",
+      "rss_mib": 98.2578125,
+      "scheduled": 4800,
+      "statuses": {
+        "success": 4800
+      },
+      "useful_s": 80.0,
+      "utilization": 0.12951283333333333,
+      "workers": 10
+    },
+    "boundary/indexed-10-80-4": {
+      "accepted": 4800,
+      "accounting": true,
+      "backlog_delta": 0.1999999999999993,
+      "backlog_peak": 19,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 4800,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 16.660716552188397,
+          "n": 8295,
+          "p95": 27.614200000243727,
+          "total": 138200.64380040276
+        },
+        "/register": {
+          "mean": 5.196389999764506,
+          "n": 10,
+          "p95": 27.271899998595472,
+          "total": 51.96389999764506
+        },
+        "/renew": {
+          "mean": 17.04594166658353,
+          "n": 60,
+          "p95": 26.65320000232896,
+          "total": 1022.7564999950118
+        },
+        "/result": {
+          "mean": 18.60739105353527,
+          "n": 5600,
+          "p95": 28.471899997384753,
+          "total": 104201.3898997975
+        },
+        "/status": {
+          "mean": 16.784043060936245,
+          "n": 9958,
+          "p95": 26.604099999531172,
+          "total": 167135.50080080313
+        },
+        "/tasks": {
+          "mean": 17.200752946386533,
+          "n": 5600,
+          "p95": 28.451100006350316,
+          "total": 96324.21649976459
+        }
+      },
+      "cpu_s": [
+        33.34375,
+        31.484375
+      ],
+      "db_growth_bytes": 2089056,
+      "db_peak_bytes": 6639288,
+      "drain_s": 0.2408145999943372,
+      "errors": {},
+      "lag_ms": 2.077399993140716,
+      "ledger": {
+        "attempts": 5600,
+        "debits": 5600,
+        "feedback": 5600,
+        "spent": 5600,
+        "tasks": 5600
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 4800,
+      "p50_ms": 258.32969999464694,
+      "p95_ms": 388.5985999950208,
+      "p99_ms": 411.98910000093747,
+      "peak_threads": 112,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.031767314152869375,
+          "n": 59050,
+          "p95": 0.05070000042906031,
+          "total": 1875.8599007269368
+        },
+        "commit_or_rollback": {
+          "mean": 0.24863042675297206,
+          "n": 59050,
+          "p95": 0.8801000003586523,
+          "total": 14681.626699763001
+        },
+        "dispatch": {
+          "mean": 0.06291129869834267,
+          "n": 59051,
+          "p95": 0.5012000037822872,
+          "total": 3714.975099435833
+        },
+        "expire": {
+          "mean": 0.016757838163776958,
+          "n": 59051,
+          "p95": 0.024900000425986946,
+          "total": 989.5671014091931
+        },
+        "http_owner": {
+          "mean": 0.7416130847220058,
+          "n": 29523,
+          "p95": 1.7157000038423575,
+          "total": 21894.643100247777
+        },
+        "tick": {
+          "mean": 0.09466991327556873,
+          "n": 29528,
+          "p95": 0.14790000568609685,
+          "total": 2795.4131992009934
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "e81ab7b3b892474b9dd3c5cafdd78d35aa07dfc01dcc69964f2da52f47489fde",
+      "rss_mib": 98.50390625,
+      "scheduled": 4800,
+      "statuses": {
+        "success": 4800
+      },
+      "useful_s": 80.0,
+      "utilization": 0.130789,
+      "workers": 10
+    },
+    "boundary/indexed-10-80-5": {
+      "accepted": 4800,
+      "accounting": true,
+      "backlog_delta": 0.3000000000000007,
+      "backlog_peak": 24,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 4800,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 17.657215690060603,
+          "n": 8260,
+          "p95": 28.647799997997936,
+          "total": 145848.60159990058
+        },
+        "/register": {
+          "mean": 4.588110000622692,
+          "n": 10,
+          "p95": 25.13149999867892,
+          "total": 45.881100006226916
+        },
+        "/renew": {
+          "mean": 18.84623666725626,
+          "n": 60,
+          "p95": 28.923800004122313,
+          "total": 1130.7742000353755
+        },
+        "/result": {
+          "mean": 19.83720153576282,
+          "n": 5600,
+          "p95": 29.952199998660944,
+          "total": 111088.32860027178
+        },
+        "/status": {
+          "mean": 18.402479111114825,
+          "n": 9967,
+          "p95": 28.85009999590693,
+          "total": 183417.50930048147
+        },
+        "/tasks": {
+          "mean": 18.95705544640285,
+          "n": 5600,
+          "p95": 30.1608000008855,
+          "total": 106159.51049985597
+        }
+      },
+      "cpu_s": [
+        28.09375,
+        31.671875
+      ],
+      "db_growth_bytes": 2101368,
+      "db_peak_bytes": 6659840,
+      "drain_s": 0.34692530000029365,
+      "errors": {},
+      "lag_ms": 2.2071999992476776,
+      "ledger": {
+        "attempts": 5600,
+        "debits": 5600,
+        "feedback": 5600,
+        "spent": 5600,
+        "tasks": 5600
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 4800,
+      "p50_ms": 259.30700000026263,
+      "p95_ms": 395.0719999993453,
+      "p99_ms": 495.8686999962083,
+      "peak_threads": 119,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.032505413648943965,
+          "n": 58999,
+          "p95": 0.05249999958323315,
+          "total": 1917.786899874045
+        },
+        "commit_or_rollback": {
+          "mean": 0.250688469300935,
+          "n": 58999,
+          "p95": 0.8899000022211112,
+          "total": 14790.369000285864
+        },
+        "dispatch": {
+          "mean": 0.06580198305003913,
+          "n": 59000,
+          "p95": 0.5177999992156401,
+          "total": 3882.316999952309
+        },
+        "expire": {
+          "mean": 0.017425357625066,
+          "n": 59000,
+          "p95": 0.0259000007645227,
+          "total": 1028.0960998788942
+        },
+        "http_owner": {
+          "mean": 0.7543970573350156,
+          "n": 29497,
+          "p95": 1.7540999979246408,
+          "total": 22252.450000210956
+        },
+        "tick": {
+          "mean": 0.09689173982795217,
+          "n": 29503,
+          "p95": 0.15189999976428226,
+          "total": 2858.597000144073
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "7060610bdd9aef370bfe313873c5ccf9ca932d9e84c1836ae2e87497fa6bfe54",
+      "rss_mib": 97.13671875,
+      "scheduled": 4800,
+      "statuses": {
+        "success": 4800
+      },
+      "useful_s": 80.0,
+      "utilization": 0.13321433333333332,
+      "workers": 10
+    },
+    "registry/baseline-100-40-1": {
+      "accepted": 2336,
+      "accounting": true,
+      "backlog_delta": 12.0,
+      "backlog_peak": 23,
+      "checks": {
+        "accounting": true,
+        "backlog": false,
+        "generator": true,
+        "latency": false,
+        "quality": false
+      },
+      "completed": 2074,
+      "correct_pct": 83.292,
+      "costs": {
+        "/claim": {
+          "mean": 83.97466489155624,
+          "n": 26008,
+          "p95": 154.92590000212658,
+          "total": 2184013.0844995948
+        },
+        "/register": {
+          "mean": 3.7815979999140836,
+          "n": 100,
+          "p95": 14.925199997378513,
+          "total": 378.15979999140836
+        },
+        "/renew": {
+          "mean": 141.3187524641912,
+          "n": 629,
+          "p95": 173.8617000009981,
+          "total": 88889.49529997626
+        },
+        "/result": {
+          "mean": 115.55135987442868,
+          "n": 2547,
+          "p95": 165.42009999830043,
+          "total": 294309.31360016984
+        },
+        "/status": {
+          "mean": 118.99338752278899,
+          "n": 5498,
+          "p95": 168.26099999889266,
+          "total": 654225.6446002938
+        },
+        "/tasks": {
+          "mean": 118.44335521427378,
+          "n": 2800,
+          "p95": 168.74380000081146,
+          "total": 331641.3945999666
+        }
+      },
+      "cpu_s": [
+        30.15625,
+        51.640625
+      ],
+      "db_growth_bytes": 1024120,
+      "db_peak_bytes": 5410536,
+      "drain_s": 1.880900099997234,
+      "errors": {
+        "/claimTimeoutError": 340,
+        "/renewTimeoutError": 17,
+        "/result409": 11,
+        "/resultTimeoutError": 62,
+        "/statusTimeoutError": 120,
+        "/tasksTimeoutError": 64
+      },
+      "lag_ms": 3.9147999996203,
+      "ledger": {
+        "attempts": 2736,
+        "debits": 2736,
+        "feedback": 2736,
+        "spent": 2736,
+        "tasks": 2736
+      },
+      "mode": "baseline",
+      "ok": false,
+      "on_time": 1999,
+      "p50_ms": 435.8704999976908,
+      "p95_ms": 1096.7908999955398,
+      "p99_ms": 1185.754199999792,
+      "peak_threads": 186,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.023531449406319217,
+          "n": 73960,
+          "p95": 0.036900004488416016,
+          "total": 1740.3859980913694
+        },
+        "commit_or_rollback": {
+          "mean": 0.10551395347359241,
+          "n": 73960,
+          "p95": 0.7027000028756447,
+          "total": 7803.811998906895
+        },
+        "dispatch": {
+          "mean": 0.06450090872303615,
+          "n": 73950,
+          "p95": 0.02319999475730583,
+          "total": 4769.842200068524
+        },
+        "expire": {
+          "mean": 0.386919654951292,
+          "n": 73961,
+          "p95": 0.8195000045816414,
+          "total": 28616.96459985251
+        },
+        "http_owner": {
+          "mean": 0.7714113037271229,
+          "n": 36979,
+          "p95": 2.435399997921195,
+          "total": 28526.018600525276
+        },
+        "tick": {
+          "mean": 0.4604151208630422,
+          "n": 36982,
+          "p95": 0.9353999994345941,
+          "total": 17027.071999757027
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "2cb56dea651ccac191d0cefde4ed42eb23a225a61fcebf6fde3a0ebcd922aa74",
+      "rss_mib": 96.37109375,
+      "scheduled": 2400,
+      "statuses": {
+        "send_error": 64,
+        "status_error": 120,
+        "success": 2005,
+        "timeout": 209,
+        "unobserved": 2
+      },
+      "useful_s": 33.31666666666667,
+      "utilization": 0.12684533333333334,
+      "workers": 100
+    },
+    "registry/baseline-25-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.39999999999999947,
+      "backlog_peak": 12,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 15.397864015751603,
+          "n": 10424,
+          "p95": 29.155500000342727,
+          "total": 160507.3345001947
+        },
+        "/register": {
+          "mean": 4.182980000041425,
+          "n": 25,
+          "p95": 18.06829999986803,
+          "total": 104.57450000103563
+        },
+        "/renew": {
+          "mean": 17.495158666133648,
+          "n": 150,
+          "p95": 33.786899999540765,
+          "total": 2624.273799920047
+        },
+        "/result": {
+          "mean": 16.84594921430939,
+          "n": 2800,
+          "p95": 31.185700005153194,
+          "total": 47168.657800066285
+        },
+        "/status": {
+          "mean": 15.489407857315257,
+          "n": 4989,
+          "p95": 29.49069999885978,
+          "total": 77276.65580014582
+        },
+        "/tasks": {
+          "mean": 16.023480964187392,
+          "n": 2800,
+          "p95": 30.991899999207817,
+          "total": 44865.746699724696
+        }
+      },
+      "cpu_s": [
+        22.078125,
+        34.578125
+      ],
+      "db_growth_bytes": 1097920,
+      "db_peak_bytes": 5480168,
+      "drain_s": 0.3606526000003214,
+      "errors": {},
+      "lag_ms": 2.2807999921496958,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 252.00739999854704,
+      "p95_ms": 388.4616999930586,
+      "p99_ms": 439.38799999887124,
+      "peak_threads": 69,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.02471737931842415,
+          "n": 42378,
+          "p95": 0.04130000161239877,
+          "total": 1047.4731007561786
+        },
+        "commit_or_rollback": {
+          "mean": 0.15754029214296228,
+          "n": 42378,
+          "p95": 0.7381000032182783,
+          "total": 6676.242500434455
+        },
+        "dispatch": {
+          "mean": 0.0684660869767697,
+          "n": 42379,
+          "p95": 0.5985000025248155,
+          "total": 2901.524299988523
+        },
+        "expire": {
+          "mean": 0.4304978173335416,
+          "n": 42379,
+          "p95": 0.8971999995992519,
+          "total": 18244.06700077816
+        },
+        "http_owner": {
+          "mean": 0.9540746224516581,
+          "n": 21188,
+          "p95": 2.4300000004586764,
+          "total": 20214.933100505732
+        },
+        "tick": {
+          "mean": 0.4980395309086171,
+          "n": 21191,
+          "p95": 0.9988000019802712,
+          "total": 10553.955699484504
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "47d371e8df6adf6369c2007930a2ffcd6ee1160ec0e9e79e5822d622f4296c47",
+      "rss_mib": 82.84765625,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.06523833333333333,
+      "workers": 25
+    },
+    "registry/baseline-4-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 1.0,
+      "backlog_peak": 11,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 13.476408934576344,
+          "n": 3895,
+          "p95": 29.513100002077408,
+          "total": 52490.61280017486
+        },
+        "/register": {
+          "mean": 9.544925000227522,
+          "n": 4,
+          "p95": 18.428299998049624,
+          "total": 38.17970000091009
+        },
+        "/renew": {
+          "mean": 14.068712500981443,
+          "n": 24,
+          "p95": 26.601100005791523,
+          "total": 337.64910002355464
+        },
+        "/result": {
+          "mean": 16.653443500069574,
+          "n": 2800,
+          "p95": 33.11460000259103,
+          "total": 46629.641800194804
+        },
+        "/status": {
+          "mean": 14.914988830223312,
+          "n": 4924,
+          "p95": 32.59760000219103,
+          "total": 73441.40500001959
+        },
+        "/tasks": {
+          "mean": 15.11647567853028,
+          "n": 2800,
+          "p95": 30.96979999827454,
+          "total": 42326.131899884786
+        }
+      },
+      "cpu_s": [
+        19.0625,
+        31.578125
+      ],
+      "db_growth_bytes": 1052768,
+      "db_peak_bytes": 5435040,
+      "drain_s": 0.2353676999991876,
+      "errors": {},
+      "lag_ms": 1.39159999525873,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 248.21030000020983,
+      "p95_ms": 377.15059999754885,
+      "p99_ms": 418.4437000003527,
+      "peak_threads": 51,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03248711544577766,
+          "n": 28895,
+          "p95": 0.05219999729888514,
+          "total": 938.7152008057456
+        },
+        "commit_or_rollback": {
+          "mean": 0.256446475153191,
+          "n": 28895,
+          "p95": 0.9094999986700714,
+          "total": 7410.020899551455
+        },
+        "dispatch": {
+          "mean": 0.09707872716970052,
+          "n": 28896,
+          "p95": 0.8020000022952445,
+          "total": 2805.1869002956664
+        },
+        "expire": {
+          "mean": 0.5597358561721262,
+          "n": 28896,
+          "p95": 1.2281999952392653,
+          "total": 16174.12729994976
+        },
+        "http_owner": {
+          "mean": 1.388382148539686,
+          "n": 14447,
+          "p95": 3.0655000009573996,
+          "total": 20057.956899952842
+        },
+        "tick": {
+          "mean": 0.6513535677323691,
+          "n": 14449,
+          "p95": 1.3618000011774711,
+          "total": 9411.407700165
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "ed57b3ef23d00f94a94aebd8e0a32d66a6f7550bb45ac6a8deace228ae237862",
+      "rss_mib": 77.15234375,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.06421733333333333,
+      "workers": 4
+    },
+    "registry/baseline-50-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 2.500000000000001,
+      "backlog_peak": 11,
+      "checks": {
+        "accounting": true,
+        "backlog": false,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 23.940698484424715,
+          "n": 17551,
+          "p95": 61.72150000202237,
+          "total": 420183.19910013815
+        },
+        "/register": {
+          "mean": 2.5415899997460656,
+          "n": 50,
+          "p95": 5.970300000626594,
+          "total": 127.07949998730328
+        },
+        "/renew": {
+          "mean": 32.76232300003661,
+          "n": 300,
+          "p95": 79.82940000511007,
+          "total": 9828.696900010982
+        },
+        "/result": {
+          "mean": 26.46621475001666,
+          "n": 2800,
+          "p95": 67.34789999609347,
+          "total": 74105.40130004665
+        },
+        "/status": {
+          "mean": 25.366785785719824,
+          "n": 4995,
+          "p95": 67.02199999563163,
+          "total": 126707.09499967052
+        },
+        "/tasks": {
+          "mean": 25.935113714258478,
+          "n": 2800,
+          "p95": 67.88110000343295,
+          "total": 72618.31839992374
+        }
+      },
+      "cpu_s": [
+        25.4375,
+        44.921875
+      ],
+      "db_growth_bytes": 1073248,
+      "db_peak_bytes": 5459664,
+      "drain_s": 0.3492039999982808,
+      "errors": {},
+      "lag_ms": 3.047999991395045,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "baseline",
+      "ok": false,
+      "on_time": 2400,
+      "p50_ms": 270.01889999519335,
+      "p95_ms": 434.57349999516737,
+      "p99_ms": 531.0098999980255,
+      "peak_threads": 94,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.023913331195700015,
+          "n": 56994,
+          "p95": 0.03809999907389283,
+          "total": 1362.9163981677266
+        },
+        "commit_or_rollback": {
+          "mean": 0.12652156894784633,
+          "n": 56994,
+          "p95": 0.7276000033016317,
+          "total": 7210.970300613553
+        },
+        "dispatch": {
+          "mean": 0.06371601542175515,
+          "n": 56995,
+          "p95": 0.091200003225822,
+          "total": 3631.4942989629344
+        },
+        "expire": {
+          "mean": 0.42653661022984934,
+          "n": 56995,
+          "p95": 0.8337999970535748,
+          "total": 24310.454100050265
+        },
+        "http_owner": {
+          "mean": 0.8661858365959795,
+          "n": 28496,
+          "p95": 2.4524000036763027,
+          "total": 24682.83159963903
+        },
+        "tick": {
+          "mean": 0.49401925328695345,
+          "n": 28499,
+          "p95": 0.9301999962190166,
+          "total": 14079.054699424887
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "153d6bc258f48d231b486029703b32f04bccc7311fff7b72d5ecb2659ec48ac5",
+      "rss_mib": 87.80859375,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.0720415,
+      "workers": 50
+    },
+    "registry/indexed-100-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": -1.0,
+      "backlog_peak": 10,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 16.596154041218732,
+          "n": 33554,
+          "p95": 28.907599997182842,
+          "total": 556867.3526990532
+        },
+        "/register": {
+          "mean": 5.0193239995860495,
+          "n": 100,
+          "p95": 17.840400003478862,
+          "total": 501.93239995860495
+        },
+        "/renew": {
+          "mean": 25.01413033339001,
+          "n": 600,
+          "p95": 44.63930000201799,
+          "total": 15008.478200034006
+        },
+        "/result": {
+          "mean": 16.25591953577636,
+          "n": 2800,
+          "p95": 28.59360000002198,
+          "total": 45516.574700173805
+        },
+        "/status": {
+          "mean": 15.771511540769724,
+          "n": 5017,
+          "p95": 27.549099999305326,
+          "total": 79125.6734000417
+        },
+        "/tasks": {
+          "mean": 16.708764892791805,
+          "n": 2800,
+          "p95": 29.454399998940062,
+          "total": 46784.541699817055
+        }
+      },
+      "cpu_s": [
+        38.234375,
+        30.96875
+      ],
+      "db_growth_bytes": 1085608,
+      "db_peak_bytes": 5459688,
+      "drain_s": 0.4046719999969355,
+      "errors": {},
+      "lag_ms": 4.7771999961696565,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 256.7555999994511,
+      "p95_ms": 389.27720000356203,
+      "p99_ms": 413.38920000271173,
+      "peak_threads": 167,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.024156937505801744,
+          "n": 89744,
+          "p95": 0.03909999941242859,
+          "total": 2167.9401995206717
+        },
+        "commit_or_rollback": {
+          "mean": 0.08935827240951537,
+          "n": 89744,
+          "p95": 0.6869999997434206,
+          "total": 8019.3687991195475
+        },
+        "dispatch": {
+          "mean": 0.04213851468477358,
+          "n": 89745,
+          "p95": 0.017400001524947584,
+          "total": 3781.721000385005
+        },
+        "expire": {
+          "mean": 0.013219334778362277,
+          "n": 89745,
+          "p95": 0.019400002202019095,
+          "total": 1186.3691996841226
+        },
+        "http_owner": {
+          "mean": 0.3303183615218504,
+          "n": 44871,
+          "p95": 1.6923000002861954,
+          "total": 14821.715199846949
+        },
+        "tick": {
+          "mean": 0.07061228106670216,
+          "n": 44874,
+          "p95": 0.1081000009435229,
+          "total": 3168.6555005871924
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "797fcd7db700219411de56f30187086666e8b9f89b84f80db64a0b32b9415d16",
+      "rss_mib": 97.171875,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.06528233333333333,
+      "workers": 100
+    },
+    "registry/indexed-25-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.3000000000000007,
+      "backlog_peak": 9,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 11.867966777115866,
+          "n": 10565,
+          "p95": 22.676599997794256,
+          "total": 125385.06900022912
+        },
+        "/register": {
+          "mean": 4.738928000151645,
+          "n": 25,
+          "p95": 23.874300000898074,
+          "total": 118.47320000379113
+        },
+        "/renew": {
+          "mean": 12.688609333417844,
+          "n": 150,
+          "p95": 22.289699998509604,
+          "total": 1903.2914000126766
+        },
+        "/result": {
+          "mean": 12.645567392841517,
+          "n": 2800,
+          "p95": 25.749600004928652,
+          "total": 35407.58869995625
+        },
+        "/status": {
+          "mean": 11.510279623692043,
+          "n": 4996,
+          "p95": 21.791899998788722,
+          "total": 57505.35699996544
+        },
+        "/tasks": {
+          "mean": 11.97997964278589,
+          "n": 2800,
+          "p95": 25.492599997960497,
+          "total": 33543.94299980049
+        }
+      },
+      "cpu_s": [
+        21.859375,
+        18.21875
+      ],
+      "db_growth_bytes": 1085632,
+      "db_peak_bytes": 5459640,
+      "drain_s": 0.33197649999783607,
+      "errors": {},
+      "lag_ms": 2.0112000056542456,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 240.68930000066757,
+      "p95_ms": 365.03280000033556,
+      "p99_ms": 383.8958000051207,
+      "peak_threads": 73,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.026252439415396484,
+          "n": 42674,
+          "p95": 0.044699998397845775,
+          "total": 1120.2965996126295
+        },
+        "commit_or_rollback": {
+          "mean": 0.15828018231829388,
+          "n": 42674,
+          "p95": 0.7581000027130358,
+          "total": 6754.448500250874
+        },
+        "dispatch": {
+          "mean": 0.04101417693033963,
+          "n": 42675,
+          "p95": 0.399799995648209,
+          "total": 1750.2800005022436
+        },
+        "expire": {
+          "mean": 0.013835964855772357,
+          "n": 42675,
+          "p95": 0.021899999410379678,
+          "total": 590.4498002200853
+        },
+        "http_owner": {
+          "mean": 0.4875261295412343,
+          "n": 21336,
+          "p95": 1.3911999994888902,
+          "total": 10401.857499891776
+        },
+        "tick": {
+          "mean": 0.07414089228178003,
+          "n": 21339,
+          "p95": 0.11329999688314274,
+          "total": 1582.092500400904
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "a26a3ccdf4379503c96b988402c026173c5f705bb9883b5a7ca644d40190a2fd",
+      "rss_mib": 84.05078125,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.0615,
+      "workers": 25
+    },
+    "registry/indexed-4-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": -0.2999999999999998,
+      "backlog_peak": 8,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 9.88798906009691,
+          "n": 3958,
+          "p95": 24.811199997202493,
+          "total": 39136.66069986357
+        },
+        "/register": {
+          "mean": 2.618849999635131,
+          "n": 4,
+          "p95": 3.7812000009580515,
+          "total": 10.475399998540524
+        },
+        "/renew": {
+          "mean": 12.072454166627722,
+          "n": 24,
+          "p95": 21.524200004932936,
+          "total": 289.7388999990653
+        },
+        "/result": {
+          "mean": 12.972528571395483,
+          "n": 2800,
+          "p95": 26.15460000379244,
+          "total": 36323.07999990735
+        },
+        "/status": {
+          "mean": 10.768273280421417,
+          "n": 4914,
+          "p95": 21.77260000462411,
+          "total": 52915.29489999084
+        },
+        "/tasks": {
+          "mean": 11.100833428632281,
+          "n": 2800,
+          "p95": 26.200000000244472,
+          "total": 31082.333600170386
+        }
+      },
+      "cpu_s": [
+        17.015625,
+        15.15625
+      ],
+      "db_growth_bytes": 1048624,
+      "db_peak_bytes": 5439136,
+      "drain_s": 0.2156567999991239,
+      "errors": {},
+      "lag_ms": 1.3143000032869168,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 236.35669999930542,
+      "p95_ms": 357.36659999383846,
+      "p99_ms": 377.8270999973756,
+      "peak_threads": 53,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03255067577108598,
+          "n": 29004,
+          "p95": 0.053499999921768904,
+          "total": 944.0998000645777
+        },
+        "commit_or_rollback": {
+          "mean": 0.25306021237714316,
+          "n": 29004,
+          "p95": 0.902600004337728,
+          "total": 7339.75839978666
+        },
+        "dispatch": {
+          "mean": 0.04757900018640284,
+          "n": 29005,
+          "p95": 0.33689999690977857,
+          "total": 1380.0289004066144
+        },
+        "expire": {
+          "mean": 0.016832777126280438,
+          "n": 29005,
+          "p95": 0.0259000007645227,
+          "total": 488.2347005477641
+        },
+        "http_owner": {
+          "mean": 0.7255235931475783,
+          "n": 14500,
+          "p95": 1.5544999987469055,
+          "total": 10520.092100639886
+        },
+        "tick": {
+          "mean": 0.09189900729691826,
+          "n": 14505,
+          "p95": 0.1421999986632727,
+          "total": 1332.9951008417993
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "5900062158c81d7d214568742feeebb764664f7d23f4106dae0391752cd39520",
+      "rss_mib": 79.30859375,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.060835,
+      "workers": 4
+    },
+    "registry/indexed-50-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": -0.6000000000000005,
+      "backlog_peak": 10,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 13.230914369048817,
+          "n": 18345,
+          "p95": 23.832300001231488,
+          "total": 242721.12410020054
+        },
+        "/register": {
+          "mean": 3.415267999371281,
+          "n": 50,
+          "p95": 14.136599995254073,
+          "total": 170.76339996856404
+        },
+        "/renew": {
+          "mean": 15.89985300010691,
+          "n": 300,
+          "p95": 26.395699998829514,
+          "total": 4769.955900032073
+        },
+        "/result": {
+          "mean": 13.290375000033237,
+          "n": 2800,
+          "p95": 25.289400000474416,
+          "total": 37213.05000009306
+        },
+        "/status": {
+          "mean": 12.742137768550155,
+          "n": 5073,
+          "p95": 22.787200003222097,
+          "total": 64640.86489985493
+        },
+        "/tasks": {
+          "mean": 13.103248678653472,
+          "n": 2800,
+          "p95": 25.772500004677568,
+          "total": 36689.09630022972
+        }
+      },
+      "cpu_s": [
+        25.578125,
+        22.34375
+      ],
+      "db_growth_bytes": 1069128,
+      "db_peak_bytes": 5455520,
+      "drain_s": 0.3442648999989615,
+      "errors": {},
+      "lag_ms": 2.962200000183657,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "indexed",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 246.62820000230568,
+      "p95_ms": 374.9124000023585,
+      "p99_ms": 391.9437000004109,
+      "peak_threads": 97,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.024810337234475798,
+          "n": 58739,
+          "p95": 0.041600003896746784,
+          "total": 1457.334398815874
+        },
+        "commit_or_rollback": {
+          "mean": 0.12063891452157036,
+          "n": 58739,
+          "p95": 0.7129000005079433,
+          "total": 7086.209200082521
+        },
+        "dispatch": {
+          "mean": 0.041580364280915015,
+          "n": 58740,
+          "p95": 0.04749999789055437,
+          "total": 2442.430597860948
+        },
+        "expire": {
+          "mean": 0.013323289077574955,
+          "n": 58740,
+          "p95": 0.02040000254055485,
+          "total": 782.6100004167529
+        },
+        "http_owner": {
+          "mean": 0.40213848405829694,
+          "n": 29368,
+          "p95": 1.472199997806456,
+          "total": 11810.002999824064
+        },
+        "tick": {
+          "mean": 0.07105171592926902,
+          "n": 29372,
+          "p95": 0.109500004327856,
+          "total": 2086.9310002744896
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "e13b323160016bc4ff3fa6ec37b3b44f1a462313a75ef4dc375631b83edad170",
+      "rss_mib": 87.984375,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.06387816666666667,
+      "workers": 50
+    },
+    "scan/baseline-10-10-1": {
+      "accepted": 600,
+      "accounting": true,
+      "backlog_delta": 0.30000000000000004,
+      "backlog_peak": 2,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 600,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 8.7139813911981,
+          "n": 3896,
+          "p95": 20.047199999680743,
+          "total": 33949.6715001078
+        },
+        "/register": {
+          "mean": 4.772650000086287,
+          "n": 10,
+          "p95": 27.44420000090031,
+          "total": 47.72650000086287
+        },
+        "/renew": {
+          "mean": 9.676711666907067,
+          "n": 60,
+          "p95": 19.7039999984554,
+          "total": 580.602700014424
+        },
+        "/result": {
+          "mean": 9.821635428514648,
+          "n": 700,
+          "p95": 25.050899996131193,
+          "total": 6875.144799960253
+        },
+        "/status": {
+          "mean": 9.02081854841409,
+          "n": 1240,
+          "p95": 20.23419999750331,
+          "total": 11185.815000033472
+        },
+        "/tasks": {
+          "mean": 10.573694285766189,
+          "n": 700,
+          "p95": 26.77150000090478,
+          "total": 7401.586000036332
+        }
+      },
+      "cpu_s": [
+        11.3125,
+        8.265625
+      ],
+      "db_growth_bytes": 290912,
+      "db_peak_bytes": 4525656,
+      "drain_s": 0.26444159999664407,
+      "errors": {},
+      "lag_ms": 1.1394999964977615,
+      "ledger": {
+        "attempts": 700,
+        "debits": 700,
+        "feedback": 700,
+        "spent": 700,
+        "tasks": 700
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 600,
+      "p50_ms": 233.4954999969341,
+      "p95_ms": 355.7594999947469,
+      "p99_ms": 371.1170999958995,
+      "peak_threads": 29,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03500178856965208,
+          "n": 13642,
+          "p95": 0.06209999992279336,
+          "total": 477.49439966719365
+        },
+        "commit_or_rollback": {
+          "mean": 0.1617242266470756,
+          "n": 13642,
+          "p95": 0.90230000205338,
+          "total": 2206.241899919405
+        },
+        "dispatch": {
+          "mean": 0.03551671184494666,
+          "n": 13643,
+          "p95": 0.24000000121304765,
+          "total": 484.55449970060727
+        },
+        "expire": {
+          "mean": 0.15077683797340052,
+          "n": 13643,
+          "p95": 0.3147000024910085,
+          "total": 2057.0484004711034
+        },
+        "http_owner": {
+          "mean": 0.6510904783491056,
+          "n": 6606,
+          "p95": 1.7398999989381991,
+          "total": 4301.103699974192
+        },
+        "tick": {
+          "mean": 0.23229441525554476,
+          "n": 7037,
+          "p95": 0.4343000036897138,
+          "total": 1634.6558001532685
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 10,
+      "raw_sha256": "89e9daf46a6b2a97f891cedf53168a22f9829e0f8b74762aa51df2ee9ae10a1d",
+      "rss_mib": 68.69140625,
+      "scheduled": 600,
+      "statuses": {
+        "success": 600
+      },
+      "useful_s": 10.0,
+      "utilization": 0.015235666666666666,
+      "workers": 10
+    },
+    "scan/baseline-10-20-1": {
+      "accepted": 1200,
+      "accounting": true,
+      "backlog_delta": -0.10000000000000009,
+      "backlog_peak": 5,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 1200,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 9.666557975841917,
+          "n": 4545,
+          "p95": 22.19619999959832,
+          "total": 43934.50600020151
+        },
+        "/register": {
+          "mean": 2.3285900002520066,
+          "n": 10,
+          "p95": 3.846500003419351,
+          "total": 23.285900002520066
+        },
+        "/renew": {
+          "mean": 10.086811667133588,
+          "n": 60,
+          "p95": 20.83380000112811,
+          "total": 605.2087000280153
+        },
+        "/result": {
+          "mean": 10.821709500206842,
+          "n": 1400,
+          "p95": 25.649300005170517,
+          "total": 15150.39330028958
+        },
+        "/status": {
+          "mean": 9.716033064232592,
+          "n": 2477,
+          "p95": 21.268199998303317,
+          "total": 24066.61390010413
+        },
+        "/tasks": {
+          "mean": 10.435719214276885,
+          "n": 1400,
+          "p95": 26.81250000023283,
+          "total": 14610.006899987638
+        }
+      },
+      "cpu_s": [
+        13.21875,
+        14.296875
+      ],
+      "db_growth_bytes": 573584,
+      "db_peak_bytes": 4832880,
+      "drain_s": 0.21164110000245273,
+      "errors": {},
+      "lag_ms": 1.62570000247797,
+      "ledger": {
+        "attempts": 1400,
+        "debits": 1400,
+        "feedback": 1400,
+        "spent": 1400,
+        "tasks": 1400
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 1200,
+      "p50_ms": 235.32390000036685,
+      "p95_ms": 356.5161000005901,
+      "p99_ms": 381.41479999467265,
+      "peak_threads": 34,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.032989236690319675,
+          "n": 19873,
+          "p95": 0.05529999907594174,
+          "total": 655.5951007467229
+        },
+        "commit_or_rollback": {
+          "mean": 0.20374021539902767,
+          "n": 19873,
+          "p95": 0.9186000024783425,
+          "total": 4048.929300624877
+        },
+        "dispatch": {
+          "mean": 0.05680459898659186,
+          "n": 19874,
+          "p95": 0.46880000445526093,
+          "total": 1128.9346002595266
+        },
+        "expire": {
+          "mean": 0.28738667603813384,
+          "n": 19874,
+          "p95": 0.644200001261197,
+          "total": 5711.522799581871
+        },
+        "http_owner": {
+          "mean": 0.9119106651720135,
+          "n": 9892,
+          "p95": 2.195400003984105,
+          "total": 9020.620299881557
+        },
+        "tick": {
+          "mean": 0.3693017831826928,
+          "n": 9982,
+          "p95": 0.7649000035598874,
+          "total": 3686.3703997296398
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 20,
+      "raw_sha256": "3ab6552ace042ea0f2665d6a172526a4f93ab5e95e86d650bd89fa285d25884d",
+      "rss_mib": 72.453125,
+      "scheduled": 1200,
+      "statuses": {
+        "success": 1200
+      },
+      "useful_s": 20.0,
+      "utilization": 0.030417333333333334,
+      "workers": 10
+    },
+    "scan/baseline-10-40-1": {
+      "accepted": 2400,
+      "accounting": true,
+      "backlog_delta": 0.8999999999999995,
+      "backlog_peak": 10,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 2400,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 15.781119703327642,
+          "n": 5730,
+          "p95": 32.20099999452941,
+          "total": 90425.81590006739
+        },
+        "/register": {
+          "mean": 2.3641699997824617,
+          "n": 10,
+          "p95": 4.013400000985712,
+          "total": 23.641699997824617
+        },
+        "/renew": {
+          "mean": 14.675676666107998,
+          "n": 60,
+          "p95": 25.633600002038293,
+          "total": 880.5405999664799
+        },
+        "/result": {
+          "mean": 17.537062321503722,
+          "n": 2800,
+          "p95": 36.05240000615595,
+          "total": 49103.77450021042
+        },
+        "/status": {
+          "mean": 16.180347434290322,
+          "n": 4950,
+          "p95": 34.304999993764795,
+          "total": 80092.7197997371
+        },
+        "/tasks": {
+          "mean": 16.55260667866969,
+          "n": 2800,
+          "p95": 35.3218999953242,
+          "total": 46347.29870027513
+        }
+      },
+      "cpu_s": [
+        16.46875,
+        34.375
+      ],
+      "db_growth_bytes": 1028168,
+      "db_peak_bytes": 5418656,
+      "drain_s": 0.24453860000357963,
+      "errors": {},
+      "lag_ms": 1.4915000065229833,
+      "ledger": {
+        "attempts": 2800,
+        "debits": 2800,
+        "feedback": 2800,
+        "spent": 2800,
+        "tasks": 2800
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 2400,
+      "p50_ms": 250.8811000006972,
+      "p95_ms": 387.4811000059708,
+      "p99_ms": 421.7951999962679,
+      "peak_threads": 54,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.031672164629060244,
+          "n": 32703,
+          "p95": 0.05080000119050965,
+          "total": 1035.774799864157
+        },
+        "commit_or_rollback": {
+          "mean": 0.23130481911864403,
+          "n": 32703,
+          "p95": 0.8884999988367781,
+          "total": 7564.361499637016
+        },
+        "dispatch": {
+          "mean": 0.09522531495807847,
+          "n": 32704,
+          "p95": 0.8232000036514364,
+          "total": 3114.2487003889983
+        },
+        "expire": {
+          "mean": 0.5551234742151596,
+          "n": 32704,
+          "p95": 1.1803000015788712,
+          "total": 18154.75810073258
+        },
+        "http_owner": {
+          "mean": 1.3092510703783262,
+          "n": 16350,
+          "p95": 3.06359999376582,
+          "total": 21406.255000685633
+        },
+        "tick": {
+          "mean": 0.6479993090280364,
+          "n": 16354,
+          "p95": 1.3099999996484257,
+          "total": 10597.380699844507
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 40,
+      "raw_sha256": "c24c038abc51107c87bfd155a346473f665fe1ed1d6ad87c9b3e26b3e5d311ab",
+      "rss_mib": 80.3984375,
+      "scheduled": 2400,
+      "statuses": {
+        "success": 2400
+      },
+      "useful_s": 40.0,
+      "utilization": 0.0640515,
+      "workers": 10
+    },
+    "scan/baseline-10-5-1": {
+      "accepted": 300,
+      "accounting": true,
+      "backlog_delta": -0.09999999999999998,
+      "backlog_peak": 1,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": true,
+        "latency": true,
+        "quality": true
+      },
+      "completed": 300,
+      "correct_pct": 100.0,
+      "costs": {
+        "/claim": {
+          "mean": 7.823824972009732,
+          "n": 3580,
+          "p95": 18.88640000106534,
+          "total": 28009.293399794842
+        },
+        "/register": {
+          "mean": 8.86487999887322,
+          "n": 10,
+          "p95": 23.033099998428952,
+          "total": 88.64879998873221
+        },
+        "/renew": {
+          "mean": 8.27402000031725,
+          "n": 60,
+          "p95": 19.417799994698726,
+          "total": 496.441200019035
+        },
+        "/result": {
+          "mean": 8.713226285659143,
+          "n": 350,
+          "p95": 25.4239999994752,
+          "total": 3049.6291999807
+        },
+        "/status": {
+          "mean": 7.334419607764621,
+          "n": 612,
+          "p95": 18.592799999169074,
+          "total": 4488.664799951948
+        },
+        "/tasks": {
+          "mean": 8.86181342839596,
+          "n": 350,
+          "p95": 26.064699995913543,
+          "total": 3101.634699938586
+        }
+      },
+      "cpu_s": [
+        6.921875,
+        5.21875
+      ],
+      "db_growth_bytes": 1630560,
+      "db_peak_bytes": 4345456,
+      "drain_s": 0.03207520000432851,
+      "errors": {},
+      "lag_ms": 1.1984000011580065,
+      "ledger": {
+        "attempts": 350,
+        "debits": 350,
+        "feedback": 350,
+        "spent": 350,
+        "tasks": 350
+      },
+      "mode": "baseline",
+      "ok": true,
+      "on_time": 300,
+      "p50_ms": 226.59600000770297,
+      "p95_ms": 350.13210000033723,
+      "p99_ms": 366.77980000240495,
+      "peak_threads": 30,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.035954755931176495,
+          "n": 10755,
+          "p95": 0.06970000686123967,
+          "total": 386.69340003980324
+        },
+        "commit_or_rollback": {
+          "mean": 0.11560753140037729,
+          "n": 10755,
+          "p95": 0.8737999960430898,
+          "total": 1243.3590002110577
+        },
+        "dispatch": {
+          "mean": 0.024361333252837247,
+          "n": 10756,
+          "p95": 0.02769999991869554,
+          "total": 262.0305004675174
+        },
+        "expire": {
+          "mean": 0.08722035142362507,
+          "n": 10756,
+          "p95": 0.182100004167296,
+          "total": 938.1420999125112
+        },
+        "http_owner": {
+          "mean": 0.4682534260438633,
+          "n": 4962,
+          "p95": 1.5305999986594543,
+          "total": 2323.4735000296496
+        },
+        "tick": {
+          "mean": 0.1708514842416001,
+          "n": 5794,
+          "p95": 0.3245000043534674,
+          "total": 989.913499695831
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 5,
+      "raw_sha256": "0f09e6a244885e6d67c42e09a35ee0228d19baddb812a8e96725fa6930a10aee",
+      "rss_mib": 65.82421875,
+      "scheduled": 300,
+      "statuses": {
+        "success": 300
+      },
+      "useful_s": 5.0,
+      "utilization": 0.007316166666666667,
+      "workers": 10
+    },
+    "scan/baseline-10-80-1": {
+      "accepted": 4498,
+      "accounting": true,
+      "backlog_delta": -29,
+      "backlog_peak": 61,
+      "checks": {
+        "accounting": true,
+        "backlog": true,
+        "generator": false,
+        "latency": false,
+        "quality": false
+      },
+      "completed": 615,
+      "correct_pct": 10.979,
+      "costs": {
+        "/claim": {
+          "mean": 177.27058636369586,
+          "n": 2838,
+          "p95": 405.31389999523526,
+          "total": 503093.9241001688
+        },
+        "/register": {
+          "mean": 2.5405600004887674,
+          "n": 10,
+          "p95": 4.52930000028573,
+          "total": 25.405600004887674
+        },
+        "/renew": {
+          "mean": 338.9377849998709,
+          "n": 60,
+          "p95": 2007.832800001779,
+          "total": 20336.267099992256
+        },
+        "/result": {
+          "mean": 170.45598440424183,
+          "n": 1930,
+          "p95": 410.66029999637976,
+          "total": 328980.0499001867
+        },
+        "/status": {
+          "mean": 305.53215526745504,
+          "n": 7983,
+          "p95": 2004.6155000018189,
+          "total": 2439063.1955000935
+        },
+        "/tasks": {
+          "mean": 311.7699309999417,
+          "n": 5600,
+          "p95": 2002.1630999981426,
+          "total": 1745911.6135996738
+        }
+      },
+      "cpu_s": [
+        18.390625,
+        52.765625
+      ],
+      "db_growth_bytes": 1384568,
+      "db_peak_bytes": 5943040,
+      "drain_s": 1.1826681000020471,
+      "errors": {
+        "/claimTimeoutError": 91,
+        "/renewTimeoutError": 4,
+        "/result409": 453,
+        "/resultTimeoutError": 62,
+        "/statusTimeoutError": 534,
+        "/tasksTimeoutError": 302
+      },
+      "lag_ms": 761.9106999991345,
+      "ledger": {
+        "attempts": 4708,
+        "debits": 4708,
+        "feedback": 4708,
+        "spent": 4708,
+        "tasks": 5298
+      },
+      "mode": "baseline",
+      "ok": false,
+      "on_time": 527,
+      "p50_ms": 1101.1719000016456,
+      "p95_ms": 1444.8458999977447,
+      "p99_ms": 1498.628400004236,
+      "peak_threads": 180,
+      "profile": {
+        "begin_wait": {
+          "mean": 0.03325505192935097,
+          "n": 34858,
+          "p95": 0.052600000344682485,
+          "total": 1159.2046001533163
+        },
+        "commit_or_rollback": {
+          "mean": 0.3009217453546148,
+          "n": 34858,
+          "p95": 0.9610999986762181,
+          "total": 10489.530199571163
+        },
+        "dispatch": {
+          "mean": 0.25485880371432196,
+          "n": 34406,
+          "p95": 1.9678999960888177,
+          "total": 8768.672000594961
+        },
+        "expire": {
+          "mean": 0.8457638486651337,
+          "n": 34859,
+          "p95": 2.039099999819882,
+          "total": 29482.482000617892
+        },
+        "http_owner": {
+          "mean": 2.186933268279365,
+          "n": 17428,
+          "p95": 5.802700005006045,
+          "total": 38113.87299957278
+        },
+        "tick": {
+          "mean": 1.0363322356888942,
+          "n": 17431,
+          "p95": 2.514200001314748,
+          "total": 18064.307200293115
+        }
+      },
+      "queue_mean": 0,
+      "queue_peak": 0,
+      "rate": 80,
+      "raw_sha256": "f69ad521e0e95e6f22161d03a5d1e39df8db3620518560cd5efa36036289dde6",
+      "rss_mib": 93.65625,
+      "scheduled": 4800,
+      "statuses": {
+        "send_error": 302,
+        "status_error": 534,
+        "success": 579,
+        "timeout": 2726,
+        "unobserved": 659
+      },
+      "useful_s": 8.783333333333333,
+      "utilization": 0.23422633333333334,
+      "workers": 10
+    }
+  }
+}

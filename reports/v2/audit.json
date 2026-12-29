@@ -1,0 +1,157 @@
+{
+  "fit_on_time_positives": {
+    "cogito-v2-1-671b": 8,
+    "deepseek-v3.1": 1097,
+    "gemma-2-9b-it": 1196,
+    "gpt-oss-120b": 22,
+    "gpt-oss-20b": 30,
+    "llama-3-8b-instruct-lite": 641,
+    "llama-3.3-70b-instruct-turbo": 584,
+    "llama-4-maverick": 8,
+    "llama3-70b-instruct": 1693,
+    "mistral-7b-instruct-v0.3": 698,
+    "mistral-small-3-24b-instruct": 339,
+    "mixtral-8x22b-instruct-v0.1": 563,
+    "mixtral-8x7b-instruct-v0.1": 55,
+    "qwen2.5-7b-instruct": 1083,
+    "qwen2.5-7b-instruct-turbo": 1074,
+    "qwen3-coder-next": 251,
+    "qwen3-next-80b-a3b-instruct": 2,
+    "rnj-1-instruct": 201
+  },
+  "matrix": {
+    "before": {
+      "fit": 2088,
+      "validation": 523
+    },
+    "by_model": {
+      "cogito-v2-1-671b": {
+        "rows": 2611
+      },
+      "deepseek-v3.1": {
+        "rows": 2611
+      },
+      "gemma-2-9b-it": {
+        "rows": 2611
+      },
+      "gpt-oss-120b": {
+        "rows": 2611
+      },
+      "gpt-oss-20b": {
+        "rows": 2611
+      },
+      "llama-3-8b-instruct-lite": {
+        "rows": 2611
+      },
+      "llama-3.3-70b-instruct-turbo": {
+        "rows": 2611
+      },
+      "llama-4-maverick": {
+        "rows": 2611
+      },
+      "llama3-70b-instruct": {
+        "rows": 2611
+      },
+      "mistral-7b-instruct-v0.3": {
+        "rows": 2611
+      },
+      "mistral-small-3-24b-instruct": {
+        "rows": 2611
+      },
+      "mixtral-8x22b-instruct-v0.1": {
+        "rows": 2611
+      },
+      "mixtral-8x7b-instruct-v0.1": {
+        "rows": 2611
+      },
+      "qwen2.5-7b-instruct": {
+        "rows": 2611
+      },
+      "qwen2.5-7b-instruct-turbo": {
+        "rows": 2611
+      },
+      "qwen3-coder-next": {
+        "rows": 2611
+      },
+      "qwen3-next-80b-a3b-instruct": {
+        "rows": 2611
+      },
+      "rnj-1-instruct": {
+        "rows": 2611
+      }
+    },
+    "common": {
+      "fit": 2088,
+      "validation": 523
+    },
+    "excluded": {
+      "fit": 0,
+      "validation": 0
+    }
+  },
+  "original_exclusions": {
+    "ambiguous_pair": 1,
+    "retained": 2611
+  },
+  "regression": {
+    "http_matched": {
+      "broker/demo/run1": 40,
+      "broker/demo/run2": 40,
+      "broker/demo/run3": 40,
+      "reproduction/run1": 40
+    },
+    "matched_orders": 120,
+    "replayed_decisions": 160380
+  },
+  "revision": "ea4b6e1b29d9a734f55f0a637baf326bad6aa681",
+  "sha256": {
+    "configs/frozen.toml": "9ca559dec022d8222f2647c17222a978ab5a0f34b4059b982da20c6949aaf25f",
+    "configs/study.toml": "7e69830dcbf6e450489ff968996ac5c86fa15bf6eab9d68d6ad955ab88cd6d34",
+    "configs/v2/pools.toml": "f4d75c96acfc57cca6644d7e53ea9046662c1ea2f0f8015026fc203ceff4ffee",
+    "data/local/cutoffs.json": "301ea92ec702516cc5d07f4e68917c18b943c3c1b4a1cd1c2dd81300e4dd7b03",
+    "data/local/manifest.csv": "7770b9529a4803ed9f4efa23504f0a897f7aa5b920d7fe28e48821f46a7ce57f",
+    "data/local/router.json": "f743da9130b0e50e885c29f025b688feaf574ca848217b2b00eda4bcab20e6a4",
+    "data/local/v2/gsm8k.json": "a8848d73c6054a67f0883e10e39c887fda12d5a38a340492407fddad92ac1fe7",
+    "data/local/v2/numeric.json": "a6d0057c544318d9fb8d326bb134d7260a4570c955e4ad1a7a01e1005ad601f6",
+    "data/raw/test.parquet": "cc7f33f03298c734c1f4b3c380d8d9b84dc8723eb0d08f850de033d2645778f4",
+    "data/raw/train.parquet": "6ae53d6b619396271e345a242bd32c253fc9796a45a75d3c122ad74843f8a7ef",
+    "src/agenthub/experiments/pool_data.py": "3470b520217609e8c8733d68debda3efdcdcb3014cb1b8cade0ad78fb407a1cf",
+    "src/agenthub/experiments/pool_regression.py": "13f6dfd76217067e003576f82dbe827807f26cf3b05a35fde9960a9c6ac8789e",
+    "src/agenthub/experiments/pool_replay.py": "f8d29e68d8ab6474a65084d3fb99c52057c92c0f24f70908f3544f6b7441f1b9",
+    "src/agenthub/experiments/pool_selection.py": "e300a3b57a8fc7a6ce01340ccfa8ff13f54f207d1693c0a3f4f8d59a368b7cc3",
+    "src/agenthub/experiments/pool_study.py": "17c76a2e73873ed04d168fde65ea3c592b4f4f942ab2ad9bf8b125a1d07ecfb7",
+    "src/agenthub/experiments/prepare.py": "176226e920d49f47b341869eebb867e38d662a55060b6ca13b52b215e7f155fd",
+    "src/agenthub/experiments/replay.py": "03a53a45087daa73635542882d0995c6e237d5e42759192687c01c76d0bac164",
+    "src/agenthub/policies.py": "7985557f8a56e49cbaa77e0a8b5a9010a110f1b4e004c78a99e5e5377914ef89",
+    "src/agenthub/pools.py": "10c5451295fd0fa55c3353c45a39d6c87e04d7968213c6ad1707c6492e1c0e33",
+    "src/agenthub/scorer.py": "5e92adb0304449d460c7a6c97ca941aec95a1d0bfb6f0dfffe89d3460d1d3e97"
+  },
+  "transfer": {
+    "coverage": {
+      "test": {
+        "cross_task_overlap": 0,
+        "incomplete_or_duplicate": 0,
+        "retained": 500,
+        "unique": 500
+      },
+      "train": {
+        "cross_task_overlap": 0,
+        "incomplete_or_duplicate": 0,
+        "retained": 450,
+        "unique": 450
+      }
+    },
+    "proposed_deadline_s": 5.942,
+    "ready_for_later_audit": true,
+    "task": "gsm8k",
+    "test_projection": [
+      "query",
+      "model_name"
+    ],
+    "train_correct": 6444,
+    "train_deadline_percentile": 80,
+    "train_invalid_prompts": 0,
+    "train_test_overlap": 0,
+    "train_valid_cells": 8100
+  }
+}

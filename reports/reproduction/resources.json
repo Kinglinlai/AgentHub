@@ -1,0 +1,24 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "python": "3.12.2",
+  "psutil": "7.0.0",
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "sample_target_ms": 50,
+  "runs": [
+    {
+      "seconds": 11.91,
+      "peak_mib": 176.75,
+      "mean_gap_ms": 50.0,
+      "max_gap_ms": 106.11,
+      "samples": 238,
+      "max_children": 6,
+      "extra_cpu_ids": [],
+      "limits_met": true
+    }
+  ],
+  "passed": true
+}

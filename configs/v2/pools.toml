@@ -1,0 +1,35 @@
+# Ordered registry. The first 2 are the original pair, the first 4 define
+# the pair search space. Preserve order within each tier on equal forecasts.
+version = 2
+pool_sizes = [4, 8, 18]
+tie_break = "registry_order"
+pair_tie_break = "lower_spend_then_registry_order"
+simplicity_margin_pp = 0.5
+bootstrap_draws = 1000
+bootstrap_seed = 2318
+transfer_training_percentile = 80
+# The verified laptop topology maps these four logical IDs to distinct cores.
+cpu_ids = [0, 2, 4, 6]
+
+# Prices are experimental credits. The secondary schedule moves every model
+# except the original standard model into the three-credit tier.
+models = [
+  { id = "gemma-2-9b-it",                  credits = 1 },
+  { id = "llama3-70b-instruct",           credits = 3 },
+  { id = "qwen2.5-7b-instruct",           credits = 1 },
+  { id = "deepseek-v3.1",                 credits = 3 },
+  { id = "llama-3-8b-instruct-lite",      credits = 1 },
+  { id = "llama-3.3-70b-instruct-turbo",  credits = 3 },
+  { id = "mistral-7b-instruct-v0.3",      credits = 1 },
+  { id = "gpt-oss-120b",                  credits = 3 },
+  { id = "cogito-v2-1-671b",              credits = 3 },
+  { id = "gpt-oss-20b",                   credits = 3 },
+  { id = "llama-4-maverick",              credits = 3 },
+  { id = "mistral-small-3-24b-instruct",  credits = 3 },
+  { id = "mixtral-8x22b-instruct-v0.1",   credits = 3 },
+  { id = "mixtral-8x7b-instruct-v0.1",    credits = 3 },
+  { id = "qwen2.5-7b-instruct-turbo",     credits = 1 },
+  { id = "qwen3-coder-next",              credits = 3 },
+  { id = "qwen3-next-80b-a3b-instruct",   credits = 3 },
+  { id = "rnj-1-instruct",                credits = 1 },
+]

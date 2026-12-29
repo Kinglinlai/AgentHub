@@ -1,0 +1,50 @@
+{
+  "burst": {
+    "delta_pp": -6.105333333333333,
+    "high_pp": -5.934333333333333,
+    "low_pp": -6.2696749999999986,
+    "means": {
+      "least_loaded": 42.04633333333334,
+      "round_robin": 42.04633333333334,
+      "thompson": 35.941,
+      "uniform": 42.03766666666667
+    },
+    "reached_five_points": false
+  },
+  "equal": {
+    "delta_pp": -0.014333333333334034,
+    "high_pp": 0.16300833333333192,
+    "low_pp": -0.19833333333333297,
+    "means": {
+      "least_loaded": 72.16166666666666,
+      "round_robin": 72.16166666666666,
+      "thompson": 72.14733333333334,
+      "uniform": 72.11733333333333
+    },
+    "reached_five_points": false
+  },
+  "stable": {
+    "delta_pp": 19.998333333333335,
+    "high_pp": 20.182333333333336,
+    "low_pp": 19.81965833333333,
+    "means": {
+      "least_loaded": 72.12733333333334,
+      "round_robin": 72.12733333333334,
+      "thompson": 92.12566666666666,
+      "uniform": 72.063
+    },
+    "reached_five_points": true
+  },
+  "swap": {
+    "delta_pp": 18.332666666666665,
+    "high_pp": 18.536341666666665,
+    "low_pp": 18.115991666666666,
+    "means": {
+      "least_loaded": 72.12733333333334,
+      "round_robin": 72.12733333333334,
+      "thompson": 90.46,
+      "uniform": 72.04633333333334
+    },
+    "reached_five_points": true
+  }
+}

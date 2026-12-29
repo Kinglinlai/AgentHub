@@ -1,0 +1,13 @@
+# Selection uses weeks 1–2 development data only.
+c_grid = [0.1, 1.0, 10.0]
+max_terms = 2048
+eta_grid = [0.05, 0.2, 0.5]
+explore = 0.05
+slowdown = 3.0
+audit_fraction = 0.20
+delay = 25
+thompson_window = 50
+calibration_seed = 117
+bootstrap_seed = 1138
+bootstrap_reps = 1000
+target_pp = 2.0

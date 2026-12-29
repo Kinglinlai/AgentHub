@@ -1,0 +1,44 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "python": "3.12.2",
+  "psutil": "7.0.0",
+  "cpu_ids": [
+    0,
+    1
+  ],
+  "sample_target_ms": 50,
+  "runs": [
+    {
+      "seconds": 11.008,
+      "peak_mib": 176.17,
+      "mean_gap_ms": 50.03,
+      "max_gap_ms": 98.95,
+      "samples": 220,
+      "max_children": 6,
+      "extra_cpu_ids": [],
+      "limits_met": true
+    },
+    {
+      "seconds": 10.959,
+      "peak_mib": 176.44,
+      "mean_gap_ms": 50.01,
+      "max_gap_ms": 132.18,
+      "samples": 219,
+      "max_children": 6,
+      "extra_cpu_ids": [],
+      "limits_met": true
+    },
+    {
+      "seconds": 11.859,
+      "peak_mib": 176.49,
+      "mean_gap_ms": 50.0,
+      "max_gap_ms": 104.78,
+      "samples": 237,
+      "max_children": 6,
+      "extra_cpu_ids": [],
+      "limits_met": true
+    }
+  ],
+  "passed": true
+}

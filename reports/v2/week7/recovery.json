@@ -1,0 +1,251 @@
+{
+  "indexed": false,
+  "trials": [
+    {
+      "ack_lag_ms": 219,
+      "attempts": 115,
+      "background": 108,
+      "cap": 115,
+      "crash_to_batch_done_ms": 729,
+      "debits": 115,
+      "feedback": 115,
+      "integrity": "ok",
+      "late_replies": 4,
+      "occupied_restart_ms": 548.472,
+      "outcomes": {
+        "rejected": 1,
+        "success": 107,
+        "timeout": 7
+      },
+      "precrash_tasks": 12,
+      "precrash_timeouts": 5,
+      "quarantined_restart_ms": 653.051,
+      "race": [
+        "rejected",
+        "success"
+      ],
+      "spent": 115,
+      "sum_timeline": [
+        {
+          "attempt": 13,
+          "cancelled_ms": 702,
+          "issued_ms": 0,
+          "reason": "ack",
+          "released_ms": 919
+        },
+        {
+          "attempt": 22,
+          "cancelled_ms": null,
+          "issued_ms": 919,
+          "reason": "result",
+          "released_ms": 955
+        },
+        {
+          "attempt": 27,
+          "cancelled_ms": 1676,
+          "issued_ms": 967,
+          "reason": "ack",
+          "released_ms": 1690
+        },
+        {
+          "attempt": 56,
+          "cancelled_ms": null,
+          "issued_ms": 1690,
+          "reason": "result",
+          "released_ms": 1711
+        },
+        {
+          "attempt": 65,
+          "cancelled_ms": 2688,
+          "issued_ms": 1983,
+          "reason": "replacement",
+          "released_ms": 4782
+        },
+        {
+          "attempt": 114,
+          "cancelled_ms": null,
+          "issued_ms": 4782,
+          "reason": "result",
+          "released_ms": 4793
+        },
+        {
+          "attempt": 115,
+          "cancelled_ms": null,
+          "issued_ms": 4803,
+          "reason": "result",
+          "released_ms": 4812
+        }
+      ],
+      "tasks": 115,
+      "unresolved": 0,
+      "worker_attempts": {
+        "sorter": 108,
+        "sum": 7
+      }
+    },
+    {
+      "ack_lag_ms": 262,
+      "attempts": 115,
+      "background": 108,
+      "cap": 115,
+      "crash_to_batch_done_ms": 707,
+      "debits": 115,
+      "feedback": 115,
+      "integrity": "ok",
+      "late_replies": 4,
+      "occupied_restart_ms": 540.231,
+      "outcomes": {
+        "rejected": 1,
+        "success": 106,
+        "timeout": 8
+      },
+      "precrash_tasks": 12,
+      "precrash_timeouts": 6,
+      "quarantined_restart_ms": 575.057,
+      "race": [
+        "rejected",
+        "success"
+      ],
+      "spent": 115,
+      "sum_timeline": [
+        {
+          "attempt": 13,
+          "cancelled_ms": 714,
+          "issued_ms": 0,
+          "reason": "ack",
+          "released_ms": 962
+        },
+        {
+          "attempt": 22,
+          "cancelled_ms": null,
+          "issued_ms": 962,
+          "reason": "result",
+          "released_ms": 1008
+        },
+        {
+          "attempt": 27,
+          "cancelled_ms": 1736,
+          "issued_ms": 1015,
+          "reason": "ack",
+          "released_ms": 1744
+        },
+        {
+          "attempt": 56,
+          "cancelled_ms": null,
+          "issued_ms": 1744,
+          "reason": "result",
+          "released_ms": 1773
+        },
+        {
+          "attempt": 65,
+          "cancelled_ms": 2722,
+          "issued_ms": 2019,
+          "reason": "replacement",
+          "released_ms": 4517
+        },
+        {
+          "attempt": 114,
+          "cancelled_ms": null,
+          "issued_ms": 4517,
+          "reason": "result",
+          "released_ms": 4525
+        },
+        {
+          "attempt": 115,
+          "cancelled_ms": null,
+          "issued_ms": 4533,
+          "reason": "result",
+          "released_ms": 4550
+        }
+      ],
+      "tasks": 115,
+      "unresolved": 0,
+      "worker_attempts": {
+        "sorter": 108,
+        "sum": 7
+      }
+    },
+    {
+      "ack_lag_ms": 232,
+      "attempts": 115,
+      "background": 108,
+      "cap": 115,
+      "crash_to_batch_done_ms": 733,
+      "debits": 115,
+      "feedback": 115,
+      "integrity": "ok",
+      "late_replies": 5,
+      "occupied_restart_ms": 559.179,
+      "outcomes": {
+        "rejected": 1,
+        "success": 104,
+        "timeout": 10
+      },
+      "precrash_tasks": 12,
+      "precrash_timeouts": 8,
+      "quarantined_restart_ms": 573.822,
+      "race": [
+        "rejected",
+        "success"
+      ],
+      "spent": 115,
+      "sum_timeline": [
+        {
+          "attempt": 13,
+          "cancelled_ms": 712,
+          "issued_ms": 0,
+          "reason": "ack",
+          "released_ms": 932
+        },
+        {
+          "attempt": 22,
+          "cancelled_ms": null,
+          "issued_ms": 932,
+          "reason": "result",
+          "released_ms": 941
+        },
+        {
+          "attempt": 23,
+          "cancelled_ms": 1651,
+          "issued_ms": 947,
+          "reason": "ack",
+          "released_ms": 1658
+        },
+        {
+          "attempt": 52,
+          "cancelled_ms": null,
+          "issued_ms": 1658,
+          "reason": "result",
+          "released_ms": 1698
+        },
+        {
+          "attempt": 65,
+          "cancelled_ms": 2721,
+          "issued_ms": 1997,
+          "reason": "replacement",
+          "released_ms": 4634
+        },
+        {
+          "attempt": 114,
+          "cancelled_ms": null,
+          "issued_ms": 4634,
+          "reason": "result",
+          "released_ms": 4646
+        },
+        {
+          "attempt": 115,
+          "cancelled_ms": null,
+          "issued_ms": 4677,
+          "reason": "result",
+          "released_ms": 4685
+        }
+      ],
+      "tasks": 115,
+      "unresolved": 0,
+      "worker_attempts": {
+        "sorter": 108,
+        "sum": 7
+      }
+    }
+  ]
+}

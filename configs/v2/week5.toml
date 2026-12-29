@@ -1,0 +1,42 @@
+# Frozen before opening GSM8K test outcomes or generating any reserved traffic.
+# Validation chose the pool, pair, decision rule and queue comparator.
+version = 1
+queue_count = 2150
+timing_passes = 3
+timing_warmup = 15
+timing_seed = 925
+
+[transfer]
+task = "gsm8k"
+metric = "GSM8K"
+deadline_ms = 5942
+expected = 500
+minimum = 300
+eligibility = "reserved digest, one valid outcome per candidate, binary score and finite positive time, no overlaps"
+candidate = "pool_4"
+baseline = "pair_3"
+policy = "gain"
+secondary = "length"
+reference = "validation"
+primary = "four minus pair in on-time correctness, averaged over the same 30 prompt orders"
+overhead = "same median uncached numeric routing time for both, no queue or dispatch surcharge"
+order_start = 91000
+orders = 30
+bootstrap_seed = 153091
+bootstrap_draws = 1000
+interval = "central 95% over paired prompt resamples, replaying all 30 orders from fresh budgets"
+# No refit, threshold changes, or exclusions based on policy outcome.
+# The transfer result is separate from the queue decision.
+
+[sha256]
+"configs/v2/frozen_queue.toml" = "def099c725154f5e5b18b7ce2fe09b781d83b0a7e745d1fc61124bc17f35a7eb"
+"data/local/v2/gsm8k.json" = "a8848d73c6054a67f0883e10e39c887fda12d5a38a340492407fddad92ac1fe7"
+"data/local/v2/development.json" = "71e2ffff870b676e9d29636f399b5102d8ccf095f2211429f21eacb67c007252"
+"src/agenthub/pools.py" = "10c5451295fd0fa55c3353c45a39d6c87e04d7968213c6ad1707c6492e1c0e33"
+"src/agenthub/scorer.py" = "5e92adb0304449d460c7a6c97ca941aec95a1d0bfb6f0dfffe89d3460d1d3e97"
+"src/agenthub/core.py" = "0d98362900fb573bf638bd08346f32fdf5b3cae6ef0f60f2b05830849055ad78"
+"src/agenthub/experiments/prepare.py" = "176226e920d49f47b341869eebb867e38d662a55060b6ca13b52b215e7f155fd"
+"src/agenthub/experiments/validation.py" = "30e1d9af34f926872f1c78cc0a3d5e0c067058e225cd4e1d6564c8c9020070ca"
+"src/agenthub/experiments/pool_data.py" = "3470b520217609e8c8733d68debda3efdcdcb3014cb1b8cade0ad78fb407a1cf"
+"src/agenthub/experiments/pool_replay.py" = "f8d29e68d8ab6474a65084d3fb99c52057c92c0f24f70908f3544f6b7441f1b9"
+"src/agenthub/experiments/replay.py" = "03a53a45087daa73635542882d0995c6e237d5e42759192687c01c76d0bac164"

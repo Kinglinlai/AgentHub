@@ -1,0 +1,38 @@
+{
+  "live": {
+    "tasks": 100,
+    "outcomes": {
+      "success": 100
+    },
+    "attempts": 100,
+    "debits": 100,
+    "feedback": 100,
+    "spent": 100,
+    "cap": 100,
+    "integrity": "ok",
+    "unresolved": 0,
+    "worker_attempts": {
+      "alpha": 35,
+      "charlie": 30,
+      "bravo": 35
+    },
+    "server_processes": [
+      {
+        "killed": false,
+        "rss_mib": 31.66,
+        "peak_working_set_mib": 31.66,
+        "cpu_seconds": 1.0156
+      }
+    ],
+    "p50_ms": 46.5,
+    "p95_ms": 71.1,
+    "peak_latency_ms": 95,
+    "injected_wrong": 0,
+    "duplicate_submissions": 0,
+    "duplicate_results": 0,
+    "conflicting_submissions": 0,
+    "stale_replies": 0,
+    "forced_retries": 0
+  },
+  "live_seconds": 2.919563900000071
+}

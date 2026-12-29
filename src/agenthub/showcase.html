@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentHub · Routing under a deadline</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{--ink:#102d36;--green:#007964;--muted:#45616a;--rule:#cbd8d5;margin:0;background:#f6f7f3;color:var(--ink);font:16px/1.53 "Segoe UI",Arial,sans-serif}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+main,header,footer{width:min(1176px,92%);margin:auto}header,nav,.row,.bar header{display:flex;align-items:center;justify-content:space-between}header{min-height:73px;gap:20px}nav{gap:26px;font-size:14px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.brand{font-size:20px;font-weight:750;letter-spacing:-.6px;display:flex;align-items:center;gap:10px}.icon{height:28px;width:28px;display:inline-grid;gap:3px;grid-template-columns:1fr 1fr;transform:rotate(-9deg)}.icon i{border-radius:4px;background:var(--green)}.icon i:nth-child(2){background:#d77749}.icon i:nth-child(3){background:#49958b}.icon i:last-child{background:var(--ink)}
+.hero{background:#0e3039;color:#fff;padding:42px 46px;border-radius:22px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.tag,.mono{font:600 12px/1.4 Consolas,"Courier New",monospace;letter-spacing:1.35px;text-transform:uppercase}.hero .tag{color:#86e9c8}h1,h2,h3,p,figure{margin:0}h1,h2{font-weight:640;letter-spacing:-.042em;line-height:1.08}h1{font-size:clamp(38px,4.3vw,60px);margin:20px 0}h2{font-size:clamp(29px,3.1vw,42px);max-width:790px;margin:11px 0 17px}h3{font-size:20px;line-height:1.3;letter-spacing:-.02em;margin-bottom:10px}p{color:var(--muted);max-width:75ch}p+p{margin-top:12px}.hero p{color:#cbe1e3;max-width:43ch}.hero strong{color:white}.scenario{padding:23px 25px 18px;background:#18434d;border-radius:13px}.scenario label{font-weight:600;font-size:14px}.scenario select{font:inherit;font-size:14px;background:#fff;color:var(--ink);padding:8px 9px;border:none;border-radius:6px;width:min(63%,225px)}.bar{margin:14px 0}.bar header{width:100%;min-height:24px;font-size:14px;gap:4px}.bar strong{font-variant-numeric:tabular-nums}.track{background:#315a63;height:10px;margin-top:4px;border-radius:3px}.fill{background:#b0c8cd;height:100%;border-radius:3px;transition:width .25s}.bar.first .fill{background:#73e2b4}.bar.second .fill{background:#f2ac78}.score{display:flex;align-items:center;gap:20px;border-top:1px solid #47707a;margin-top:20px;padding-top:11px}.score b{font-size:33px;letter-spacing:-1px;color:#86e9c8;white-space:nowrap}.score span{font-size:13px;color:#e2eeee}.fine{font-size:13px;line-height:1.5}.footnote{padding:14px 8px 24px;color:var(--muted)}
+section{padding:40px 0;border-top:1px solid var(--rule)}.tag{color:var(--green)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:19px;margin:24px 0 18px}.panel{background:#fff;border:1px solid #d8e1dc;border-radius:15px;padding:12px;overflow:hidden}.panel svg{display:block;width:100%;height:auto}figcaption{margin:0 10px;padding:15px 3px 8px;border-top:1px solid #e0e6e4;color:var(--muted);font-size:15px}strong{color:var(--ink)}.note{background:#e2efe8;padding:20px 24px;border-left:4px solid var(--green);border-radius:0 9px 9px 0;font-size:15px}.note p{max-width:none}.note.warn{background:#fbebdf;border-color:#b3542f}.kpi{font-size:45px;font-weight:650;letter-spacing:-2px;line-height:1.1;color:var(--green);margin:6px 0 16px}.data{padding:24px;display:flex;flex-direction:column;justify-content:center}.data p{font-size:15px}table{border-collapse:collapse;font-size:14px;margin:15px 0 19px;text-align:right;width:100%;font-variant-numeric:tabular-nums}td,th{padding:9px 6px;border-bottom:1px solid #dce4e2;white-space:nowrap}thead{color:var(--muted)}th:first-child{text-align:left}tbody tr:nth-child(even){color:var(--green);font-weight:650}.scroll{overflow:auto}summary{cursor:pointer;font-weight:650;color:var(--green);padding:9px 0}details{margin-top:20px}details p{font-size:15px}footer{border-top:1px solid var(--rule);padding:23px 0 42px;color:var(--muted)}:focus-visible{outline:3px solid #df7832;outline-offset:4px}
+@media(max-width:950px){.hero{padding:30px;gap:26px;grid-template-columns:1fr}.hero p{max-width:72ch}.pair{grid-template-columns:1fr}.panel svg{max-width:680px;margin:auto}section{padding:28px 0}}@media(max-width:560px){nav{gap:12px;font-size:12px}.brand{font-size:16px}.icon{height:21px;width:21px}header{gap:8px}.hero{padding:22px 17px;border-radius:15px}.scenario{padding:16px 12px}.scenario select{max-width:70%}.score{gap:11px}.score b{font-size:26px}.score span{font-size:12px}.panel{padding:7px}.panel.data{padding:16px}.note{padding:16px}.panel figure{overflow:auto}.panel svg{min-width:425px}.kpi{font-size:36px}figcaption{font-size:14px}.hero .row{gap:5px}.bar header{flex-direction:row}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fill{transition:none}}@media print{body{background:#fff;print-color-adjust:exact}section,.panel,.hero{break-inside:avoid}nav,details{display:none}.hero{padding:22px;grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr 1fr}h1{font-size:32px}h2{font-size:26px}.panel{padding:6px}td,th{padding:4px;font-size:11px}}
+.switch{display:flex;gap:4px;background:#eff3ef;padding:4px;border-radius:9px;margin:6px 10px 2px}.switch button{flex:1;padding:7px 4px;font:600 14px "Segoe UI",Arial,sans-serif;border:0;cursor:pointer;color:var(--muted);background:transparent;border-radius:6px}.switch button[aria-pressed=true]{background:#0e534d;color:white}
+.footnote{max-width:100%}
+@media(max-width:420px){body>header{flex-wrap:wrap;gap:9px;padding:13px 0}nav{width:100%;justify-content:space-between;font-size:14px}.scenario select{font-size:13px}.hero{grid-template-columns:minmax(0,1fr)}.score{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>AgentHub</div>
+<nav aria-label="Study"><a href="#routing">Routing</a><a href="#models">Models</a><a href="#broker">Broker</a><a href="#recovery">Recovery</a></nav></header>
+<main>
+<div id="routing" class="hero">
+<div><div class="tag">01 &nbsp; / &nbsp; Simulated queues</div>
+<h1>Which model can still answer in time?</h1>
+<p>With a <strong>502 ms deadline</strong> and premium calls capped at <strong>30%</strong>, AgentHub estimates the chance each model will answer correctly in the time left after waiting for a slot.</p>
+<p>Change the traffic or capacity to see how many requests get a correct answer on time.</p>
+</div>
+<div class="scenario">
+<div class="row"><label for="case">Scenario</label><select id="case"></select></div>
+<div aria-live="polite">
+<div class="bar first"><header>Queue-aware<strong></strong></header><div class="track"><div class="fill"></div></div></div>
+<div class="bar second"><header>Least-loaded<strong></strong></header><div class="track"><div class="fill"></div></div></div>
+<div class="bar"><header>Fixed router<strong></strong></header><div class="track"><div class="fill"></div></div></div>
+<div class="score"><b id="delta"></b><span id="ci"></span></div>
+</div>
+<noscript>At 10 requests/s, queue-aware routing reached 58.12% versus 48.50% for least-loaded routing. Enable JavaScript to compare scenarios.</noscript>
+</div>
+</div>
+<p class="fine footnote">Each scenario pairs 30 traffic streams on the same 2,150 previously evaluated prompts. The 95% interval resamples traffic streams. The primary case uses 10 requests/s, two slots per model and a 100 ms cancellation delay. Other scenarios change one condition.</p>
+<section id="models"><div class="tag">02 &nbsp; / &nbsp; Recorded model outcomes</div>
+<h2>Where does a premium call help?</h2>
+<p>Two logistic regressions estimated on-time correctness for Gemma and Llama. The router ranked upgrades by the difference in their predictions and reserved one credit per remaining request. The next experiment added choices within each price tier.</p>
+<div class="pair">
+<div class="panel"><figure>$spend<figcaption><strong>+$gain percentage points at $credits credits.</strong> On the held-out test set, the trained pair scored $trained% against $length% for prompt length. Removing the deadline reduced the mean advantage to 0.01 points.</figcaption></figure></div>
+<div class="panel"><figure>$pool<figcaption><strong>Four models tied eight on validation.</strong> Length pacing with four candidates reached $pool_length%, slightly ahead of predicted gain at $pool_gain%. Choosing Gemma instead of Qwen on standard calls explained the matched-upgrade gain.</figcaption></figure></div>
+</div>
+<div class="note"><p><strong>Two reasons to keep the router simple.</strong> With uncached encoding time included, MiniLM trailed numeric features by $semantic_loss points on validation. On 500 separate GSM8K questions with a 5.942 s deadline, the four-candidate router scored $transfer_four% against $transfer_pair% for Qwen–Llama, but used only Gemma and Llama.</p></div>
+<details><summary>How were the comparisons kept separate?</summary>
+<p>We fit on 2,088 prompt groups and selected the model on 523 validation groups. The original pair was evaluated on a separate official test. Later work reused those official prompts for simulated traffic, so the timing experiment measures sensitivity to load on a known workload. Each prompt and model has one historical latency observation. Credits are experimental units. No live LLM endpoints were called.</p>
+<p>Across 30 test orders, the original trained pair beat prompt length every time but cleared a two-point target only once. At the full premium cap it lost 0.23 points. During a controlled slowdown, updating reliability improved performance by 2.90 points versus a matched fixed control. In stable conditions it lost 0.32 points.</p></details>
+</section>
+<section id="broker"><div class="tag">03 &nbsp; / &nbsp; Measured loopback HTTP</div>
+<h2>Finding the bottleneck in SQLite</h2>
+<p>Every expiry check scanned past attempts. A transactionally maintained index now tracks outstanding work and rebuilds from the durable ledger after restart. The benchmark sent sums and sorts to a single writer on four CPU cores.</p>
+<div class="pair">
+<div class="panel"><div class="switch" role="group" aria-label="Throughput axis"><button type="button" aria-pressed="true" aria-controls="offered">Offered load</button><button type="button" aria-pressed="false" aria-controls="useful">Useful throughput</button></div>
+<figure><div id="offered">$latency</div><div id="useful" hidden>$useful</div><figcaption><strong>Fresh environment check.</strong> Each point uses a new database and 60 seconds of measurement. Switch axes to see how many answers succeeded before the deadline. A line bending back indicates overload.</figcaption></figure></div>
+<div class="panel data"><div class="mono">Week 7 · Highest qualifying rate</div><div class="kpi">$baseline → $indexed tasks/s</div>
+<div class="scroll"><table aria-label="Median results from the repeated boundary tests">
+<thead><tr><th>Broker</th><th>Offered</th><th>Useful</th><th>p95</th><th>CPU¹</th><th>Pass</th></tr></thead>
+<tbody>$rows</tbody></table></div>
+<p>Four of five trials must pass. In week 7 the indexed broker returned all 24,000 answers at 80/s within one second. One trial failed on backlog growth. At 40/s p95 improved by only 4.15%, below the 20% latency target.</p>
+<p class="fine">¹ Broker CPU seconds in 60 s. Peak combined memory across indexed boundary trials was $peak MiB.</p></div>
+</div>
+<div class="note"><p><strong>Clean rebuild at 80/s.</strong> The first indexed run delivered 98.63% on time, below the 99% target. Keeping it as the first of five, the indexed broker passed $repeat_passes/5 trials with a median p95 of $repeat_p95 ms. At 40/s, broker CPU time fell from $cpu_original s to $cpu_indexed s in the clean sweep.</p></div>
+<details><summary>What counts as a sustainable rate?</summary><p>A trial requires at least 99% of scheduled answers correct within one second, p95 at most 500 ms, stable backlog, a generator that keeps pace and a reconciled database. Warmup lasts ten seconds. All errors count against the result. The highest passing rate depends on the tested grid and hardware. The primary test isolates indexing on the arithmetic service. It does not measure model inference or the full cancellation protocol.</p></details>
+</section>
+<section id="recovery"><div class="tag">04 &nbsp; / &nbsp; Measured fault injection</div><h2>When is it safe to reuse a slot?</h2>
+<div class="pair">
+<div class="panel"><figure>$release<figcaption><strong>$hold ms of extra occupancy.</strong> The client saw a timeout first. The broker released the slot only after cancellation was confirmed. A vanished worker required a fresh session.</figcaption></figure></div>
+<div class="panel data"><h3>One durable outcome per accepted task</h3><p>Six fault trials reconciled every debit and feedback event across 690 submitted IDs. The tests covered stale replies, duplicate requests, paid retries and two clients racing for the last credit.</p>
+<p><strong>Recovery can miss deadlines.</strong> On the indexed broker, $late of $precrash sort attempts already issued before restart timed out. The fresh repeat missed $fresh_missed of $precrash. The service retained the charges. The harness detected no premature slot reuse.</p></div>
+</div>
+<div class="note warn"><p><strong>Where the two experiments meet.</strong> The HTTP broker also replayed $decisions named-model decisions with a virtual clock. Routes, queue state, charges and release times matched the offline simulation across forced restarts. Measuring a real LLM service would require concurrent inference and repeated latency observations.</p></div>
+</section>
+</main>
+<footer class="fine">AgentHub &nbsp; / &nbsp; Python · scikit-learn · DuckDB · SQLite · PyTorch &nbsp; / &nbsp; Self-contained offline study</footer>
+<script>
+const cases = $scenario_json;
+const select = document.getElementById('case');
+for (const [key,row] of Object.entries(cases)) select.add(new Option(row.title, key));
+const signed = v => (v>0?'+':'')+v.toFixed(2);
+function render(){
+  const row=cases[select.value];
+  document.querySelectorAll('.bar').forEach((item,index)=>{
+    const score = row.values[index].toFixed(2)+'%';
+    item.querySelector('strong').textContent=score;
+    item.querySelector('.fill').style.width=score;
+  });
+  document.getElementById('delta').textContent=signed(row.gain)+' pp';
+  document.getElementById('ci').textContent='vs least-loaded · '+row.wins+'/30 wins · 95% interval '+signed(row.low)+' to '+signed(row.high)+' points';
+}
+select.addEventListener('change',render);
+render();
+const switches=document.querySelectorAll('.switch button');
+switches.forEach(button=>button.addEventListener('click',()=>{
+  switches.forEach(tab=>{
+    tab.setAttribute('aria-pressed',String(tab===button));
+    document.getElementById(tab.getAttribute('aria-controls')).hidden=tab!==button;
+  });
+}));
+</script>
+</body>
+</html>

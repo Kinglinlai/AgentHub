@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 336" width="590" height="336" role="img" aria-label="A timeout leaves the worker occupied" font-family="Segoe UI, Arial, sans-serif">
+<title>A timeout leaves the worker occupied</title><desc>Measured local recovery  /  First indexed trial  /  Time from attempt 13 issue</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20.0" y="29.0" font-size="19" font-weight="700" fill="#102d36" text-anchor="start">A timeout leaves the worker occupied</text>
+<text x="20.0" y="53.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="start">Measured local recovery  /  First indexed trial  /  Time from attempt 13 issue</text>
+<text x="35.0" y="98.0" font-size="15" font-weight="650" fill="#102d36" text-anchor="start">Client-visible attempt</text>
+<line x1="35.0" y1="121.0" x2="406.3" y2="121.0" stroke="#102d36" stroke-width="17"/>
+<line x1="406.3" y1="120.0" x2="406.3" y2="229.0" stroke="#102d36" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="399.3" y="150.0" font-size="14" font-weight="500" fill="#102d36" text-anchor="end">Timeout recorded at 702 ms</text>
+<text x="35.0" y="188.0" font-size="15" font-weight="650" fill="#102d36" text-anchor="start">Worker slot</text>
+<line x1="35.0" y1="212.0" x2="406.3" y2="212.0" stroke="#007964" stroke-width="20"/>
+<line x1="406.3" y1="212.0" x2="506.8" y2="212.0" stroke="#ae4627" stroke-width="20"/>
+<line x1="506.8" y1="212.0" x2="511.0" y2="212.0" stroke="#102d36" stroke-width="20"/>
+<line x1="506.8" y1="170.0" x2="506.8" y2="244.0" stroke="#ae4627" stroke-width="1.6"/>
+<text x="506.8" y="162.0" font-size="14" font-weight="700" fill="#ae4627" text-anchor="middle">Ack</text>
+<text x="35.0" y="246.0" font-size="14" font-weight="500" fill="#102d36" text-anchor="start">0 ms</text>
+<text x="506.8" y="264.0" font-size="15" font-weight="700" fill="#102d36" text-anchor="end">892 ms  /  Slot reused</text>
+<text x="35.0" y="302.0" font-size="15" font-weight="650" fill="#ae4627" text-anchor="start">Attempt 13 held capacity for 190 ms after timeout.</text>
+</svg>

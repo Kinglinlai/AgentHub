@@ -1,0 +1,114 @@
+{
+  "accounting": true,
+  "highest_passing": {
+    "baseline": 40,
+    "indexed": 80
+  },
+  "paired_latency": {
+    "40": {
+      "median": 0.04146821137306733,
+      "passes": 0
+    }
+  },
+  "performance_target": true,
+  "rate_gain": 1.0,
+  "selected": "indexed",
+  "summaries": [
+    {
+      "max_rss_mib": 86.4921875,
+      "median": {
+        "backlog_delta": 0.2999999999999998,
+        "begin_wait_p95_ms": 0.04920000355923548,
+        "broker_cpu_s": 33.046875,
+        "correct_pct": 100.0,
+        "db_growth_bytes": 1048648,
+        "db_peak_bytes": 5435088,
+        "dispatch_total_ms": 2989.1823996658786,
+        "drain_s": 0.25109060000249883,
+        "driver_cpu_s": 18.84375,
+        "expire_total_ms": 17332.74329979031,
+        "lag_ms": 1.6279000046779402,
+        "p95_ms": 380.79529999231454,
+        "p99_ms": 410.4845999972895,
+        "rss_mib": 85.9921875,
+        "useful_s": 40.0,
+        "utilization": 0.06402516666666666
+      },
+      "mode": "baseline",
+      "passed": 4,
+      "rate": 40
+    },
+    {
+      "max_rss_mib": 97.875,
+      "median": {
+        "backlog_delta": -0.10000000000000142,
+        "begin_wait_p95_ms": 0.051099996198900044,
+        "broker_cpu_s": 52.359375,
+        "correct_pct": 9.104,
+        "db_growth_bytes": 1364136,
+        "db_peak_bytes": 5914392,
+        "dispatch_total_ms": 7742.045100683754,
+        "drain_s": 2.020728199997393,
+        "driver_cpu_s": 19.734375,
+        "expire_total_ms": 30008.82389911567,
+        "lag_ms": 1.5924000035738572,
+        "p95_ms": 1345.5439000026672,
+        "p99_ms": 1471.057100003236,
+        "rss_mib": 97.5,
+        "useful_s": 7.283333333333333,
+        "utilization": 0.44120116666666664
+      },
+      "mode": "baseline",
+      "passed": 0,
+      "rate": 80
+    },
+    {
+      "max_rss_mib": 86.83203125,
+      "median": {
+        "backlog_delta": 0.20000000000000018,
+        "begin_wait_p95_ms": 0.05200000305194408,
+        "broker_cpu_s": 15.671875,
+        "correct_pct": 100.0,
+        "db_growth_bytes": 1044552,
+        "db_peak_bytes": 5435064,
+        "dispatch_total_ms": 1561.7958007278503,
+        "drain_s": 0.2599387000009301,
+        "driver_cpu_s": 18.625,
+        "expire_total_ms": 560.869999237184,
+        "lag_ms": 1.5716000052634627,
+        "p95_ms": 365.0044000023627,
+        "p99_ms": 380.4999999993015,
+        "rss_mib": 86.15625,
+        "useful_s": 40.0,
+        "utilization": 0.061364833333333334
+      },
+      "mode": "indexed",
+      "passed": 5,
+      "rate": 40
+    },
+    {
+      "max_rss_mib": 98.50390625,
+      "median": {
+        "backlog_delta": 0.6999999999999993,
+        "begin_wait_p95_ms": 0.05219999729888514,
+        "broker_cpu_s": 31.484375,
+        "correct_pct": 100.0,
+        "db_growth_bytes": 2089056,
+        "db_peak_bytes": 6643360,
+        "dispatch_total_ms": 3882.316999952309,
+        "drain_s": 0.2579944000026444,
+        "driver_cpu_s": 31.34375,
+        "expire_total_ms": 1028.0960998788942,
+        "lag_ms": 2.077399993140716,
+        "p95_ms": 393.0689000044367,
+        "p99_ms": 413.85649999574525,
+        "rss_mib": 97.984375,
+        "useful_s": 80.0,
+        "utilization": 0.130789
+      },
+      "mode": "indexed",
+      "passed": 4,
+      "rate": 80
+    }
+  ]
+}

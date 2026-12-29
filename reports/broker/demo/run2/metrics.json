@@ -1,0 +1,156 @@
+{
+  "live": {
+    "tasks": 100,
+    "outcomes": {
+      "success": 98,
+      "incorrect": 2
+    },
+    "attempts": 102,
+    "debits": 102,
+    "feedback": 102,
+    "spent": 102,
+    "cap": 102,
+    "integrity": "ok",
+    "unresolved": 0,
+    "worker_attempts": {
+      "alpha": 36,
+      "charlie": 30,
+      "bravo": 36
+    },
+    "restart_ms": 466.93,
+    "crash_to_success_ms": 2001.28,
+    "server_processes": [
+      {
+        "killed": true,
+        "rss_mib": 31.74,
+        "peak_working_set_mib": 31.74,
+        "cpu_seconds": 0.5625
+      },
+      {
+        "killed": false,
+        "rss_mib": 31.65,
+        "peak_working_set_mib": 31.65,
+        "cpu_seconds": 0.8906
+      }
+    ],
+    "p50_ms": 44.0,
+    "p95_ms": 65.05,
+    "peak_latency_ms": 2002,
+    "injected_wrong": 2,
+    "duplicate_submissions": 3,
+    "duplicate_results": 3,
+    "conflicting_submissions": 3,
+    "stale_replies": 1,
+    "forced_retries": 2,
+    "last_credit_race": [
+      "rejected",
+      "success"
+    ]
+  },
+  "live_seconds": 7.858586800000012,
+  "benchmark": {
+    "tasks": 40,
+    "outcomes": {
+      "success": 26,
+      "incorrect": 8,
+      "timeout": 6
+    },
+    "attempts": 40,
+    "debits": 40,
+    "feedback": 40,
+    "spent": 64,
+    "cap": 64,
+    "integrity": "ok",
+    "unresolved": 0,
+    "worker_attempts": {
+      "premium": 12,
+      "standard": 28
+    },
+    "mismatches": 0,
+    "virtual_elapsed_us": 18098000,
+    "server_processes": [
+      {
+        "killed": false,
+        "rss_mib": 34.09,
+        "peak_working_set_mib": 36.7,
+        "cpu_seconds": 0.75
+      }
+    ]
+  },
+  "benchmark_seconds": 1.9624112999999852,
+  "simulation": [
+    {
+      "scenario": "swap",
+      "seed": 7000,
+      "policy": "uniform",
+      "n": 10000,
+      "successes": 7191,
+      "success_pct": 71.91,
+      "credits": 10751,
+      "attempts": 10751,
+      "attempt_timeouts": 802,
+      "timeouts": 51,
+      "expired": 0,
+      "incorrect": 2758,
+      "rejected": 0,
+      "credits_per_success": 1.495063273536365,
+      "p50_ms": 38.0,
+      "p95_ms": 88.0
+    },
+    {
+      "scenario": "swap",
+      "seed": 7000,
+      "policy": "round_robin",
+      "n": 10000,
+      "successes": 7185,
+      "success_pct": 71.85,
+      "credits": 10732,
+      "attempts": 10732,
+      "attempt_timeouts": 787,
+      "timeouts": 55,
+      "expired": 0,
+      "incorrect": 2760,
+      "rejected": 0,
+      "credits_per_success": 1.4936673625608907,
+      "p50_ms": 38.0,
+      "p95_ms": 87.0
+    },
+    {
+      "scenario": "swap",
+      "seed": 7000,
+      "policy": "least_loaded",
+      "n": 10000,
+      "successes": 7185,
+      "success_pct": 71.85,
+      "credits": 10732,
+      "attempts": 10732,
+      "attempt_timeouts": 787,
+      "timeouts": 55,
+      "expired": 0,
+      "incorrect": 2760,
+      "rejected": 0,
+      "credits_per_success": 1.4936673625608907,
+      "p50_ms": 38.0,
+      "p95_ms": 87.0
+    },
+    {
+      "scenario": "swap",
+      "seed": 7000,
+      "policy": "thompson",
+      "n": 10000,
+      "successes": 9086,
+      "success_pct": 90.86,
+      "credits": 10814,
+      "attempts": 10814,
+      "attempt_timeouts": 875,
+      "timeouts": 61,
+      "expired": 0,
+      "incorrect": 853,
+      "rejected": 0,
+      "credits_per_success": 1.190182698657275,
+      "p50_ms": 38.0,
+      "p95_ms": 91.0
+    }
+  ],
+  "simulation_seconds": 0.6071554000000106
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentHub · Routing under a deadline</title>
+<style>
+:root{--ink:#142c3e;--muted:#44596a;--accent:#006859;--line:#d0dbdd;--paper:#fbfcf9;--warm:#963b19}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.56 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,nav,header>div,footer{width:min(1060px,90%);margin:auto}
+header{background:#102c3a;color:#f7fcfc;padding:23px 0 44px}
+nav,.row,.numbers{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+nav{border-bottom:1px solid #40616b;padding-bottom:18px;font-size:14px}
+nav strong{margin-right:auto;font-size:22px;letter-spacing:-.7px}
+a{color:inherit;text-underline-offset:4px}
+nav a{text-decoration:none;color:#c5dfdf}nav a:hover{text-decoration:underline}
+header>div{padding-top:37px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.035em;margin:0 0 .5em}
+h1{font-size:clamp(36px,5vw,62px);max-width:900px;font-weight:630}
+h2{font-size:clamp(27px,3.4vw,40px);max-width:920px}
+h3{font-size:22px}p{margin:.6rem 0 1rem;max-width:780px}
+header p{color:#d2e4e4;font-size:19px;margin-bottom:0}
+section{padding:45px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}
+.tag{font-size:13px;letter-spacing:.11em;font-weight:700;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+header .tag{color:#80dfca}
+.grid{display:grid;grid-template-columns:1fr 1.2fr;gap:38px;align-items:start}
+.card,figure{padding:22px;border:1px solid var(--line);background:white;border-radius:10px;margin:0}
+.card p:last-child{margin-bottom:0}
+fieldset{border:0;padding:0;min-width:0;margin:0}
+legend{font-size:14px;font-weight:600;margin-bottom:10px}
+label{cursor:pointer;font-size:15px;margin-right:14px}
+input{accent-color:var(--accent)}
+.choice{margin-top:17px;display:none}
+#hit:checked~.hit,#miss:checked~.miss{display:block}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 6px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font-size:13px;color:var(--muted);font-weight:600}
+.chosen{background:#e7f5f0;color:var(--accent);font-weight:650}
+.miss .chosen{background:#fbeee7;color:var(--warm)}
+.small,figcaption,footer{font-size:15px;color:var(--muted)}
+.numbers{margin:26px 0;gap:24px}
+.numbers>div{flex:1;min-width:150px;border-left:2px solid #76b9ab;padding-left:14px;font-size:15px;color:var(--muted)}
+.numbers b{font-size:clamp(24px,3vw,34px);line-height:1.25;display:block;color:var(--ink)}
+svg{display:block;width:100%;height:auto}
+figcaption{padding:6px 10px 0}
+details{margin:18px 0 0;padding:12px 18px;border:1px solid var(--line);border-radius:6px}
+summary{cursor:pointer;font-weight:650;color:var(--accent)}
+details p{font-size:16px}
+.steps{list-style:none;padding:0;margin:0}
+.steps li{padding:11px 0;border-bottom:1px solid var(--line)}
+.steps b{display:inline-block;min-width:106px;color:var(--accent)}
+footer{padding:30px 0 46px}
+@media(max-width:760px){.grid{grid-template-columns:1fr;gap:15px}nav{gap:10px}nav strong{width:100%}section{padding:32px 0}figure{padding:10px}.plot{overflow:auto}svg{min-width:640px}.card{padding:16px}.numbers{gap:16px}th,td{padding:8px 4px}}
+@media print{nav{display:none}header{background:white;color:var(--ink);padding:0}header p,header .tag{color:var(--ink)}section{break-inside:avoid;padding:20px 0}.choice{display:block}input,label,legend{display:none}figure{break-inside:avoid}body{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Case study"><strong>AgentHub</strong><a href="#decision">Decision</a><a href="#test">Test results</a><a href="#drift">Slowdown</a><a href="#broker">Recovery</a></nav>
+<div>
+<div class="tag">Machine learning systems &nbsp; / &nbsp; Python · scikit-learn · SQLite</div>
+<h1>Which requests deserve a premium model?</h1>
+<p>With enough credits to upgrade 30% of requests, AgentHub predicts where an upgrade is most likely to produce a correct answer within 502 milliseconds.</p>
+</div>
+</header>
+<main>
+<section id="decision">
+<div class="tag">01 &nbsp; Recorded replay &nbsp; / &nbsp; Development examples</div>
+<div class="grid"><div>
+<h2>Spend where the upgrade helps.</h2>
+<p>Two logistic regressions estimate the chance that each model answers correctly on time. The router subtracts the standard estimate from the premium estimate and compares the gain with a cutoff that adjusts to the remaining budget.</p>
+<p class="small">Standard calls cost one credit. Premium calls cost three. The router reserves one credit for every remaining request.</p>
+</div>
+<fieldset class="card">
+<legend>Inspect a decision</legend>
+<input id="hit" type="radio" name="example" checked><label for="hit">Upgrade · Q0</label>
+<input id="miss" type="radio" name="example"><label for="miss">Missed deadline · Q12</label>
+<div class="choice hit">
+<table><thead><tr><th>Route</th><th>Predicted success</th><th>Recorded time</th></tr></thead><tbody>
+<tr><td>Gemma 9B</td><td>$q0_standard_p</td><td>$q0_standard_ms ms</td></tr>
+<tr class="chosen"><td>Llama 70B ✓</td><td>$q0_premium_p</td><td>$q0_premium_ms ms</td></tr>
+</tbody></table>
+<p>Both answered correctly. Only Llama met the deadline. The two extra credits bought an on-time success.</p>
+</div>
+<div class="choice miss">
+<table><thead><tr><th>Route</th><th>Predicted success</th><th>Recorded time</th></tr></thead><tbody>
+<tr class="chosen"><td>Gemma 9B ×</td><td>$q12_standard_p</td><td>$q12_standard_ms ms</td></tr>
+<tr><td>Llama 70B</td><td>$q12_premium_p</td><td>$q12_premium_ms ms</td></tr>
+</tbody></table>
+<p>The router stayed with Gemma. Its correct answer arrived $late ms late. The recorded Llama answer would have succeeded.</p>
+</div>
+<p class="small">The highlighted row is the chosen route. Recorded times are hidden until after selection.</p>
+</fieldset></div>
+</section>
+<section id="test">
+<div class="tag">02 &nbsp; Official test &nbsp; / &nbsp; xRouteBench</div>
+<h2>Training helped most near the 30% cap.</h2>
+<p>On $n held-out multiple-choice prompts, the trained router beat a rule that prioritizes longer prompts in all $orders orders. Both spent $credits credits at the primary cap.</p>
+<div class="numbers">
+<div><b>$trained%</b>Trained router</div><div><b>$length%</b>Prompt length</div>
+<div><b>$gain pp</b>Mean gain across orders</div><div><b>$orders of $orders</b>Orders won</div>
+</div>
+<figure><div class="plot">$spend</div>
+<figcaption>Each order reuses the same prompts. Credits are experimental units. At a 100% cap the trained model can leave credits unused when its predicted upgrade gain is negative.</figcaption>
+</figure>
+<details><summary>What happened in the primary order and the bootstrap?</summary>
+<p>At seed 1000 the router recorded $trained_count on-time successes versus $length_count. Its $primary_gain-point advantage was the largest observed, and the only one above the two-point target. Across orders, removing the deadline reduced the average advantage to $accuracy_gain points.</p>
+<p>In 1,000 paired prompt resamples, the middle 95% of differences ranged from $low to $high percentage points. Prompts were sampled within answer-choice groups and both policies reran with new budgets. This interval describes the resampled streams, which need not be centered on the strongest individual order.</p>
+<table><thead><tr><th>Correct by deadline</th><th>Llama succeeds</th><th>Llama fails</th></tr></thead><tbody>
+<tr><td>Gemma succeeds</td><td>$both</td><td>$standard_only</td></tr>
+<tr><td>Gemma fails</td><td>$premium_only</td><td>$neither</td></tr>
+</tbody></table>
+<p>The evaluator can inspect both outcomes. The live decision rule cannot. Task format and recorded infrastructure conditions can affect transfer to other workloads.</p>
+</details>
+</section>
+<section id="drift">
+<div class="tag">03 &nbsp; Controlled stress test &nbsp; / &nbsp; Injected latency</div>
+<h2>Online feedback helped during disruption.</h2>
+<p>I tripled the recorded premium duration for the middle third of each stream. Both policies explored at 5%. The adaptive router updated only the selected model’s success estimate after a verified outcome.</p>
+<div class="numbers"><div><b>$slow pp</b>Slowdown, immediate feedback</div><div><b>$slow_sparse pp</b>Slowdown, delayed 20% sample</div><div><b>$stable pp</b>Original durations</div></div>
+<figure><div class="plot">$slowdown</div><figcaption>Recovery lagged. In the first 50 requests after restoration the adaptive router scored 48.27%, against 56.07% for the fixed control. I would keep the fixed router as the default.</figcaption></figure>
+</section>
+<section id="broker">
+<div class="tag">04 &nbsp; Live local service &nbsp; / &nbsp; Crash recovery</div>
+<div class="grid"><div>
+<h2>One result survived two attempts.</h2>
+<p>Three Python workers ran sorting and summation over loopback HTTP. SQLite committed each assignment with its charge and rebuilt routing history after a restart.</p>
+<p>All $tasks tasks reached one terminal outcome. Workers returned $correct verified answers. The broker caught all $wrong deliberately wrong responses and recovered all $recovered interrupted tasks.</p>
+</div><div class="card">
+<h3>Task job020 · Run 1</h3>
+<ol class="steps">
+<li><b>0 ms</b>Attempt $first charged. Broker killed before delivery.</li>
+<li><b>$recovered_at ms</b>After restart, attempt $first expired. Retry $second charged.</li>
+<li><b>$latency ms</b>Verified result stored under the original task ID.</li>
+</ol>
+<p class="small">Two valid charges, one terminal record. The harness restarted the process after the 1.5-second lease elapsed. Live tasks had a 20-second deadline.</p>
+</div></div>
+<div class="numbers"><div><b>$seconds s</b>Slowest of three full demos</div><div><b>$memory MiB</b>Peak sampled process-tree RSS</div><div><b>2 CPUs</b>Logical processors, no GPU</div></div>
+<p class="small">A full demo included the fault run, a final-credit race, 40 recorded HTTP replays and four policies on 10,000 synthetic arrivals. Repeated execution is safe only for side-effect-free tasks.</p>
+</section>
+</main>
+<footer>AgentHub · Offline case study &nbsp; / &nbsp; Model data from <a href="https://huggingface.co/datasets/ulab-ai/xRouteBench">xRouteBench</a>. All model results use recorded executions. No live language model was hosted.</footer>
+</body>
+</html>

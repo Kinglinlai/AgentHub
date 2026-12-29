@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentHub · Routing under a deadline</title>
+<style>
+:root{--ink:#142c3e;--muted:#44596a;--accent:#006859;--line:#d0dbdd;--paper:#fbfcf9;--warm:#963b19}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.56 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,nav,header>div,footer{width:min(1060px,90%);margin:auto}
+header{background:#102c3a;color:#f7fcfc;padding:23px 0 44px}
+nav,.row,.numbers{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+nav{border-bottom:1px solid #40616b;padding-bottom:18px;font-size:14px}
+nav strong{margin-right:auto;font-size:22px;letter-spacing:-.7px}
+a{color:inherit;text-underline-offset:4px}
+nav a{text-decoration:none;color:#c5dfdf}nav a:hover{text-decoration:underline}
+header>div{padding-top:37px}
+h1,h2,h3{line-height:1.12;letter-spacing:-.035em;margin:0 0 .5em}
+h1{font-size:clamp(36px,5vw,62px);max-width:900px;font-weight:630}
+h2{font-size:clamp(27px,3.4vw,40px);max-width:920px}
+h3{font-size:22px}p{margin:.6rem 0 1rem;max-width:780px}
+header p{color:#d2e4e4;font-size:19px;margin-bottom:0}
+section{padding:45px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}
+.tag{font-size:13px;letter-spacing:.11em;font-weight:700;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+header .tag{color:#80dfca}
+.grid{display:grid;grid-template-columns:1fr 1.2fr;gap:38px;align-items:start}
+.card,figure{padding:22px;border:1px solid var(--line);background:white;border-radius:10px;margin:0}
+.card p:last-child{margin-bottom:0}
+fieldset{border:0;padding:0;min-width:0;margin:0}
+legend{font-size:14px;font-weight:600;margin-bottom:10px}
+label{cursor:pointer;font-size:15px;margin-right:14px}
+input{accent-color:var(--accent)}
+.choice{margin-top:17px;display:none}
+#hit:checked~.hit,#miss:checked~.miss{display:block}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 6px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{font-size:13px;color:var(--muted);font-weight:600}
+.chosen{background:#e7f5f0;color:var(--accent);font-weight:650}
+.miss .chosen{background:#fbeee7;color:var(--warm)}
+.small,figcaption,footer{font-size:15px;color:var(--muted)}
+.numbers{margin:26px 0;gap:24px}
+.numbers>div{flex:1;min-width:150px;border-left:2px solid #76b9ab;padding-left:14px;font-size:15px;color:var(--muted)}
+.numbers b{font-size:clamp(24px,3vw,34px);line-height:1.25;display:block;color:var(--ink)}
+svg{display:block;width:100%;height:auto}
+figcaption{padding:6px 10px 0}
+details{margin:18px 0 0;padding:12px 18px;border:1px solid var(--line);border-radius:6px}
+summary{cursor:pointer;font-weight:650;color:var(--accent)}
+details p{font-size:16px}
+.steps{list-style:none;padding:0;margin:0}
+.steps li{padding:11px 0;border-bottom:1px solid var(--line)}
+.steps b{display:inline-block;min-width:106px;color:var(--accent)}
+footer{padding:30px 0 46px}
+@media(max-width:760px){.grid{grid-template-columns:1fr;gap:15px}nav{gap:10px}nav strong{width:100%}section{padding:32px 0}figure{padding:10px}.plot{overflow:auto}svg{min-width:640px}.card{padding:16px}.numbers{gap:16px}th,td{padding:8px 4px}}
+@media print{nav{display:none}header{background:white;color:var(--ink);padding:0}header p,header .tag{color:var(--ink)}section{break-inside:avoid;padding:20px 0}.choice{display:block}input,label,legend{display:none}figure{break-inside:avoid}body{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Case study"><strong>AgentHub</strong><a href="#decision">Decision</a><a href="#test">Test results</a><a href="#drift">Slowdown</a><a href="#broker">Recovery</a></nav>
+<div>
+<div class="tag">Machine learning systems &nbsp; / &nbsp; Python · scikit-learn · SQLite</div>
+<h1>Which requests deserve a premium model?</h1>
+<p>With enough credits to upgrade 30% of requests, AgentHub predicts where an upgrade is most likely to produce a correct answer within 502 milliseconds.</p>
+</div>
+</header>
+<main>
+<section id="decision">
+<div class="tag">01 &nbsp; Recorded replay &nbsp; / &nbsp; Development examples</div>
+<div class="grid"><div>
+<h2>Spend where the upgrade helps.</h2>
+<p>Two logistic regressions estimate the chance that each model answers correctly on time. The router subtracts the standard estimate from the premium estimate and compares the gain with a cutoff that adjusts to the remaining budget.</p>
+<p class="small">Standard calls cost one credit. Premium calls cost three. The router reserves one credit for every remaining request.</p>
+</div>
+<fieldset class="card">
+<legend>Inspect a decision</legend>
+<input id="hit" type="radio" name="example" checked><label for="hit">Upgrade · Q0</label>
+<input id="miss" type="radio" name="example"><label for="miss">Missed deadline · Q12</label>
+<div class="choice hit">
+<table><thead><tr><th>Route</th><th>Predicted success</th><th>Recorded time</th></tr></thead><tbody>
+<tr><td>Gemma 9B</td><td>25.5%</td><td>535 ms</td></tr>
+<tr class="chosen"><td>Llama 70B ✓</td><td>80.0%</td><td>362 ms</td></tr>
+</tbody></table>
+<p>Both answered correctly. Only Llama met the deadline. The two extra credits bought an on-time success.</p>
+</div>
+<div class="choice miss">
+<table><thead><tr><th>Route</th><th>Predicted success</th><th>Recorded time</th></tr></thead><tbody>
+<tr class="chosen"><td>Gemma 9B ×</td><td>60.2%</td><td>544 ms</td></tr>
+<tr><td>Llama 70B</td><td>78.5%</td><td>278 ms</td></tr>
+</tbody></table>
+<p>The router stayed with Gemma. Its correct answer arrived 42 ms late. The recorded Llama answer would have succeeded.</p>
+</div>
+<p class="small">The highlighted row is the chosen route. Recorded times are hidden until after selection.</p>
+</fieldset></div>
+</section>
+<section id="test">
+<div class="tag">02 &nbsp; Official test &nbsp; / &nbsp; xRouteBench</div>
+<h2>Training helped most near the 30% cap.</h2>
+<p>On 2,150 held-out multiple-choice prompts, the trained router beat a rule that prioritizes longer prompts in all 30 orders. Both spent 3,440 credits at the primary cap.</p>
+<div class="numbers">
+<div><b>57.10%</b>Trained router</div><div><b>55.74%</b>Prompt length</div>
+<div><b>+1.36 pp</b>Mean gain across orders</div><div><b>30 of 30</b>Orders won</div>
+</div>
+<figure><div class="plot"><svg xmlns="http://www.w3.org/2000/svg" width="920" height="442" viewBox="0 0 920 442" font-family="Segoe UI,Arial,sans-serif">
+<title>How much does routing help at the same budget?</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="34" y="41" font-size="24" fill="#162c42" font-weight="700" text-anchor="start">How much does routing help at the same budget?</text>
+<text x="34" y="69" font-size="15" fill="#466079" font-weight="400" text-anchor="start">Each point averages 30 orders of 2,150 held-out prompts. The primary cap allowed 645 premium calls.</text>
+<text x="69" y="113" font-size="16" fill="#162c42" font-weight="700" text-anchor="start">Correct by 502 ms</text>
+<text x="632" y="113" font-size="16" fill="#162c42" font-weight="700" text-anchor="start">Gain at each premium cap</text>
+<line x1="70" y1="362" x2="555" y2="362" stroke="#dce3ec"/>
+<text x="61" y="366" font-size="12" fill="#466079" font-weight="400" text-anchor="end">45%</text>
+<line x1="70" y1="322" x2="555" y2="322" stroke="#dce3ec"/>
+<text x="61" y="326" font-size="12" fill="#466079" font-weight="400" text-anchor="end">50%</text>
+<line x1="70" y1="282" x2="555" y2="282" stroke="#dce3ec"/>
+<text x="61" y="286" font-size="12" fill="#466079" font-weight="400" text-anchor="end">55%</text>
+<line x1="70" y1="242" x2="555" y2="242" stroke="#dce3ec"/>
+<text x="61" y="246" font-size="12" fill="#466079" font-weight="400" text-anchor="end">60%</text>
+<line x1="70" y1="202" x2="555" y2="202" stroke="#dce3ec"/>
+<text x="61" y="206" font-size="12" fill="#466079" font-weight="400" text-anchor="end">65%</text>
+<line x1="70" y1="162" x2="555" y2="162" stroke="#dce3ec"/>
+<text x="61" y="166" font-size="12" fill="#466079" font-weight="400" text-anchor="end">70%</text>
+<text x="85.81521739130434" y="385" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">2,150</text>
+<text x="221.82608695652175" y="385" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">3,440</text>
+<text x="312.5" y="385" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">4,300</text>
+<text x="439.0217391304348" y="385" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">5,500</text>
+<text x="539.1847826086956" y="385" font-size="13" fill="#466079" font-weight="400" text-anchor="middle">6,450</text>
+<text x="310" y="414" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Mean credits spent per stream</text>
+<line x1="591" y1="99" x2="591" y2="414" stroke="#dce3ec"/>
+<line x1="221.82608695652175" y1="148" x2="221.82608695652175" y2="362" stroke="#466079" stroke-dasharray="5 5"/>
+<polyline points="85.82,344.70 131.15,317.16 221.83,276.06 312.50,233.47 539.18,166.84" fill="none" stroke="#3955a3" stroke-width="3" stroke-dasharray="6 4"/>
+<path d="M287 108h29" stroke="#3955a3" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="325" y="113" font-size="14" fill="#3955a3" font-weight="700" text-anchor="start">Length</text>
+<circle cx="85.82" cy="344.70" r="4" fill="#3955a3"><title>Length at 0% cap, 47.16%</title></circle>
+<circle cx="131.15" cy="317.16" r="4" fill="#3955a3"><title>Length at 10% cap, 50.60%</title></circle>
+<circle cx="221.83" cy="276.06" r="4" fill="#3955a3"><title>Length at 30% cap, 55.74%</title></circle>
+<circle cx="312.50" cy="233.47" r="4" fill="#3955a3"><title>Length at 50% cap, 61.07%</title></circle>
+<circle cx="539.18" cy="166.84" r="4" fill="#3955a3"><title>Length at 100% cap, 69.40%</title></circle>
+<polyline points="85.82,344.70 131.15,316.32 221.83,265.22 312.50,223.85 534.33,168.70" fill="none" stroke="#057667" stroke-width="3"/>
+<path d="M416 108h29" stroke="#057667" stroke-width="3"/>
+<text x="454" y="113" font-size="14" fill="#057667" font-weight="700" text-anchor="start">Trained</text>
+<circle cx="85.82" cy="344.70" r="4" fill="#057667"><title>Trained at 0% cap, 47.16%</title></circle>
+<circle cx="131.15" cy="316.32" r="4" fill="#057667"><title>Trained at 10% cap, 50.71%</title></circle>
+<circle cx="221.83" cy="265.22" r="4" fill="#057667"><title>Trained at 30% cap, 57.10%</title></circle>
+<circle cx="312.50" cy="223.85" r="4" fill="#057667"><title>Trained at 50% cap, 62.27%</title></circle>
+<circle cx="534.33" cy="168.70" r="4" fill="#057667"><title>Trained at 100% cap, 69.16%</title></circle>
+<line x1="715" y1="140" x2="715" y2="364" stroke="#466079"/>
+<text x="672" y="168" font-size="14" fill="#162c42" font-weight="400" text-anchor="end">0%</text>
+<rect x="715.00" y="157" width="0.00" height="12" fill="#057667"/>
+<text x="876" y="168" font-size="15" fill="#057667" font-weight="700" text-anchor="end">0.00</text>
+<text x="672" y="214" font-size="14" fill="#162c42" font-weight="400" text-anchor="end">10%</text>
+<rect x="715.00" y="203" width="8.01" height="12" fill="#057667"/>
+<text x="876" y="214" font-size="15" fill="#057667" font-weight="700" text-anchor="end">+0.11</text>
+<rect x="619" y="235" width="276" height="40" rx="4" fill="#e3f3ee"/>
+<text x="672" y="260" font-size="14" fill="#162c42" font-weight="400" text-anchor="end">30%</text>
+<rect x="715.00" y="249" width="102.98" height="12" fill="#057667"/>
+<text x="876" y="260" font-size="15" fill="#057667" font-weight="700" text-anchor="end">+1.36</text>
+<text x="672" y="306" font-size="14" fill="#162c42" font-weight="400" text-anchor="end">50%</text>
+<rect x="715.00" y="295" width="91.32" height="12" fill="#057667"/>
+<text x="876" y="306" font-size="15" fill="#057667" font-weight="700" text-anchor="end">+1.20</text>
+<text x="672" y="352" font-size="14" fill="#162c42" font-weight="400" text-anchor="end">100%</text>
+<rect x="697.33" y="341" width="17.67" height="12" fill="#a24424"/>
+<text x="876" y="352" font-size="15" fill="#a24424" font-weight="700" text-anchor="end">-0.23</text>
+<text x="753" y="414" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Trained minus length, in points</text>
+</svg>
+</div>
+<figcaption>Each order reuses the same prompts. Credits are experimental units. At a 100% cap the trained model can leave credits unused when its predicted upgrade gain is negative.</figcaption>
+</figure>
+<details><summary>What happened in the primary order and the bootstrap?</summary>
+<p>At seed 1000 the router recorded 1,227 on-time successes versus 1,172. Its 2.56-point advantage was the largest observed, and the only one above the two-point target. Across orders, removing the deadline reduced the average advantage to 0.01 points.</p>
+<p>In 1,000 paired prompt resamples, the middle 95% of differences ranged from +0.42 to +2.23 percentage points. Prompts were sampled within answer-choice groups and both policies reran with new budgets. This interval describes the resampled streams, which need not be centered on the strongest individual order.</p>
+<table><thead><tr><th>Correct by deadline</th><th>Llama succeeds</th><th>Llama fails</th></tr></thead><tbody>
+<tr><td>Gemma succeeds</td><td>878</td><td>136</td></tr>
+<tr><td>Gemma fails</td><td>614</td><td>522</td></tr>
+</tbody></table>
+<p>The evaluator can inspect both outcomes. The live decision rule cannot. Task format and recorded infrastructure conditions can affect transfer to other workloads.</p>
+</details>
+</section>
+<section id="drift">
+<div class="tag">03 &nbsp; Controlled stress test &nbsp; / &nbsp; Injected latency</div>
+<h2>Online feedback helped during disruption.</h2>
+<p>I tripled the recorded premium duration for the middle third of each stream. Both policies explored at 5%. The adaptive router updated only the selected model’s success estimate after a verified outcome.</p>
+<div class="numbers"><div><b>+2.90 pp</b>Slowdown, immediate feedback</div><div><b>+1.51 pp</b>Slowdown, delayed 20% sample</div><div><b>-0.32 pp</b>Original durations</div></div>
+<figure><div class="plot"><svg xmlns="http://www.w3.org/2000/svg" width="920" height="490" viewBox="0 0 920 490" font-family="Segoe UI,Arial,sans-serif">
+<title>The router moved calls away from the slower worker</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="34" y="41" font-size="24" fill="#162c42" font-weight="700" text-anchor="start">The router moved calls away from the slower worker</text>
+<text x="34" y="69" font-size="15" fill="#466079" font-weight="400" text-anchor="start">Premium duration tripled in the middle third. Both policies explored on 5% of decisions and saw immediate feedback.</text>
+<rect x="35" y="92" width="13" height="13" fill="#3955a3"/>
+<text x="55" y="104" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">Fixed weights</text>
+<rect x="222" y="92" width="13" height="13" fill="#057667"/>
+<text x="242" y="104" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">Online updates</text>
+<text x="82" y="149" font-size="17" fill="#162c42" font-weight="700" text-anchor="start">Premium share</text>
+<line x1="82" y1="436" x2="432" y2="436" stroke="#dce3ec"/>
+<text x="74" y="441" font-size="13" fill="#466079" font-weight="400" text-anchor="end">0%</text>
+<line x1="82" y1="376" x2="432" y2="376" stroke="#dce3ec"/>
+<text x="74" y="381" font-size="13" fill="#466079" font-weight="400" text-anchor="end">20%</text>
+<line x1="82" y1="316" x2="432" y2="316" stroke="#dce3ec"/>
+<text x="74" y="321" font-size="13" fill="#466079" font-weight="400" text-anchor="end">40%</text>
+<line x1="82" y1="256" x2="432" y2="256" stroke="#dce3ec"/>
+<text x="74" y="261" font-size="13" fill="#466079" font-weight="400" text-anchor="end">60%</text>
+<line x1="82" y1="196" x2="432" y2="196" stroke="#dce3ec"/>
+<text x="74" y="201" font-size="13" fill="#466079" font-weight="400" text-anchor="end">80%</text>
+<text x="140" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Before</text>
+<rect x="98" y="356.2513966480447" width="38" height="79.7486033519553" fill="#3955a3"/>
+<text x="117" y="348.2513966480447" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">26.6</text>
+<rect x="144" y="364.03072625698326" width="38" height="71.96927374301674" fill="#057667"/>
+<text x="163" y="356.03072625698326" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">24.0</text>
+<text x="256" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Slowdown</text>
+<rect x="214" y="349.4309623430962" width="38" height="86.56903765690379" fill="#3955a3"/>
+<text x="233" y="341.4309623430962" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">28.9</text>
+<rect x="260" y="412.98744769874475" width="38" height="23.012552301255255" fill="#057667"/>
+<text x="279" y="404.98744769874475" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">7.7</text>
+<text x="372" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Restored</text>
+<rect x="330" y="332.3319386331939" width="38" height="103.66806136680611" fill="#3955a3"/>
+<text x="349" y="324.3319386331939" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">34.6</text>
+<rect x="376" y="261.55090655509065" width="38" height="174.44909344490935" fill="#057667"/>
+<text x="395" y="253.55090655509065" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">58.1</text>
+<text x="530" y="149" font-size="17" fill="#162c42" font-weight="700" text-anchor="start">On-time success</text>
+<line x1="530" y1="436" x2="880" y2="436" stroke="#dce3ec"/>
+<text x="522" y="441" font-size="13" fill="#466079" font-weight="400" text-anchor="end">0%</text>
+<line x1="530" y1="376" x2="880" y2="376" stroke="#dce3ec"/>
+<text x="522" y="381" font-size="13" fill="#466079" font-weight="400" text-anchor="end">20%</text>
+<line x1="530" y1="316" x2="880" y2="316" stroke="#dce3ec"/>
+<text x="522" y="321" font-size="13" fill="#466079" font-weight="400" text-anchor="end">40%</text>
+<line x1="530" y1="256" x2="880" y2="256" stroke="#dce3ec"/>
+<text x="522" y="261" font-size="13" fill="#466079" font-weight="400" text-anchor="end">60%</text>
+<line x1="530" y1="196" x2="880" y2="196" stroke="#dce3ec"/>
+<text x="522" y="201" font-size="13" fill="#466079" font-weight="400" text-anchor="end">80%</text>
+<text x="588" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Before</text>
+<rect x="546" y="268.7374301675978" width="38" height="167.26256983240222" fill="#3955a3"/>
+<text x="565" y="260.7374301675978" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">55.8</text>
+<rect x="592" y="270.91620111731845" width="38" height="165.08379888268155" fill="#057667"/>
+<text x="611" y="262.91620111731845" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">55.0</text>
+<text x="704" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Slowdown</text>
+<rect x="662" y="321.03486750348674" width="38" height="114.96513249651326" fill="#3955a3"/>
+<text x="681" y="313.03486750348674" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">38.3</text>
+<rect x="708" y="302.10878661087867" width="38" height="133.89121338912133" fill="#057667"/>
+<text x="727" y="294.10878661087867" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">44.6</text>
+<text x="820" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Restored</text>
+<rect x="778" y="259.97489539748955" width="38" height="176.02510460251045" fill="#3955a3"/>
+<text x="797" y="251.97489539748955" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">58.7</text>
+<rect x="824" y="250.64435146443515" width="38" height="185.35564853556485" fill="#057667"/>
+<text x="843" y="242.64435146443515" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">61.8</text>
+</svg>
+</div><figcaption>Recovery lagged. In the first 50 requests after restoration the adaptive router scored 48.27%, against 56.07% for the fixed control. I would keep the fixed router as the default.</figcaption></figure>
+</section>
+<section id="broker">
+<div class="tag">04 &nbsp; Live local service &nbsp; / &nbsp; Crash recovery</div>
+<div class="grid"><div>
+<h2>One result survived two attempts.</h2>
+<p>Three Python workers ran sorting and summation over loopback HTTP. SQLite committed each assignment with its charge and rebuilt routing history after a restart.</p>
+<p>All 600 tasks reached one terminal outcome. Workers returned 594 verified answers. The broker caught all 6 deliberately wrong responses and recovered all 6 interrupted tasks.</p>
+</div><div class="card">
+<h3>Task job020 · Run 1</h3>
+<ol class="steps">
+<li><b>0 ms</b>Attempt 21 charged. Broker killed before delivery.</li>
+<li><b>1980 ms</b>After restart, attempt 21 expired. Retry 22 charged.</li>
+<li><b>2024 ms</b>Verified result stored under the original task ID.</li>
+</ol>
+<p class="small">Two valid charges, one terminal record. The harness restarted the process after the 1.5-second lease elapsed. Live tasks had a 20-second deadline.</p>
+</div></div>
+<div class="numbers"><div><b>11.859 s</b>Slowest of three full demos</div><div><b>176.49 MiB</b>Peak sampled process-tree RSS</div><div><b>2 CPUs</b>Logical processors, no GPU</div></div>
+<p class="small">A full demo included the fault run, a final-credit race, 40 recorded HTTP replays and four policies on 10,000 synthetic arrivals. Repeated execution is safe only for side-effect-free tasks.</p>
+</section>
+</main>
+<footer>AgentHub · Offline case study &nbsp; / &nbsp; Model data from <a href="https://huggingface.co/datasets/ulab-ai/xRouteBench">xRouteBench</a>. All model results use recorded executions. No live language model was hosted.</footer>
+</body>
+</html>

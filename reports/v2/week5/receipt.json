@@ -1,0 +1,28 @@
+{
+  "outputs": {
+    "coverage.json": "781434536386e3f36d613a440c763ba8210a952f9d69951022c968f2e2583caf",
+    "queue.json": "ed04dd7b0e655ba9b4b5ab49ab349cea0e1b5da73d0e43f14af2eb65e887363d",
+    "queue_runs.csv": "892d28121c08affd773853ea05aa99e665abbe45c7af820163e846bce0443099",
+    "transfer.json": "c86f17d4310a26283d3c9657e7530139c3ac9b27f441ddb6bdc1cba9ea72eff7",
+    "transfer_bootstrap.csv": "3c878e7aa1a45327a9c20699811abb64b2e4c3b8f0430d4a86747886c1e0a17d",
+    "transfer_runs.csv": "74756b9003228964b3f136e739e7bf052a0d906dfa72f2fbeb7f4ee42dbd875c"
+  },
+  "protocol_sha256": "5480162b74fd2f6d3785be7a91b4de0f53fbddbabfbf8332a35a198e7d362c69",
+  "selected": "aware",
+  "source": {
+    "locked_eval.py": "545a164cfcbd4dd4d0497f0e47424c55eb66ee383271e87d854e29f0010d24f4",
+    "transfer.py": "f5b163e0e8a4057898bf21265f2a2b5f2398ddf9588f07d62f2a00b5f3814919"
+  },
+  "timing": {
+    "gsm8k": {
+      "p50_ms": 0.11965,
+      "p95_ms": 0.274225,
+      "sha256": "6898cc6415ebbed3f4b2e46e5ecb927e3bc990402e1f254264624f4979bdab3c"
+    },
+    "multiple_choice": {
+      "p50_ms": 0.1342,
+      "p95_ms": 0.35299499999999934,
+      "sha256": "0005c770b611464520de58210c44c10dec6edc4ab66de34816773f35024000a7"
+    }
+  }
+}

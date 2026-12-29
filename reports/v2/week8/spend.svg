@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 336" width="590" height="336" role="img" aria-label="Correct within 502 ms by actual spend" font-family="Segoe UI, Arial, sans-serif">
+<title>Correct within 502 ms by actual spend</title><desc>2,150 held-out prompts  /  Mean across 30 recorded replay orders</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="20.0" y="29.0" font-size="19" font-weight="700" fill="#102d36" text-anchor="start">Correct within 502 ms by actual spend</text>
+<text x="20.0" y="53.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="start">2,150 held-out prompts  /  Mean across 30 recorded replay orders</text>
+<line x1="68.0" y1="264.0" x2="558.0" y2="264.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="269.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">45%</text>
+<line x1="68.0" y1="233.5" x2="558.0" y2="233.5" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="238.5" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">50%</text>
+<line x1="68.0" y1="203.0" x2="558.0" y2="203.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="208.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">55%</text>
+<line x1="68.0" y1="172.5" x2="558.0" y2="172.5" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="177.5" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">60%</text>
+<line x1="68.0" y1="142.0" x2="558.0" y2="142.0" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="147.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">65%</text>
+<line x1="68.0" y1="111.5" x2="558.0" y2="111.5" stroke="#d8e1df" stroke-width="1"/>
+<text x="57.0" y="116.5" font-size="14" font-weight="500" fill="#48626b" text-anchor="end">70%</text>
+<text x="82.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">2,150</text>
+<text x="128.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">2,580</text>
+<text x="220.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">3,440</text>
+<text x="312.0" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">4,300</text>
+<text x="542.1" y="292.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">6,450</text>
+<text x="310.0" y="321.0" font-size="14" font-weight="500" fill="#48626b" text-anchor="middle">Experimental credits spent per order</text>
+<line x1="69.0" y1="79.0" x2="101.0" y2="79.0" stroke="#007964" stroke-width="3"/>
+<text x="110.0" y="84.0" font-size="15" font-weight="650" fill="#007964" text-anchor="start">Learned router</text>
+<line x1="82.0" y1="250.8" x2="128.0" y2="229.2" stroke="#007964" stroke-width="2.6"/>
+<line x1="128.0" y1="229.2" x2="220.0" y2="190.2" stroke="#007964" stroke-width="2.6"/>
+<line x1="220.0" y1="190.2" x2="312.0" y2="158.7" stroke="#007964" stroke-width="2.6"/>
+<line x1="312.0" y1="158.7" x2="537.2" y2="116.6" stroke="#007964" stroke-width="2.6"/>
+<circle cx="82.0" cy="250.8" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 2,150 credits, 47.16%</title></circle>
+<circle cx="128.0" cy="229.2" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 2,580 credits, 50.71%</title></circle>
+<circle cx="220.0" cy="190.2" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 3,440 credits, 57.10%</title></circle>
+<circle cx="312.0" cy="158.7" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 4,300 credits, 62.27%</title></circle>
+<circle cx="537.2" cy="116.6" r="4.8" fill="#007964" stroke="#007964" stroke-width="2"><title>Learned router · 6,404 credits, 69.16%</title></circle>
+<line x1="279.0" y1="79.0" x2="311.0" y2="79.0" stroke="#ae4627" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="320.0" y="84.0" font-size="15" font-weight="650" fill="#ae4627" text-anchor="start">Prompt length</text>
+<line x1="82.0" y1="250.8" x2="128.0" y2="229.8" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="128.0" y1="229.8" x2="220.0" y2="198.5" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="220.0" y1="198.5" x2="312.0" y2="166.0" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<line x1="312.0" y1="166.0" x2="542.1" y2="115.2" stroke="#ae4627" stroke-width="2.6" stroke-dasharray="6 4"/>
+<circle cx="82.0" cy="250.8" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 2,150 credits, 47.16%</title></circle>
+<circle cx="128.0" cy="229.8" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 2,580 credits, 50.60%</title></circle>
+<circle cx="220.0" cy="198.5" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 3,440 credits, 55.74%</title></circle>
+<circle cx="312.0" cy="166.0" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 4,300 credits, 61.07%</title></circle>
+<circle cx="542.1" cy="115.2" r="4.8" fill="white" stroke="#ae4627" stroke-width="2"><title>Prompt length · 6,450 credits, 69.40%</title></circle>
+</svg>

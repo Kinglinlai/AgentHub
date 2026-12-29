@@ -1,0 +1,47 @@
+{
+  "cap": 800,
+  "deadline_ms": 5942,
+  "eligible": true,
+  "n": 500,
+  "primary": {
+    "bootstrap_draws": 1000,
+    "high_pp": 23.28683333333333,
+    "low_pp": 16.173,
+    "max_pp": 22.4,
+    "mean_pp": 19.76,
+    "min_pp": 17.4,
+    "orders": 30,
+    "ties": 0,
+    "wins": 30
+  },
+  "results": {
+    "pair_3": {
+      "gain": {
+        "mean_credits": 800,
+        "mean_premium": 150,
+        "mean_timeouts": 300.3333333333333,
+        "success_pct": 33.14666666666666
+      },
+      "length": {
+        "mean_credits": 800,
+        "mean_premium": 150,
+        "mean_timeouts": 287.76666666666665,
+        "success_pct": 35.35333333333334
+      }
+    },
+    "pool_4": {
+      "gain": {
+        "mean_credits": 800,
+        "mean_premium": 150,
+        "mean_timeouts": 170.9,
+        "success_pct": 52.90666666666667
+      },
+      "length": {
+        "mean_credits": 800,
+        "mean_premium": 150,
+        "mean_timeouts": 173.53333333333333,
+        "success_pct": 52.04
+      }
+    }
+  }
+}

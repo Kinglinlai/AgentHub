@@ -1,0 +1,100 @@
+{
+  "candidate": "aware",
+  "cases": {
+    "burst": {
+      "burst": 10,
+      "cancel": 100,
+      "rate": 10,
+      "slots": 2,
+      "slowdown": 1
+    },
+    "four_slots": {
+      "burst": 1,
+      "cancel": 100,
+      "rate": 10,
+      "slots": 4,
+      "slowdown": 1
+    },
+    "heavy": {
+      "burst": 1,
+      "cancel": 100,
+      "rate": 20,
+      "slots": 2,
+      "slowdown": 1
+    },
+    "instant_cancel": {
+      "burst": 1,
+      "cancel": 0,
+      "rate": 10,
+      "slots": 2,
+      "slowdown": 1
+    },
+    "light": {
+      "burst": 1,
+      "cancel": 100,
+      "rate": 5,
+      "slots": 2,
+      "slowdown": 1
+    },
+    "no_cancel": {
+      "burst": 1,
+      "cancel": null,
+      "rate": 10,
+      "slots": 2,
+      "slowdown": 1
+    },
+    "one_slot": {
+      "burst": 1,
+      "cancel": 100,
+      "rate": 10,
+      "slots": 1,
+      "slowdown": 1
+    },
+    "primary": {
+      "burst": 1,
+      "cancel": 100,
+      "rate": 10,
+      "slots": 2,
+      "slowdown": 1
+    },
+    "slowdown": {
+      "burst": 1,
+      "cancel": 100,
+      "rate": 10,
+      "slots": 2,
+      "slowdown": 3.0
+    }
+  },
+  "control": "least_loaded",
+  "decision": "mean_pp >= 2 and low_pp > 0 and zero violations",
+  "pool": {
+    "premium": [
+      "llama3-70b-instruct",
+      "deepseek-v3.1"
+    ],
+    "standard": [
+      "gemma-2-9b-it",
+      "qwen2.5-7b-instruct"
+    ]
+  },
+  "primary": "primary",
+  "reference_for_final": "validation",
+  "reference_for_validation": "fit",
+  "reserved_runs": 30,
+  "reserved_start": 81000,
+  "selected": "numeric",
+  "sha256": {
+    "configs/frozen.toml": "9ca559dec022d8222f2647c17222a978ab5a0f34b4059b982da20c6949aaf25f",
+    "configs/v2/pools.toml": "f4d75c96acfc57cca6644d7e53ea9046662c1ea2f0f8015026fc203ceff4ffee",
+    "configs/v2/queues.toml": "e634cb87708d02f19834f61fd761103d7f530415b87e1f90f055affd9060cff4",
+    "configs/v2/semantics.toml": "b2e54cff120aefc196766fa3632b5b317716faf1bdc045eb591036bf33ab5e66",
+    "data/local/v2/deadline_grid.npz": "ac6017858e67434d9a70e0455dd212482bf67eead3a915d62275b8a99237434e",
+    "reports/v2/queue_pilot.json": "4c0cf44a5880c3aae20162fe53f47b0c2ad6ee3c5b4e7d6e0d3cff5da6bd33d1",
+    "reports/v2/queue_runs.csv": "defb2c0a5c6f7209467413121b8f86629bb0d9d21dbee6374022b922dee96d06",
+    "reports/v2/semantics.json": "b39359a5461ba12acc6641d1407cc01829ed143ee5423cec48cf72b459f099a3",
+    "src/agenthub/experiments/queue_pilot.py": "44e6d3054a44ea481fc23f30f0d144d690f5ed1ea84f6b28849f0837aa5b1790",
+    "src/agenthub/experiments/queueing.py": "ef07584b1f4f6d44ada7061a5b0f177da421d8f2eaf0a79a320c088c06eac2c1"
+  },
+  "status": "validation_only",
+  "version": 1
+}

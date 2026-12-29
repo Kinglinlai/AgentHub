@@ -1,0 +1,54 @@
+{
+  "gsm8k": {
+    "coverage": {
+      "test": {
+        "cross_task_overlap": 0,
+        "incomplete_or_duplicate": 0,
+        "retained": 500,
+        "unique": 500
+      },
+      "train": {
+        "cross_task_overlap": 0,
+        "incomplete_or_duplicate": 0,
+        "retained": 450,
+        "unique": 450
+      }
+    },
+    "excluded": {},
+    "outcome_rows": 2000,
+    "proposed_deadline_s": 5.942,
+    "ready_for_later_audit": true,
+    "task": "gsm8k",
+    "test_projection": [
+      "query",
+      "model_name"
+    ],
+    "train_correct": 6444,
+    "train_deadline_percentile": 80,
+    "train_invalid_prompts": 0,
+    "train_test_overlap": 0,
+    "train_valid_cells": 8100,
+    "usable": 500
+  },
+  "multiple_choice": {
+    "coverage": {
+      "deepseek-v3.1": {
+        "rows": 2150
+      },
+      "gemma-2-9b-it": {
+        "rows": 2150
+      },
+      "llama3-70b-instruct": {
+        "rows": 2150
+      },
+      "qwen2.5-7b-instruct": {
+        "rows": 2150
+      }
+    },
+    "n": 2150,
+    "original": {
+      "retained": 2150
+    },
+    "overlap": 0
+  }
+}

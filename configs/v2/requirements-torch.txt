@@ -1,0 +1,10 @@
+# Optional separate Python 3.12 environment. Use the matching PyTorch CUDA wheel index.
+torch==2.8.0+cu126
+transformers==4.53.3
+tokenizers==0.21.2
+huggingface-hub==0.33.4
+safetensors==0.5.3
+numpy==1.26.4
+scipy==1.14.0
+scikit-learn==1.5.1
+psutil==7.0.0

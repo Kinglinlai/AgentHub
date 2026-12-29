@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="490" viewBox="0 0 920 490" font-family="Segoe UI,Arial,sans-serif">
+<title>How quickly does Thompson sampling change workers?</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="34" y="41" font-size="24" fill="#162c42" font-weight="700" text-anchor="start">How quickly does Thompson sampling change workers?</text>
+<text x="34" y="69" font-size="15" fill="#466079" font-weight="400" text-anchor="start">Synthetic control. Each point covers 250 submissions across 30 seeds. Worker shares include retries.</text>
+<text x="78" y="419.0" font-size="14" fill="#466079" font-weight="400" text-anchor="end">0%</text>
+<line x1="90" y1="415.0" x2="865" y2="415.0" stroke="#dce3ec"/>
+<text x="78" y="356.5" font-size="14" fill="#466079" font-weight="400" text-anchor="end">25%</text>
+<line x1="90" y1="352.5" x2="865" y2="352.5" stroke="#dce3ec"/>
+<text x="78" y="294.0" font-size="14" fill="#466079" font-weight="400" text-anchor="end">50%</text>
+<line x1="90" y1="290.0" x2="865" y2="290.0" stroke="#dce3ec"/>
+<text x="78" y="231.5" font-size="14" fill="#466079" font-weight="400" text-anchor="end">75%</text>
+<line x1="90" y1="227.5" x2="865" y2="227.5" stroke="#dce3ec"/>
+<text x="78" y="169.0" font-size="14" fill="#466079" font-weight="400" text-anchor="end">100%</text>
+<line x1="90" y1="165.0" x2="865" y2="165.0" stroke="#dce3ec"/>
+<text x="90.0" y="442" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">0</text>
+<text x="283.75" y="442" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">2,500</text>
+<text x="477.5" y="442" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">5,000</text>
+<text x="671.25" y="442" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">7,500</text>
+<text x="865.0" y="442" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">10,000</text>
+<line x1="477.5" y1="152" x2="477.5" y2="415" stroke="#466079" stroke-dasharray="5 5"/>
+<text x="477.5" y="144" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Reliability swap</text>
+<text x="477.5" y="469" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Submitted tasks</text>
+<text x="117" y="109" font-size="15" fill="#3955a3" font-weight="700" text-anchor="start">Initially strongest</text>
+<line x1="90" y1="104" x2="110" y2="104" stroke="#3955a3"/>
+<polyline points="99.7,258.1 119.1,208.7 138.4,201.7 157.8,197.8 177.2,193.5 196.6,194.8 215.9,194.7 235.3,197.3 254.7,193.7 274.1,193.5 293.4,188.3 312.8,192.2 332.2,195.4 351.6,195.9 370.9,199.1 390.3,194.5 409.7,198.4 429.1,197.8 448.4,195.9 467.8,192.1 487.2,323.4 506.6,400.9 525.9,406.7 545.3,409.9 564.7,411.7 584.1,411.9 603.4,413.3 622.8,413.4 642.2,413.8 661.6,413.8 680.9,414.0 700.3,414.2 719.7,414.4 739.1,414.3 758.4,414.6 777.8,414.4 797.2,414.5 816.6,414.4 835.9,414.4 855.3,414.6" fill="none" stroke="#3955a3" stroke-width="3"/>
+<text x="369" y="109" font-size="15" fill="#057667" font-weight="700" text-anchor="start">Initially weakest</text>
+<line x1="342" y1="104" x2="362" y2="104" stroke="#057667"/>
+<polyline points="99.7,398.1 119.1,409.6 138.4,411.5 157.8,411.6 177.2,413.0 196.6,412.3 215.9,413.0 235.3,413.6 254.7,413.2 274.1,413.5 293.4,413.4 312.8,413.9 332.2,414.2 351.6,413.7 370.9,413.6 390.3,413.6 409.7,413.9 429.1,413.8 448.4,413.8 467.8,414.2 487.2,400.2 506.6,357.2 525.9,321.9 545.3,286.0 564.7,257.4 584.1,242.8 603.4,230.2 622.8,220.3 642.2,209.5 661.6,204.2 680.9,200.7 700.3,197.0 719.7,196.2 739.1,194.9 758.4,196.8 777.8,202.9 797.2,196.9 816.6,194.8 835.9,198.0 855.3,192.2" fill="none" stroke="#057667" stroke-width="3"/>
+<text x="621" y="109" font-size="15" fill="#b44916" font-weight="700" text-anchor="start">On-time success</text>
+<line x1="594" y1="104" x2="614" y2="104" stroke="#b44916"/>
+<polyline points="99.7,200.8 119.1,189.1 138.4,186.9 157.8,186.0 177.2,183.5 196.6,185.8 215.9,185.2 235.3,186.2 254.7,184.5 274.1,183.8 293.4,183.5 312.8,183.3 332.2,183.4 351.6,184.6 370.9,184.9 390.3,183.9 409.7,184.3 429.1,186.2 448.4,184.9 467.8,184.3 487.2,244.8 506.6,214.7 525.9,206.9 545.3,200.4 564.7,195.0 584.1,192.4 603.4,188.6 622.8,186.0 642.2,187.2 661.6,183.3 680.9,185.5 700.3,184.7 719.7,183.1 739.1,183.6 758.4,183.9 777.8,184.3 797.2,185.0 816.6,183.5 835.9,183.1 855.3,183.1" fill="none" stroke="#b44916" stroke-width="3"/>
+</svg>

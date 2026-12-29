@@ -1,0 +1,3498 @@
+{
+  "calibration": {
+    "premium": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 7,
+          "observed": 0.14285714285714285,
+          "predicted": 0.0743549394108801
+        },
+        {
+          "bin": 1,
+          "n": 26,
+          "observed": 0.19230769230769232,
+          "predicted": 0.1637834787030679
+        },
+        {
+          "bin": 2,
+          "n": 56,
+          "observed": 0.17857142857142858,
+          "predicted": 0.25141187002535703
+        },
+        {
+          "bin": 3,
+          "n": 66,
+          "observed": 0.22727272727272727,
+          "predicted": 0.34697273751666574
+        },
+        {
+          "bin": 4,
+          "n": 56,
+          "observed": 0.25,
+          "predicted": 0.44119693511315344
+        },
+        {
+          "bin": 5,
+          "n": 88,
+          "observed": 0.48863636363636365,
+          "predicted": 0.5625106678576571
+        },
+        {
+          "bin": 6,
+          "n": 210,
+          "observed": 0.5666666666666667,
+          "predicted": 0.6574764443890496
+        },
+        {
+          "bin": 7,
+          "n": 675,
+          "observed": 0.7348148148148148,
+          "predicted": 0.7701529478250378
+        },
+        {
+          "bin": 8,
+          "n": 958,
+          "observed": 0.8162839248434238,
+          "predicted": 0.8374482160715572
+        },
+        {
+          "bin": 9,
+          "n": 8,
+          "observed": 0.875,
+          "predicted": 0.906255313254233
+        }
+      ],
+      "brier": 0.18153587472731117
+    },
+    "standard": {
+      "bins": [
+        {
+          "bin": 0,
+          "n": 178,
+          "observed": 0.0056179775280898875,
+          "predicted": 0.054802961872221605
+        },
+        {
+          "bin": 1,
+          "n": 100,
+          "observed": 0.05,
+          "predicted": 0.14582756459646373
+        },
+        {
+          "bin": 2,
+          "n": 97,
+          "observed": 0.28865979381443296,
+          "predicted": 0.25281864498179446
+        },
+        {
+          "bin": 3,
+          "n": 112,
+          "observed": 0.2857142857142857,
+          "predicted": 0.340622698668208
+        },
+        {
+          "bin": 4,
+          "n": 100,
+          "observed": 0.14,
+          "predicted": 0.4572829916580208
+        },
+        {
+          "bin": 5,
+          "n": 654,
+          "observed": 0.5611620795107034,
+          "predicted": 0.575401312643039
+        },
+        {
+          "bin": 6,
+          "n": 680,
+          "observed": 0.6191176470588236,
+          "predicted": 0.6249627756220846
+        },
+        {
+          "bin": 7,
+          "n": 205,
+          "observed": 0.6341463414634146,
+          "predicted": 0.7196671188483268
+        },
+        {
+          "bin": 8,
+          "n": 23,
+          "observed": 0.6956521739130435,
+          "predicted": 0.8233179655677503
+        },
+        {
+          "bin": 9,
+          "n": 1,
+          "observed": 0.0,
+          "predicted": 0.9667619178017782
+        }
+      ],
+      "brier": 0.2103574613001713
+    }
+  },
+  "intervals": {
+    "clean": {
+      "high_pp": 2.2325581395348837,
+      "low_pp": 0.4186046511627907
+    },
+    "slow": {
+      "high_pp": 4.046511627906977,
+      "low_pp": 1.6744186046511629
+    },
+    "stable": {
+      "high_pp": 0.37209302325581395,
+      "low_pp": -1.1627906976744187
+    }
+  },
+  "n": 2150,
+  "online": {
+    "chosen": "adaptive",
+    "paired_vs_exploring": {
+      "slow": {
+        "max_pp": 4.186046511627907,
+        "mean_pp": 2.89922480620155,
+        "min_pp": 1.9534883720930267,
+        "ties": 0,
+        "wins": 30
+      },
+      "slow_sparse": {
+        "max_pp": 2.9302325581395365,
+        "mean_pp": 1.5100775193798455,
+        "min_pp": -0.9767441860465098,
+        "ties": 1,
+        "wins": 28
+      },
+      "stable": {
+        "max_pp": 0.46511627906976827,
+        "mean_pp": -0.3224806201550398,
+        "min_pp": -0.9767441860465169,
+        "ties": 0,
+        "wins": 4
+      },
+      "stable_sparse": {
+        "max_pp": 0.27906976744186096,
+        "mean_pp": -0.15968992248062033,
+        "min_pp": -0.8372093023255829,
+        "ties": 2,
+        "wins": 10
+      }
+    },
+    "scenarios": {
+      "slow": {
+        "adaptive": {
+          "after": {
+            "credits": 1550.8666666666666,
+            "n": 717,
+            "premium_pct": 58.149697814969784,
+            "success_pct": 61.785216178521615,
+            "timeouts": 155.03333333333333
+          },
+          "before": {
+            "credits": 1059.5333333333333,
+            "n": 716,
+            "premium_pct": 23.98975791433892,
+            "success_pct": 55.02793296089386,
+            "timeouts": 225.86666666666667
+          },
+          "block_1": {
+            "credits": 150.4,
+            "n": 100,
+            "premium_pct": 25.2,
+            "success_pct": 57.06666666666667,
+            "timeouts": 30.133333333333333
+          },
+          "block_1001": {
+            "credits": 112.8,
+            "n": 100,
+            "premium_pct": 6.4,
+            "success_pct": 44.766666666666666,
+            "timeouts": 46.666666666666664
+          },
+          "block_101": {
+            "credits": 152.6,
+            "n": 100,
+            "premium_pct": 26.3,
+            "success_pct": 57.2,
+            "timeouts": 29.366666666666667
+          },
+          "block_1101": {
+            "credits": 110.73333333333333,
+            "n": 100,
+            "premium_pct": 5.366666666666666,
+            "success_pct": 45.13333333333333,
+            "timeouts": 46.03333333333333
+          },
+          "block_1201": {
+            "credits": 112.4,
+            "n": 100,
+            "premium_pct": 6.2,
+            "success_pct": 45.166666666666664,
+            "timeouts": 45.56666666666667
+          },
+          "block_1301": {
+            "credits": 111.33333333333333,
+            "n": 100,
+            "premium_pct": 5.666666666666667,
+            "success_pct": 45.43333333333333,
+            "timeouts": 46.166666666666664
+          },
+          "block_1401": {
+            "credits": 114.86666666666666,
+            "n": 100,
+            "premium_pct": 7.433333333333334,
+            "success_pct": 47.43333333333333,
+            "timeouts": 41.36666666666667
+          },
+          "block_1501": {
+            "credits": 125.53333333333333,
+            "n": 100,
+            "premium_pct": 12.766666666666667,
+            "success_pct": 53.266666666666666,
+            "timeouts": 35.333333333333336
+          },
+          "block_1601": {
+            "credits": 152.6,
+            "n": 100,
+            "premium_pct": 26.3,
+            "success_pct": 55.5,
+            "timeouts": 30
+          },
+          "block_1701": {
+            "credits": 224,
+            "n": 100,
+            "premium_pct": 62.0,
+            "success_pct": 63.5,
+            "timeouts": 19.166666666666668
+          },
+          "block_1801": {
+            "credits": 269.8,
+            "n": 100,
+            "premium_pct": 84.9,
+            "success_pct": 67.83333333333333,
+            "timeouts": 13.566666666666666
+          },
+          "block_1901": {
+            "credits": 278.4,
+            "n": 100,
+            "premium_pct": 89.2,
+            "success_pct": 68.43333333333334,
+            "timeouts": 12.466666666666667
+          },
+          "block_2001": {
+            "credits": 282.53333333333336,
+            "n": 100,
+            "premium_pct": 91.26666666666667,
+            "success_pct": 67.66666666666667,
+            "timeouts": 12.366666666666667
+          },
+          "block_201": {
+            "credits": 147.4,
+            "n": 100,
+            "premium_pct": 23.7,
+            "success_pct": 54.666666666666664,
+            "timeouts": 31.266666666666666
+          },
+          "block_2101": {
+            "credits": 140.73333333333332,
+            "n": 50,
+            "premium_pct": 90.73333333333333,
+            "success_pct": 67.73333333333333,
+            "timeouts": 6.133333333333334
+          },
+          "block_301": {
+            "credits": 146.2,
+            "n": 100,
+            "premium_pct": 23.1,
+            "success_pct": 54.9,
+            "timeouts": 32.2
+          },
+          "block_401": {
+            "credits": 149.13333333333333,
+            "n": 100,
+            "premium_pct": 24.566666666666666,
+            "success_pct": 55.06666666666667,
+            "timeouts": 31.466666666666665
+          },
+          "block_501": {
+            "credits": 146.06666666666666,
+            "n": 100,
+            "premium_pct": 23.033333333333335,
+            "success_pct": 53.86666666666667,
+            "timeouts": 32.833333333333336
+          },
+          "block_601": {
+            "credits": 143.73333333333332,
+            "n": 100,
+            "premium_pct": 21.866666666666667,
+            "success_pct": 52.666666666666664,
+            "timeouts": 33.3
+          },
+          "block_701": {
+            "credits": 134.2,
+            "n": 100,
+            "premium_pct": 17.1,
+            "success_pct": 44.06666666666667,
+            "timeouts": 46.266666666666666
+          },
+          "block_801": {
+            "credits": 117.06666666666666,
+            "n": 100,
+            "premium_pct": 8.533333333333333,
+            "success_pct": 44.2,
+            "timeouts": 46.9
+          },
+          "block_901": {
+            "credits": 114.86666666666666,
+            "n": 100,
+            "premium_pct": 7.433333333333334,
+            "success_pct": 45.3,
+            "timeouts": 45.766666666666666
+          },
+          "first_50": {
+            "credits": 74.66666666666667,
+            "n": 50,
+            "premium_pct": 24.666666666666668,
+            "success_pct": 57.733333333333334,
+            "timeouts": 14.966666666666667
+          },
+          "middle": {
+            "credits": 827,
+            "n": 717,
+            "premium_pct": 7.670850767085077,
+            "success_pct": 44.63040446304045,
+            "timeouts": 333.43333333333334
+          },
+          "overall": {
+            "credits": 3437.4,
+            "n": 2150,
+            "premium_pct": 29.93953488372093,
+            "success_pct": 53.81395348837209,
+            "timeouts": 714.3333333333334
+          },
+          "restart_50": {
+            "credits": 57.2,
+            "n": 50,
+            "premium_pct": 7.2,
+            "success_pct": 48.266666666666666,
+            "timeouts": 19.766666666666666
+          }
+        },
+        "exploring": {
+          "after": {
+            "credits": 1212.5333333333333,
+            "n": 717,
+            "premium_pct": 34.556020455602045,
+            "success_pct": 58.675034867503484,
+            "timeouts": 190.7
+          },
+          "before": {
+            "credits": 1096.6666666666667,
+            "n": 716,
+            "premium_pct": 26.5828677839851,
+            "success_pct": 55.754189944134076,
+            "timeouts": 215.66666666666666
+          },
+          "block_1": {
+            "credits": 150.93333333333334,
+            "n": 100,
+            "premium_pct": 25.466666666666665,
+            "success_pct": 56.833333333333336,
+            "timeouts": 30.1
+          },
+          "block_1001": {
+            "credits": 160.4,
+            "n": 100,
+            "premium_pct": 30.2,
+            "success_pct": 37.0,
+            "timeouts": 56.666666666666664
+          },
+          "block_101": {
+            "credits": 151.4,
+            "n": 100,
+            "premium_pct": 25.7,
+            "success_pct": 56.833333333333336,
+            "timeouts": 29.466666666666665
+          },
+          "block_1101": {
+            "credits": 156.86666666666667,
+            "n": 100,
+            "premium_pct": 28.433333333333334,
+            "success_pct": 38.53333333333333,
+            "timeouts": 54.8
+          },
+          "block_1201": {
+            "credits": 159.33333333333334,
+            "n": 100,
+            "premium_pct": 29.666666666666668,
+            "success_pct": 37.96666666666667,
+            "timeouts": 54.86666666666667
+          },
+          "block_1301": {
+            "credits": 158.06666666666666,
+            "n": 100,
+            "premium_pct": 29.033333333333335,
+            "success_pct": 38.333333333333336,
+            "timeouts": 55.166666666666664
+          },
+          "block_1401": {
+            "credits": 162.6,
+            "n": 100,
+            "premium_pct": 31.3,
+            "success_pct": 50.3,
+            "timeouts": 37.8
+          },
+          "block_1501": {
+            "credits": 162.26666666666668,
+            "n": 100,
+            "premium_pct": 31.133333333333333,
+            "success_pct": 58.9,
+            "timeouts": 27.333333333333332
+          },
+          "block_1601": {
+            "credits": 164,
+            "n": 100,
+            "premium_pct": 32.0,
+            "success_pct": 57.96666666666667,
+            "timeouts": 26.8
+          },
+          "block_1701": {
+            "credits": 163.06666666666666,
+            "n": 100,
+            "premium_pct": 31.533333333333335,
+            "success_pct": 57.9,
+            "timeouts": 27.133333333333333
+          },
+          "block_1801": {
+            "credits": 166.26666666666668,
+            "n": 100,
+            "premium_pct": 33.13333333333333,
+            "success_pct": 59.06666666666667,
+            "timeouts": 26.633333333333333
+          },
+          "block_1901": {
+            "credits": 172.6,
+            "n": 100,
+            "premium_pct": 36.3,
+            "success_pct": 59.266666666666666,
+            "timeouts": 26.033333333333335
+          },
+          "block_2001": {
+            "credits": 181.33333333333334,
+            "n": 100,
+            "premium_pct": 40.666666666666664,
+            "success_pct": 59.4,
+            "timeouts": 24.933333333333334
+          },
+          "block_201": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 55.733333333333334,
+            "timeouts": 29.633333333333333
+          },
+          "block_2101": {
+            "credits": 94,
+            "n": 50,
+            "premium_pct": 44.0,
+            "success_pct": 60.4,
+            "timeouts": 12.566666666666666
+          },
+          "block_301": {
+            "credits": 154.2,
+            "n": 100,
+            "premium_pct": 27.1,
+            "success_pct": 55.93333333333333,
+            "timeouts": 30.233333333333334
+          },
+          "block_401": {
+            "credits": 153.6,
+            "n": 100,
+            "premium_pct": 26.8,
+            "success_pct": 55.766666666666666,
+            "timeouts": 29.766666666666666
+          },
+          "block_501": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 54.6,
+            "timeouts": 30.966666666666665
+          },
+          "block_601": {
+            "credits": 154.06666666666666,
+            "n": 100,
+            "premium_pct": 27.033333333333335,
+            "success_pct": 54.666666666666664,
+            "timeouts": 30.6
+          },
+          "block_701": {
+            "credits": 159.06666666666666,
+            "n": 100,
+            "premium_pct": 29.533333333333335,
+            "success_pct": 41.7,
+            "timeouts": 49.86666666666667
+          },
+          "block_801": {
+            "credits": 152.86666666666667,
+            "n": 100,
+            "premium_pct": 26.433333333333334,
+            "success_pct": 38.8,
+            "timeouts": 53.63333333333333
+          },
+          "block_901": {
+            "credits": 156.66666666666666,
+            "n": 100,
+            "premium_pct": 28.333333333333332,
+            "success_pct": 38.96666666666667,
+            "timeouts": 53.666666666666664
+          },
+          "first_50": {
+            "credits": 75.2,
+            "n": 50,
+            "premium_pct": 25.2,
+            "success_pct": 57.46666666666667,
+            "timeouts": 14.866666666666667
+          },
+          "middle": {
+            "credits": 1130.8,
+            "n": 717,
+            "premium_pct": 28.85634588563459,
+            "success_pct": 38.321710832171085,
+            "timeouts": 392.3
+          },
+          "overall": {
+            "credits": 3440,
+            "n": 2150,
+            "premium_pct": 30.0,
+            "success_pct": 50.91472868217054,
+            "timeouts": 798.6666666666666
+          },
+          "restart_50": {
+            "credits": 82.06666666666666,
+            "n": 50,
+            "premium_pct": 32.06666666666667,
+            "success_pct": 56.06666666666667,
+            "timeouts": 14.633333333333333
+          }
+        },
+        "frozen": {
+          "after": {
+            "credits": 1215.2666666666667,
+            "n": 717,
+            "premium_pct": 34.746629474662946,
+            "success_pct": 58.865643886564385,
+            "timeouts": 188.13333333333333
+          },
+          "before": {
+            "credits": 1093.5333333333333,
+            "n": 716,
+            "premium_pct": 26.36405959031657,
+            "success_pct": 55.88919925512104,
+            "timeouts": 214.5
+          },
+          "block_1": {
+            "credits": 150.8,
+            "n": 100,
+            "premium_pct": 25.4,
+            "success_pct": 57.13333333333333,
+            "timeouts": 29.966666666666665
+          },
+          "block_1001": {
+            "credits": 160.46666666666667,
+            "n": 100,
+            "premium_pct": 30.233333333333334,
+            "success_pct": 37.333333333333336,
+            "timeouts": 56.3
+          },
+          "block_101": {
+            "credits": 150.8,
+            "n": 100,
+            "premium_pct": 25.4,
+            "success_pct": 56.9,
+            "timeouts": 29.333333333333332
+          },
+          "block_1101": {
+            "credits": 157.06666666666666,
+            "n": 100,
+            "premium_pct": 28.533333333333335,
+            "success_pct": 38.733333333333334,
+            "timeouts": 54.666666666666664
+          },
+          "block_1201": {
+            "credits": 159.06666666666666,
+            "n": 100,
+            "premium_pct": 29.533333333333335,
+            "success_pct": 38.46666666666667,
+            "timeouts": 54.4
+          },
+          "block_1301": {
+            "credits": 158.6,
+            "n": 100,
+            "premium_pct": 29.3,
+            "success_pct": 38.56666666666667,
+            "timeouts": 54.93333333333333
+          },
+          "block_1401": {
+            "credits": 163.26666666666668,
+            "n": 100,
+            "premium_pct": 31.633333333333333,
+            "success_pct": 50.666666666666664,
+            "timeouts": 37.43333333333333
+          },
+          "block_1501": {
+            "credits": 161.8,
+            "n": 100,
+            "premium_pct": 30.9,
+            "success_pct": 58.96666666666667,
+            "timeouts": 27.133333333333333
+          },
+          "block_1601": {
+            "credits": 163.93333333333334,
+            "n": 100,
+            "premium_pct": 31.966666666666665,
+            "success_pct": 58.06666666666667,
+            "timeouts": 26.6
+          },
+          "block_1701": {
+            "credits": 164.6,
+            "n": 100,
+            "premium_pct": 32.3,
+            "success_pct": 58.333333333333336,
+            "timeouts": 26.466666666666665
+          },
+          "block_1801": {
+            "credits": 166.4,
+            "n": 100,
+            "premium_pct": 33.2,
+            "success_pct": 59.03333333333333,
+            "timeouts": 26.333333333333332
+          },
+          "block_1901": {
+            "credits": 172.26666666666668,
+            "n": 100,
+            "premium_pct": 36.13333333333333,
+            "success_pct": 59.46666666666667,
+            "timeouts": 25.666666666666668
+          },
+          "block_2001": {
+            "credits": 182,
+            "n": 100,
+            "premium_pct": 41.0,
+            "success_pct": 59.5,
+            "timeouts": 24.766666666666666
+          },
+          "block_201": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 55.733333333333334,
+            "timeouts": 29.433333333333334
+          },
+          "block_2101": {
+            "credits": 94.73333333333333,
+            "n": 50,
+            "premium_pct": 44.733333333333334,
+            "success_pct": 60.8,
+            "timeouts": 12.2
+          },
+          "block_301": {
+            "credits": 153.8,
+            "n": 100,
+            "premium_pct": 26.9,
+            "success_pct": 56.0,
+            "timeouts": 30.1
+          },
+          "block_401": {
+            "credits": 152.93333333333334,
+            "n": 100,
+            "premium_pct": 26.466666666666665,
+            "success_pct": 55.93333333333333,
+            "timeouts": 29.5
+          },
+          "block_501": {
+            "credits": 153,
+            "n": 100,
+            "premium_pct": 26.5,
+            "success_pct": 54.766666666666666,
+            "timeouts": 30.7
+          },
+          "block_601": {
+            "credits": 153.26666666666668,
+            "n": 100,
+            "premium_pct": 26.633333333333333,
+            "success_pct": 54.766666666666666,
+            "timeouts": 30.666666666666668
+          },
+          "block_701": {
+            "credits": 158.4,
+            "n": 100,
+            "premium_pct": 29.2,
+            "success_pct": 42.03333333333333,
+            "timeouts": 49.36666666666667
+          },
+          "block_801": {
+            "credits": 153.33333333333334,
+            "n": 100,
+            "premium_pct": 26.666666666666668,
+            "success_pct": 38.9,
+            "timeouts": 53.53333333333333
+          },
+          "block_901": {
+            "credits": 156.26666666666668,
+            "n": 100,
+            "premium_pct": 28.133333333333333,
+            "success_pct": 39.266666666666666,
+            "timeouts": 53.4
+          },
+          "first_50": {
+            "credits": 74.93333333333334,
+            "n": 50,
+            "premium_pct": 24.933333333333334,
+            "success_pct": 57.8,
+            "timeouts": 14.833333333333334
+          },
+          "middle": {
+            "credits": 1131.2,
+            "n": 717,
+            "premium_pct": 28.884239888423988,
+            "success_pct": 38.596001859600186,
+            "timeouts": 390.26666666666665
+          },
+          "overall": {
+            "credits": 3440,
+            "n": 2150,
+            "premium_pct": 30.0,
+            "success_pct": 51.11472868217054,
+            "timeouts": 792.9
+          },
+          "restart_50": {
+            "credits": 82.46666666666667,
+            "n": 50,
+            "premium_pct": 32.46666666666667,
+            "success_pct": 56.46666666666667,
+            "timeouts": 14.5
+          }
+        },
+        "thompson": {
+          "after": {
+            "credits": 1553.2,
+            "n": 717,
+            "premium_pct": 58.31241283124128,
+            "success_pct": 60.3765690376569,
+            "timeouts": 167.03333333333333
+          },
+          "before": {
+            "credits": 971.2,
+            "n": 716,
+            "premium_pct": 17.821229050279328,
+            "success_pct": 51.22905027932961,
+            "timeouts": 267.3
+          },
+          "block_1": {
+            "credits": 149.66666666666666,
+            "n": 100,
+            "premium_pct": 24.833333333333332,
+            "success_pct": 54.7,
+            "timeouts": 34.43333333333333
+          },
+          "block_1001": {
+            "credits": 106.53333333333333,
+            "n": 100,
+            "premium_pct": 3.2666666666666666,
+            "success_pct": 45.5,
+            "timeouts": 45.666666666666664
+          },
+          "block_101": {
+            "credits": 144.73333333333332,
+            "n": 100,
+            "premium_pct": 22.366666666666667,
+            "success_pct": 52.333333333333336,
+            "timeouts": 35.43333333333333
+          },
+          "block_1101": {
+            "credits": 106.73333333333333,
+            "n": 100,
+            "premium_pct": 3.3666666666666667,
+            "success_pct": 44.833333333333336,
+            "timeouts": 46.6
+          },
+          "block_1201": {
+            "credits": 106.46666666666667,
+            "n": 100,
+            "premium_pct": 3.2333333333333334,
+            "success_pct": 45.733333333333334,
+            "timeouts": 44.86666666666667
+          },
+          "block_1301": {
+            "credits": 106.4,
+            "n": 100,
+            "premium_pct": 3.2,
+            "success_pct": 46.13333333333333,
+            "timeouts": 45.43333333333333
+          },
+          "block_1401": {
+            "credits": 112.2,
+            "n": 100,
+            "premium_pct": 6.1,
+            "success_pct": 46.43333333333333,
+            "timeouts": 43.06666666666667
+          },
+          "block_1501": {
+            "credits": 128.93333333333334,
+            "n": 100,
+            "premium_pct": 14.466666666666667,
+            "success_pct": 51.63333333333333,
+            "timeouts": 36.666666666666664
+          },
+          "block_1601": {
+            "credits": 168.53333333333333,
+            "n": 100,
+            "premium_pct": 34.266666666666666,
+            "success_pct": 55.53333333333333,
+            "timeouts": 29.9
+          },
+          "block_1701": {
+            "credits": 217.66666666666666,
+            "n": 100,
+            "premium_pct": 58.833333333333336,
+            "success_pct": 60.733333333333334,
+            "timeouts": 22.966666666666665
+          },
+          "block_1801": {
+            "credits": 259.1333333333333,
+            "n": 100,
+            "premium_pct": 79.56666666666666,
+            "success_pct": 65.4,
+            "timeouts": 16.8
+          },
+          "block_1901": {
+            "credits": 277.3333333333333,
+            "n": 100,
+            "premium_pct": 88.66666666666667,
+            "success_pct": 67.5,
+            "timeouts": 13.433333333333334
+          },
+          "block_2001": {
+            "credits": 283.6,
+            "n": 100,
+            "premium_pct": 91.8,
+            "success_pct": 66.63333333333334,
+            "timeouts": 12.833333333333334
+          },
+          "block_201": {
+            "credits": 131.8,
+            "n": 100,
+            "premium_pct": 15.9,
+            "success_pct": 50.9,
+            "timeouts": 37.833333333333336
+          },
+          "block_2101": {
+            "credits": 141.66666666666666,
+            "n": 50,
+            "premium_pct": 91.66666666666667,
+            "success_pct": 66.86666666666666,
+            "timeouts": 6.8
+          },
+          "block_301": {
+            "credits": 132.4,
+            "n": 100,
+            "premium_pct": 16.2,
+            "success_pct": 50.7,
+            "timeouts": 37.7
+          },
+          "block_401": {
+            "credits": 133.26666666666668,
+            "n": 100,
+            "premium_pct": 16.633333333333333,
+            "success_pct": 50.666666666666664,
+            "timeouts": 37.56666666666667
+          },
+          "block_501": {
+            "credits": 128.8,
+            "n": 100,
+            "premium_pct": 14.4,
+            "success_pct": 50.266666666666666,
+            "timeouts": 38.766666666666666
+          },
+          "block_601": {
+            "credits": 129.4,
+            "n": 100,
+            "premium_pct": 14.7,
+            "success_pct": 49.7,
+            "timeouts": 39
+          },
+          "block_701": {
+            "credits": 120,
+            "n": 100,
+            "premium_pct": 10.0,
+            "success_pct": 43.6,
+            "timeouts": 46.233333333333334
+          },
+          "block_801": {
+            "credits": 108.53333333333333,
+            "n": 100,
+            "premium_pct": 4.266666666666667,
+            "success_pct": 44.56666666666667,
+            "timeouts": 46.2
+          },
+          "block_901": {
+            "credits": 108.66666666666667,
+            "n": 100,
+            "premium_pct": 4.333333333333333,
+            "success_pct": 44.8,
+            "timeouts": 46.36666666666667
+          },
+          "first_50": {
+            "credits": 75.8,
+            "n": 50,
+            "premium_pct": 25.8,
+            "success_pct": 55.666666666666664,
+            "timeouts": 16.7
+          },
+          "middle": {
+            "credits": 778.0666666666667,
+            "n": 717,
+            "premium_pct": 4.258484425848443,
+            "success_pct": 44.913993491399346,
+            "timeouts": 330.23333333333335
+          },
+          "overall": {
+            "credits": 3302.4666666666667,
+            "n": 2150,
+            "premium_pct": 26.8015503875969,
+            "success_pct": 52.17364341085271,
+            "timeouts": 764.5666666666667
+          },
+          "restart_50": {
+            "credits": 56.733333333333334,
+            "n": 50,
+            "premium_pct": 6.733333333333333,
+            "success_pct": 47.46666666666667,
+            "timeouts": 20.766666666666666
+          }
+        }
+      },
+      "slow_sparse": {
+        "adaptive": {
+          "after": {
+            "credits": 1357.8,
+            "n": 717,
+            "premium_pct": 44.68619246861925,
+            "success_pct": 59.38633193863319,
+            "timeouts": 180.3
+          },
+          "before": {
+            "credits": 1106.1333333333334,
+            "n": 716,
+            "premium_pct": 27.243947858473,
+            "success_pct": 55.90316573556797,
+            "timeouts": 215.8
+          },
+          "block_1": {
+            "credits": 151.06666666666666,
+            "n": 100,
+            "premium_pct": 25.533333333333335,
+            "success_pct": 56.666666666666664,
+            "timeouts": 30.166666666666668
+          },
+          "block_1001": {
+            "credits": 130,
+            "n": 100,
+            "premium_pct": 15.0,
+            "success_pct": 41.9,
+            "timeouts": 50.3
+          },
+          "block_101": {
+            "credits": 154.33333333333334,
+            "n": 100,
+            "premium_pct": 27.166666666666668,
+            "success_pct": 57.4,
+            "timeouts": 29.066666666666666
+          },
+          "block_1101": {
+            "credits": 128.06666666666666,
+            "n": 100,
+            "premium_pct": 14.033333333333333,
+            "success_pct": 42.63333333333333,
+            "timeouts": 49.333333333333336
+          },
+          "block_1201": {
+            "credits": 125.4,
+            "n": 100,
+            "premium_pct": 12.7,
+            "success_pct": 43.4,
+            "timeouts": 48.13333333333333
+          },
+          "block_1301": {
+            "credits": 122.4,
+            "n": 100,
+            "premium_pct": 11.2,
+            "success_pct": 43.46666666666667,
+            "timeouts": 48.7
+          },
+          "block_1401": {
+            "credits": 126.13333333333334,
+            "n": 100,
+            "premium_pct": 13.066666666666666,
+            "success_pct": 48.3,
+            "timeouts": 40.266666666666666
+          },
+          "block_1501": {
+            "credits": 135.4,
+            "n": 100,
+            "premium_pct": 17.7,
+            "success_pct": 54.766666666666666,
+            "timeouts": 33
+          },
+          "block_1601": {
+            "credits": 141.26666666666668,
+            "n": 100,
+            "premium_pct": 20.633333333333333,
+            "success_pct": 54.1,
+            "timeouts": 32.1
+          },
+          "block_1701": {
+            "credits": 153.26666666666668,
+            "n": 100,
+            "premium_pct": 26.633333333333333,
+            "success_pct": 55.766666666666666,
+            "timeouts": 29.9
+          },
+          "block_1801": {
+            "credits": 184.86666666666667,
+            "n": 100,
+            "premium_pct": 42.43333333333333,
+            "success_pct": 60.7,
+            "timeouts": 24.166666666666668
+          },
+          "block_1901": {
+            "credits": 239.66666666666666,
+            "n": 100,
+            "premium_pct": 69.83333333333333,
+            "success_pct": 65.23333333333333,
+            "timeouts": 17.6
+          },
+          "block_2001": {
+            "credits": 276.8666666666667,
+            "n": 100,
+            "premium_pct": 88.43333333333334,
+            "success_pct": 67.06666666666666,
+            "timeouts": 13.2
+          },
+          "block_201": {
+            "credits": 156.93333333333334,
+            "n": 100,
+            "premium_pct": 28.466666666666665,
+            "success_pct": 56.3,
+            "timeouts": 29.066666666666666
+          },
+          "block_2101": {
+            "credits": 141.86666666666667,
+            "n": 50,
+            "premium_pct": 91.86666666666666,
+            "success_pct": 67.8,
+            "timeouts": 6.2
+          },
+          "block_301": {
+            "credits": 155.4,
+            "n": 100,
+            "premium_pct": 27.7,
+            "success_pct": 55.9,
+            "timeouts": 30.3
+          },
+          "block_401": {
+            "credits": 155.66666666666666,
+            "n": 100,
+            "premium_pct": 27.833333333333332,
+            "success_pct": 56.3,
+            "timeouts": 29.5
+          },
+          "block_501": {
+            "credits": 152.53333333333333,
+            "n": 100,
+            "premium_pct": 26.266666666666666,
+            "success_pct": 54.63333333333333,
+            "timeouts": 31.366666666666667
+          },
+          "block_601": {
+            "credits": 153.73333333333332,
+            "n": 100,
+            "premium_pct": 26.866666666666667,
+            "success_pct": 54.2,
+            "timeouts": 31.466666666666665
+          },
+          "block_701": {
+            "credits": 155.53333333333333,
+            "n": 100,
+            "premium_pct": 27.766666666666666,
+            "success_pct": 41.766666666666666,
+            "timeouts": 49.53333333333333
+          },
+          "block_801": {
+            "credits": 138.4,
+            "n": 100,
+            "premium_pct": 19.2,
+            "success_pct": 40.266666666666666,
+            "timeouts": 51.63333333333333
+          },
+          "block_901": {
+            "credits": 134.26666666666668,
+            "n": 100,
+            "premium_pct": 17.133333333333333,
+            "success_pct": 42.46666666666667,
+            "timeouts": 49.3
+          },
+          "first_50": {
+            "credits": 75,
+            "n": 50,
+            "premium_pct": 25.0,
+            "success_pct": 57.266666666666666,
+            "timeouts": 14.966666666666667
+          },
+          "middle": {
+            "credits": 949.1333333333333,
+            "n": 717,
+            "premium_pct": 16.187819618781962,
+            "success_pct": 41.98977219897722,
+            "timeouts": 358.2
+          },
+          "overall": {
+            "credits": 3413.0666666666666,
+            "n": 2150,
+            "premium_pct": 29.37364341085271,
+            "success_pct": 52.42480620155039,
+            "timeouts": 754.3
+          },
+          "restart_50": {
+            "credits": 63,
+            "n": 50,
+            "premium_pct": 13.0,
+            "success_pct": 50.266666666666666,
+            "timeouts": 18.366666666666667
+          }
+        },
+        "exploring": {
+          "after": {
+            "credits": 1212.5333333333333,
+            "n": 717,
+            "premium_pct": 34.556020455602045,
+            "success_pct": 58.675034867503484,
+            "timeouts": 190.7
+          },
+          "before": {
+            "credits": 1096.6666666666667,
+            "n": 716,
+            "premium_pct": 26.5828677839851,
+            "success_pct": 55.754189944134076,
+            "timeouts": 215.66666666666666
+          },
+          "block_1": {
+            "credits": 150.93333333333334,
+            "n": 100,
+            "premium_pct": 25.466666666666665,
+            "success_pct": 56.833333333333336,
+            "timeouts": 30.1
+          },
+          "block_1001": {
+            "credits": 160.4,
+            "n": 100,
+            "premium_pct": 30.2,
+            "success_pct": 37.0,
+            "timeouts": 56.666666666666664
+          },
+          "block_101": {
+            "credits": 151.4,
+            "n": 100,
+            "premium_pct": 25.7,
+            "success_pct": 56.833333333333336,
+            "timeouts": 29.466666666666665
+          },
+          "block_1101": {
+            "credits": 156.86666666666667,
+            "n": 100,
+            "premium_pct": 28.433333333333334,
+            "success_pct": 38.53333333333333,
+            "timeouts": 54.8
+          },
+          "block_1201": {
+            "credits": 159.33333333333334,
+            "n": 100,
+            "premium_pct": 29.666666666666668,
+            "success_pct": 37.96666666666667,
+            "timeouts": 54.86666666666667
+          },
+          "block_1301": {
+            "credits": 158.06666666666666,
+            "n": 100,
+            "premium_pct": 29.033333333333335,
+            "success_pct": 38.333333333333336,
+            "timeouts": 55.166666666666664
+          },
+          "block_1401": {
+            "credits": 162.6,
+            "n": 100,
+            "premium_pct": 31.3,
+            "success_pct": 50.3,
+            "timeouts": 37.8
+          },
+          "block_1501": {
+            "credits": 162.26666666666668,
+            "n": 100,
+            "premium_pct": 31.133333333333333,
+            "success_pct": 58.9,
+            "timeouts": 27.333333333333332
+          },
+          "block_1601": {
+            "credits": 164,
+            "n": 100,
+            "premium_pct": 32.0,
+            "success_pct": 57.96666666666667,
+            "timeouts": 26.8
+          },
+          "block_1701": {
+            "credits": 163.06666666666666,
+            "n": 100,
+            "premium_pct": 31.533333333333335,
+            "success_pct": 57.9,
+            "timeouts": 27.133333333333333
+          },
+          "block_1801": {
+            "credits": 166.26666666666668,
+            "n": 100,
+            "premium_pct": 33.13333333333333,
+            "success_pct": 59.06666666666667,
+            "timeouts": 26.633333333333333
+          },
+          "block_1901": {
+            "credits": 172.6,
+            "n": 100,
+            "premium_pct": 36.3,
+            "success_pct": 59.266666666666666,
+            "timeouts": 26.033333333333335
+          },
+          "block_2001": {
+            "credits": 181.33333333333334,
+            "n": 100,
+            "premium_pct": 40.666666666666664,
+            "success_pct": 59.4,
+            "timeouts": 24.933333333333334
+          },
+          "block_201": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 55.733333333333334,
+            "timeouts": 29.633333333333333
+          },
+          "block_2101": {
+            "credits": 94,
+            "n": 50,
+            "premium_pct": 44.0,
+            "success_pct": 60.4,
+            "timeouts": 12.566666666666666
+          },
+          "block_301": {
+            "credits": 154.2,
+            "n": 100,
+            "premium_pct": 27.1,
+            "success_pct": 55.93333333333333,
+            "timeouts": 30.233333333333334
+          },
+          "block_401": {
+            "credits": 153.6,
+            "n": 100,
+            "premium_pct": 26.8,
+            "success_pct": 55.766666666666666,
+            "timeouts": 29.766666666666666
+          },
+          "block_501": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 54.6,
+            "timeouts": 30.966666666666665
+          },
+          "block_601": {
+            "credits": 154.06666666666666,
+            "n": 100,
+            "premium_pct": 27.033333333333335,
+            "success_pct": 54.666666666666664,
+            "timeouts": 30.6
+          },
+          "block_701": {
+            "credits": 159.06666666666666,
+            "n": 100,
+            "premium_pct": 29.533333333333335,
+            "success_pct": 41.7,
+            "timeouts": 49.86666666666667
+          },
+          "block_801": {
+            "credits": 152.86666666666667,
+            "n": 100,
+            "premium_pct": 26.433333333333334,
+            "success_pct": 38.8,
+            "timeouts": 53.63333333333333
+          },
+          "block_901": {
+            "credits": 156.66666666666666,
+            "n": 100,
+            "premium_pct": 28.333333333333332,
+            "success_pct": 38.96666666666667,
+            "timeouts": 53.666666666666664
+          },
+          "first_50": {
+            "credits": 75.2,
+            "n": 50,
+            "premium_pct": 25.2,
+            "success_pct": 57.46666666666667,
+            "timeouts": 14.866666666666667
+          },
+          "middle": {
+            "credits": 1130.8,
+            "n": 717,
+            "premium_pct": 28.85634588563459,
+            "success_pct": 38.321710832171085,
+            "timeouts": 392.3
+          },
+          "overall": {
+            "credits": 3440,
+            "n": 2150,
+            "premium_pct": 30.0,
+            "success_pct": 50.91472868217054,
+            "timeouts": 798.6666666666666
+          },
+          "restart_50": {
+            "credits": 82.06666666666666,
+            "n": 50,
+            "premium_pct": 32.06666666666667,
+            "success_pct": 56.06666666666667,
+            "timeouts": 14.633333333333333
+          }
+        },
+        "frozen": {
+          "after": {
+            "credits": 1215.2666666666667,
+            "n": 717,
+            "premium_pct": 34.746629474662946,
+            "success_pct": 58.865643886564385,
+            "timeouts": 188.13333333333333
+          },
+          "before": {
+            "credits": 1093.5333333333333,
+            "n": 716,
+            "premium_pct": 26.36405959031657,
+            "success_pct": 55.88919925512104,
+            "timeouts": 214.5
+          },
+          "block_1": {
+            "credits": 150.8,
+            "n": 100,
+            "premium_pct": 25.4,
+            "success_pct": 57.13333333333333,
+            "timeouts": 29.966666666666665
+          },
+          "block_1001": {
+            "credits": 160.46666666666667,
+            "n": 100,
+            "premium_pct": 30.233333333333334,
+            "success_pct": 37.333333333333336,
+            "timeouts": 56.3
+          },
+          "block_101": {
+            "credits": 150.8,
+            "n": 100,
+            "premium_pct": 25.4,
+            "success_pct": 56.9,
+            "timeouts": 29.333333333333332
+          },
+          "block_1101": {
+            "credits": 157.06666666666666,
+            "n": 100,
+            "premium_pct": 28.533333333333335,
+            "success_pct": 38.733333333333334,
+            "timeouts": 54.666666666666664
+          },
+          "block_1201": {
+            "credits": 159.06666666666666,
+            "n": 100,
+            "premium_pct": 29.533333333333335,
+            "success_pct": 38.46666666666667,
+            "timeouts": 54.4
+          },
+          "block_1301": {
+            "credits": 158.6,
+            "n": 100,
+            "premium_pct": 29.3,
+            "success_pct": 38.56666666666667,
+            "timeouts": 54.93333333333333
+          },
+          "block_1401": {
+            "credits": 163.26666666666668,
+            "n": 100,
+            "premium_pct": 31.633333333333333,
+            "success_pct": 50.666666666666664,
+            "timeouts": 37.43333333333333
+          },
+          "block_1501": {
+            "credits": 161.8,
+            "n": 100,
+            "premium_pct": 30.9,
+            "success_pct": 58.96666666666667,
+            "timeouts": 27.133333333333333
+          },
+          "block_1601": {
+            "credits": 163.93333333333334,
+            "n": 100,
+            "premium_pct": 31.966666666666665,
+            "success_pct": 58.06666666666667,
+            "timeouts": 26.6
+          },
+          "block_1701": {
+            "credits": 164.6,
+            "n": 100,
+            "premium_pct": 32.3,
+            "success_pct": 58.333333333333336,
+            "timeouts": 26.466666666666665
+          },
+          "block_1801": {
+            "credits": 166.4,
+            "n": 100,
+            "premium_pct": 33.2,
+            "success_pct": 59.03333333333333,
+            "timeouts": 26.333333333333332
+          },
+          "block_1901": {
+            "credits": 172.26666666666668,
+            "n": 100,
+            "premium_pct": 36.13333333333333,
+            "success_pct": 59.46666666666667,
+            "timeouts": 25.666666666666668
+          },
+          "block_2001": {
+            "credits": 182,
+            "n": 100,
+            "premium_pct": 41.0,
+            "success_pct": 59.5,
+            "timeouts": 24.766666666666666
+          },
+          "block_201": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 55.733333333333334,
+            "timeouts": 29.433333333333334
+          },
+          "block_2101": {
+            "credits": 94.73333333333333,
+            "n": 50,
+            "premium_pct": 44.733333333333334,
+            "success_pct": 60.8,
+            "timeouts": 12.2
+          },
+          "block_301": {
+            "credits": 153.8,
+            "n": 100,
+            "premium_pct": 26.9,
+            "success_pct": 56.0,
+            "timeouts": 30.1
+          },
+          "block_401": {
+            "credits": 152.93333333333334,
+            "n": 100,
+            "premium_pct": 26.466666666666665,
+            "success_pct": 55.93333333333333,
+            "timeouts": 29.5
+          },
+          "block_501": {
+            "credits": 153,
+            "n": 100,
+            "premium_pct": 26.5,
+            "success_pct": 54.766666666666666,
+            "timeouts": 30.7
+          },
+          "block_601": {
+            "credits": 153.26666666666668,
+            "n": 100,
+            "premium_pct": 26.633333333333333,
+            "success_pct": 54.766666666666666,
+            "timeouts": 30.666666666666668
+          },
+          "block_701": {
+            "credits": 158.4,
+            "n": 100,
+            "premium_pct": 29.2,
+            "success_pct": 42.03333333333333,
+            "timeouts": 49.36666666666667
+          },
+          "block_801": {
+            "credits": 153.33333333333334,
+            "n": 100,
+            "premium_pct": 26.666666666666668,
+            "success_pct": 38.9,
+            "timeouts": 53.53333333333333
+          },
+          "block_901": {
+            "credits": 156.26666666666668,
+            "n": 100,
+            "premium_pct": 28.133333333333333,
+            "success_pct": 39.266666666666666,
+            "timeouts": 53.4
+          },
+          "first_50": {
+            "credits": 74.93333333333334,
+            "n": 50,
+            "premium_pct": 24.933333333333334,
+            "success_pct": 57.8,
+            "timeouts": 14.833333333333334
+          },
+          "middle": {
+            "credits": 1131.2,
+            "n": 717,
+            "premium_pct": 28.884239888423988,
+            "success_pct": 38.596001859600186,
+            "timeouts": 390.26666666666665
+          },
+          "overall": {
+            "credits": 3440,
+            "n": 2150,
+            "premium_pct": 30.0,
+            "success_pct": 51.11472868217054,
+            "timeouts": 792.9
+          },
+          "restart_50": {
+            "credits": 82.46666666666667,
+            "n": 50,
+            "premium_pct": 32.46666666666667,
+            "success_pct": 56.46666666666667,
+            "timeouts": 14.5
+          }
+        },
+        "thompson": {
+          "after": {
+            "credits": 1305.2666666666667,
+            "n": 717,
+            "premium_pct": 41.02278010227801,
+            "success_pct": 56.59693165969317,
+            "timeouts": 206
+          },
+          "before": {
+            "credits": 1073.8666666666666,
+            "n": 716,
+            "premium_pct": 24.990689013035382,
+            "success_pct": 52.849162011173185,
+            "timeouts": 249.96666666666667
+          },
+          "block_1": {
+            "credits": 150.06666666666666,
+            "n": 100,
+            "premium_pct": 25.033333333333335,
+            "success_pct": 54.8,
+            "timeouts": 34.166666666666664
+          },
+          "block_1001": {
+            "credits": 112.13333333333334,
+            "n": 100,
+            "premium_pct": 6.066666666666666,
+            "success_pct": 44.266666666666666,
+            "timeouts": 47.13333333333333
+          },
+          "block_101": {
+            "credits": 157.86666666666667,
+            "n": 100,
+            "premium_pct": 28.933333333333334,
+            "success_pct": 54.2,
+            "timeouts": 32.96666666666667
+          },
+          "block_1101": {
+            "credits": 113.13333333333334,
+            "n": 100,
+            "premium_pct": 6.566666666666666,
+            "success_pct": 43.666666666666664,
+            "timeouts": 47.733333333333334
+          },
+          "block_1201": {
+            "credits": 112.13333333333334,
+            "n": 100,
+            "premium_pct": 6.066666666666666,
+            "success_pct": 44.56666666666667,
+            "timeouts": 46.4
+          },
+          "block_1301": {
+            "credits": 112.86666666666666,
+            "n": 100,
+            "premium_pct": 6.433333333333334,
+            "success_pct": 44.6,
+            "timeouts": 47.03333333333333
+          },
+          "block_1401": {
+            "credits": 115.73333333333333,
+            "n": 100,
+            "premium_pct": 7.866666666666666,
+            "success_pct": 46.6,
+            "timeouts": 42.666666666666664
+          },
+          "block_1501": {
+            "credits": 125.13333333333334,
+            "n": 100,
+            "premium_pct": 12.566666666666666,
+            "success_pct": 51.7,
+            "timeouts": 37.166666666666664
+          },
+          "block_1601": {
+            "credits": 144.73333333333332,
+            "n": 100,
+            "premium_pct": 22.366666666666667,
+            "success_pct": 53.166666666666664,
+            "timeouts": 33.9
+          },
+          "block_1701": {
+            "credits": 169.2,
+            "n": 100,
+            "premium_pct": 34.6,
+            "success_pct": 54.86666666666667,
+            "timeouts": 30.6
+          },
+          "block_1801": {
+            "credits": 198.6,
+            "n": 100,
+            "premium_pct": 49.3,
+            "success_pct": 58.1,
+            "timeouts": 26.566666666666666
+          },
+          "block_1901": {
+            "credits": 227.6,
+            "n": 100,
+            "premium_pct": 63.8,
+            "success_pct": 61.53333333333333,
+            "timeouts": 21.566666666666666
+          },
+          "block_2001": {
+            "credits": 238.53333333333333,
+            "n": 100,
+            "premium_pct": 69.26666666666667,
+            "success_pct": 62.733333333333334,
+            "timeouts": 19.7
+          },
+          "block_201": {
+            "credits": 150.93333333333334,
+            "n": 100,
+            "premium_pct": 25.466666666666665,
+            "success_pct": 52.666666666666664,
+            "timeouts": 34.8
+          },
+          "block_2101": {
+            "credits": 122.93333333333334,
+            "n": 50,
+            "premium_pct": 72.93333333333334,
+            "success_pct": 63.0,
+            "timeouts": 9.433333333333334
+          },
+          "block_301": {
+            "credits": 146.86666666666667,
+            "n": 100,
+            "premium_pct": 23.433333333333334,
+            "success_pct": 52.233333333333334,
+            "timeouts": 36.06666666666667
+          },
+          "block_401": {
+            "credits": 151.26666666666668,
+            "n": 100,
+            "premium_pct": 25.633333333333333,
+            "success_pct": 52.86666666666667,
+            "timeouts": 33.766666666666666
+          },
+          "block_501": {
+            "credits": 151,
+            "n": 100,
+            "premium_pct": 25.5,
+            "success_pct": 52.9,
+            "timeouts": 35.1
+          },
+          "block_601": {
+            "credits": 142.13333333333333,
+            "n": 100,
+            "premium_pct": 21.066666666666666,
+            "success_pct": 50.8,
+            "timeouts": 37.03333333333333
+          },
+          "block_701": {
+            "credits": 142.46666666666667,
+            "n": 100,
+            "premium_pct": 21.233333333333334,
+            "success_pct": 39.666666666666664,
+            "timeouts": 51.06666666666667
+          },
+          "block_801": {
+            "credits": 125.93333333333334,
+            "n": 100,
+            "premium_pct": 12.966666666666667,
+            "success_pct": 40.9,
+            "timeouts": 51
+          },
+          "block_901": {
+            "credits": 118.33333333333333,
+            "n": 100,
+            "premium_pct": 9.166666666666666,
+            "success_pct": 43.4,
+            "timeouts": 48.36666666666667
+          },
+          "first_50": {
+            "credits": 74.53333333333333,
+            "n": 50,
+            "premium_pct": 24.533333333333335,
+            "success_pct": 54.93333333333333,
+            "timeouts": 17.366666666666667
+          },
+          "middle": {
+            "credits": 850.4666666666667,
+            "n": 717,
+            "premium_pct": 9.307298930729893,
+            "success_pct": 42.89167828916783,
+            "timeouts": 348.26666666666665
+          },
+          "overall": {
+            "credits": 3229.6,
+            "n": 2150,
+            "premium_pct": 25.106976744186046,
+            "success_pct": 50.778294573643414,
+            "timeouts": 804.2333333333333
+          },
+          "restart_50": {
+            "credits": 58.53333333333333,
+            "n": 50,
+            "premium_pct": 8.533333333333333,
+            "success_pct": 47.6,
+            "timeouts": 20.366666666666667
+          }
+        }
+      },
+      "stable": {
+        "adaptive": {
+          "after": {
+            "credits": 1276.8666666666666,
+            "n": 717,
+            "premium_pct": 39.04230590423059,
+            "success_pct": 59.418874941887495,
+            "timeouts": 185.03333333333333
+          },
+          "before": {
+            "credits": 1059.5333333333333,
+            "n": 716,
+            "premium_pct": 23.98975791433892,
+            "success_pct": 55.02793296089386,
+            "timeouts": 225.86666666666667
+          },
+          "block_1": {
+            "credits": 150.4,
+            "n": 100,
+            "premium_pct": 25.2,
+            "success_pct": 57.06666666666667,
+            "timeouts": 30.133333333333333
+          },
+          "block_1001": {
+            "credits": 157.73333333333332,
+            "n": 100,
+            "premium_pct": 28.866666666666667,
+            "success_pct": 55.03333333333333,
+            "timeouts": 31.366666666666667
+          },
+          "block_101": {
+            "credits": 152.6,
+            "n": 100,
+            "premium_pct": 26.3,
+            "success_pct": 57.2,
+            "timeouts": 29.366666666666667
+          },
+          "block_1101": {
+            "credits": 152.66666666666666,
+            "n": 100,
+            "premium_pct": 26.333333333333332,
+            "success_pct": 55.166666666666664,
+            "timeouts": 31.866666666666667
+          },
+          "block_1201": {
+            "credits": 155.6,
+            "n": 100,
+            "premium_pct": 27.8,
+            "success_pct": 56.666666666666664,
+            "timeouts": 29.766666666666666
+          },
+          "block_1301": {
+            "credits": 156.66666666666666,
+            "n": 100,
+            "premium_pct": 28.333333333333332,
+            "success_pct": 56.2,
+            "timeouts": 30.533333333333335
+          },
+          "block_1401": {
+            "credits": 165.26666666666668,
+            "n": 100,
+            "premium_pct": 32.63333333333333,
+            "success_pct": 56.6,
+            "timeouts": 28.933333333333334
+          },
+          "block_1501": {
+            "credits": 163.73333333333332,
+            "n": 100,
+            "premium_pct": 31.866666666666667,
+            "success_pct": 59.3,
+            "timeouts": 27.066666666666666
+          },
+          "block_1601": {
+            "credits": 167.93333333333334,
+            "n": 100,
+            "premium_pct": 33.96666666666667,
+            "success_pct": 58.13333333333333,
+            "timeouts": 26.8
+          },
+          "block_1701": {
+            "credits": 169.66666666666666,
+            "n": 100,
+            "premium_pct": 34.833333333333336,
+            "success_pct": 58.2,
+            "timeouts": 26.9
+          },
+          "block_1801": {
+            "credits": 172.2,
+            "n": 100,
+            "premium_pct": 36.1,
+            "success_pct": 59.4,
+            "timeouts": 26.533333333333335
+          },
+          "block_1901": {
+            "credits": 186.33333333333334,
+            "n": 100,
+            "premium_pct": 43.166666666666664,
+            "success_pct": 60.233333333333334,
+            "timeouts": 25.066666666666666
+          },
+          "block_2001": {
+            "credits": 198.33333333333334,
+            "n": 100,
+            "premium_pct": 49.166666666666664,
+            "success_pct": 61.56666666666667,
+            "timeouts": 22.833333333333332
+          },
+          "block_201": {
+            "credits": 147.4,
+            "n": 100,
+            "premium_pct": 23.7,
+            "success_pct": 54.666666666666664,
+            "timeouts": 31.266666666666666
+          },
+          "block_2101": {
+            "credits": 108.4,
+            "n": 50,
+            "premium_pct": 58.4,
+            "success_pct": 63.0,
+            "timeouts": 10.433333333333334
+          },
+          "block_301": {
+            "credits": 146.2,
+            "n": 100,
+            "premium_pct": 23.1,
+            "success_pct": 54.9,
+            "timeouts": 32.2
+          },
+          "block_401": {
+            "credits": 149.13333333333333,
+            "n": 100,
+            "premium_pct": 24.566666666666666,
+            "success_pct": 55.06666666666667,
+            "timeouts": 31.466666666666665
+          },
+          "block_501": {
+            "credits": 146.06666666666666,
+            "n": 100,
+            "premium_pct": 23.033333333333335,
+            "success_pct": 53.86666666666667,
+            "timeouts": 32.833333333333336
+          },
+          "block_601": {
+            "credits": 143.73333333333332,
+            "n": 100,
+            "premium_pct": 21.866666666666667,
+            "success_pct": 52.666666666666664,
+            "timeouts": 33.3
+          },
+          "block_701": {
+            "credits": 147.93333333333334,
+            "n": 100,
+            "premium_pct": 23.966666666666665,
+            "success_pct": 55.0,
+            "timeouts": 31.366666666666667
+          },
+          "block_801": {
+            "credits": 148.26666666666668,
+            "n": 100,
+            "premium_pct": 24.133333333333333,
+            "success_pct": 53.833333333333336,
+            "timeouts": 32.86666666666667
+          },
+          "block_901": {
+            "credits": 153.26666666666668,
+            "n": 100,
+            "premium_pct": 26.633333333333333,
+            "success_pct": 54.7,
+            "timeouts": 30.8
+          },
+          "first_50": {
+            "credits": 74.66666666666667,
+            "n": 50,
+            "premium_pct": 24.666666666666668,
+            "success_pct": 57.733333333333334,
+            "timeouts": 14.966666666666667
+          },
+          "middle": {
+            "credits": 1103.1333333333334,
+            "n": 717,
+            "premium_pct": 26.92701069270107,
+            "success_pct": 55.360297536029755,
+            "timeouts": 222.8
+          },
+          "overall": {
+            "credits": 3439.5333333333333,
+            "n": 2150,
+            "premium_pct": 29.989147286821705,
+            "success_pct": 56.603100775193795,
+            "timeouts": 633.7
+          },
+          "restart_50": {
+            "credits": 82.46666666666667,
+            "n": 50,
+            "premium_pct": 32.46666666666667,
+            "success_pct": 55.733333333333334,
+            "timeouts": 14.833333333333334
+          }
+        },
+        "exploring": {
+          "after": {
+            "credits": 1212.5333333333333,
+            "n": 717,
+            "premium_pct": 34.556020455602045,
+            "success_pct": 58.675034867503484,
+            "timeouts": 190.7
+          },
+          "before": {
+            "credits": 1096.6666666666667,
+            "n": 716,
+            "premium_pct": 26.5828677839851,
+            "success_pct": 55.754189944134076,
+            "timeouts": 215.66666666666666
+          },
+          "block_1": {
+            "credits": 150.93333333333334,
+            "n": 100,
+            "premium_pct": 25.466666666666665,
+            "success_pct": 56.833333333333336,
+            "timeouts": 30.1
+          },
+          "block_1001": {
+            "credits": 160.4,
+            "n": 100,
+            "premium_pct": 30.2,
+            "success_pct": 55.63333333333333,
+            "timeouts": 30.233333333333334
+          },
+          "block_101": {
+            "credits": 151.4,
+            "n": 100,
+            "premium_pct": 25.7,
+            "success_pct": 56.833333333333336,
+            "timeouts": 29.466666666666665
+          },
+          "block_1101": {
+            "credits": 156.86666666666667,
+            "n": 100,
+            "premium_pct": 28.433333333333334,
+            "success_pct": 55.96666666666667,
+            "timeouts": 30.466666666666665
+          },
+          "block_1201": {
+            "credits": 159.33333333333334,
+            "n": 100,
+            "premium_pct": 29.666666666666668,
+            "success_pct": 56.53333333333333,
+            "timeouts": 28.933333333333334
+          },
+          "block_1301": {
+            "credits": 158.06666666666666,
+            "n": 100,
+            "premium_pct": 29.033333333333335,
+            "success_pct": 56.86666666666667,
+            "timeouts": 29.7
+          },
+          "block_1401": {
+            "credits": 162.6,
+            "n": 100,
+            "premium_pct": 31.3,
+            "success_pct": 56.766666666666666,
+            "timeouts": 28.866666666666667
+          },
+          "block_1501": {
+            "credits": 162.26666666666668,
+            "n": 100,
+            "premium_pct": 31.133333333333333,
+            "success_pct": 58.9,
+            "timeouts": 27.333333333333332
+          },
+          "block_1601": {
+            "credits": 164,
+            "n": 100,
+            "premium_pct": 32.0,
+            "success_pct": 57.96666666666667,
+            "timeouts": 26.8
+          },
+          "block_1701": {
+            "credits": 163.06666666666666,
+            "n": 100,
+            "premium_pct": 31.533333333333335,
+            "success_pct": 57.9,
+            "timeouts": 27.133333333333333
+          },
+          "block_1801": {
+            "credits": 166.26666666666668,
+            "n": 100,
+            "premium_pct": 33.13333333333333,
+            "success_pct": 59.06666666666667,
+            "timeouts": 26.633333333333333
+          },
+          "block_1901": {
+            "credits": 172.6,
+            "n": 100,
+            "premium_pct": 36.3,
+            "success_pct": 59.266666666666666,
+            "timeouts": 26.033333333333335
+          },
+          "block_2001": {
+            "credits": 181.33333333333334,
+            "n": 100,
+            "premium_pct": 40.666666666666664,
+            "success_pct": 59.4,
+            "timeouts": 24.933333333333334
+          },
+          "block_201": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 55.733333333333334,
+            "timeouts": 29.633333333333333
+          },
+          "block_2101": {
+            "credits": 94,
+            "n": 50,
+            "premium_pct": 44.0,
+            "success_pct": 60.4,
+            "timeouts": 12.566666666666666
+          },
+          "block_301": {
+            "credits": 154.2,
+            "n": 100,
+            "premium_pct": 27.1,
+            "success_pct": 55.93333333333333,
+            "timeouts": 30.233333333333334
+          },
+          "block_401": {
+            "credits": 153.6,
+            "n": 100,
+            "premium_pct": 26.8,
+            "success_pct": 55.766666666666666,
+            "timeouts": 29.766666666666666
+          },
+          "block_501": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 54.6,
+            "timeouts": 30.966666666666665
+          },
+          "block_601": {
+            "credits": 154.06666666666666,
+            "n": 100,
+            "premium_pct": 27.033333333333335,
+            "success_pct": 54.666666666666664,
+            "timeouts": 30.6
+          },
+          "block_701": {
+            "credits": 159.06666666666666,
+            "n": 100,
+            "premium_pct": 29.533333333333335,
+            "success_pct": 57.4,
+            "timeouts": 28.233333333333334
+          },
+          "block_801": {
+            "credits": 152.86666666666667,
+            "n": 100,
+            "premium_pct": 26.433333333333334,
+            "success_pct": 55.43333333333333,
+            "timeouts": 30.666666666666668
+          },
+          "block_901": {
+            "credits": 156.66666666666666,
+            "n": 100,
+            "premium_pct": 28.333333333333332,
+            "success_pct": 56.233333333333334,
+            "timeouts": 28.766666666666666
+          },
+          "first_50": {
+            "credits": 75.2,
+            "n": 50,
+            "premium_pct": 25.2,
+            "success_pct": 57.46666666666667,
+            "timeouts": 14.866666666666667
+          },
+          "middle": {
+            "credits": 1130.8,
+            "n": 717,
+            "premium_pct": 28.85634588563459,
+            "success_pct": 56.34588563458856,
+            "timeouts": 211.7
+          },
+          "overall": {
+            "credits": 3440,
+            "n": 2150,
+            "premium_pct": 30.0,
+            "success_pct": 56.925581395348836,
+            "timeouts": 618.0666666666667
+          },
+          "restart_50": {
+            "credits": 82.06666666666666,
+            "n": 50,
+            "premium_pct": 32.06666666666667,
+            "success_pct": 56.06666666666667,
+            "timeouts": 14.633333333333333
+          }
+        },
+        "frozen": {
+          "after": {
+            "credits": 1215.2666666666667,
+            "n": 717,
+            "premium_pct": 34.746629474662946,
+            "success_pct": 58.865643886564385,
+            "timeouts": 188.13333333333333
+          },
+          "before": {
+            "credits": 1093.5333333333333,
+            "n": 716,
+            "premium_pct": 26.36405959031657,
+            "success_pct": 55.88919925512104,
+            "timeouts": 214.5
+          },
+          "block_1": {
+            "credits": 150.8,
+            "n": 100,
+            "premium_pct": 25.4,
+            "success_pct": 57.13333333333333,
+            "timeouts": 29.966666666666665
+          },
+          "block_1001": {
+            "credits": 160.46666666666667,
+            "n": 100,
+            "premium_pct": 30.233333333333334,
+            "success_pct": 55.96666666666667,
+            "timeouts": 29.966666666666665
+          },
+          "block_101": {
+            "credits": 150.8,
+            "n": 100,
+            "premium_pct": 25.4,
+            "success_pct": 56.9,
+            "timeouts": 29.333333333333332
+          },
+          "block_1101": {
+            "credits": 157.06666666666666,
+            "n": 100,
+            "premium_pct": 28.533333333333335,
+            "success_pct": 56.2,
+            "timeouts": 30.233333333333334
+          },
+          "block_1201": {
+            "credits": 159.06666666666666,
+            "n": 100,
+            "premium_pct": 29.533333333333335,
+            "success_pct": 56.56666666666667,
+            "timeouts": 28.7
+          },
+          "block_1301": {
+            "credits": 158.6,
+            "n": 100,
+            "premium_pct": 29.3,
+            "success_pct": 57.0,
+            "timeouts": 29.3
+          },
+          "block_1401": {
+            "credits": 163.26666666666668,
+            "n": 100,
+            "premium_pct": 31.633333333333333,
+            "success_pct": 57.2,
+            "timeouts": 28.4
+          },
+          "block_1501": {
+            "credits": 161.8,
+            "n": 100,
+            "premium_pct": 30.9,
+            "success_pct": 58.96666666666667,
+            "timeouts": 27.133333333333333
+          },
+          "block_1601": {
+            "credits": 163.93333333333334,
+            "n": 100,
+            "premium_pct": 31.966666666666665,
+            "success_pct": 58.06666666666667,
+            "timeouts": 26.6
+          },
+          "block_1701": {
+            "credits": 164.6,
+            "n": 100,
+            "premium_pct": 32.3,
+            "success_pct": 58.333333333333336,
+            "timeouts": 26.466666666666665
+          },
+          "block_1801": {
+            "credits": 166.4,
+            "n": 100,
+            "premium_pct": 33.2,
+            "success_pct": 59.03333333333333,
+            "timeouts": 26.333333333333332
+          },
+          "block_1901": {
+            "credits": 172.26666666666668,
+            "n": 100,
+            "premium_pct": 36.13333333333333,
+            "success_pct": 59.46666666666667,
+            "timeouts": 25.666666666666668
+          },
+          "block_2001": {
+            "credits": 182,
+            "n": 100,
+            "premium_pct": 41.0,
+            "success_pct": 59.5,
+            "timeouts": 24.766666666666666
+          },
+          "block_201": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 55.733333333333334,
+            "timeouts": 29.433333333333334
+          },
+          "block_2101": {
+            "credits": 94.73333333333333,
+            "n": 50,
+            "premium_pct": 44.733333333333334,
+            "success_pct": 60.8,
+            "timeouts": 12.2
+          },
+          "block_301": {
+            "credits": 153.8,
+            "n": 100,
+            "premium_pct": 26.9,
+            "success_pct": 56.0,
+            "timeouts": 30.1
+          },
+          "block_401": {
+            "credits": 152.93333333333334,
+            "n": 100,
+            "premium_pct": 26.466666666666665,
+            "success_pct": 55.93333333333333,
+            "timeouts": 29.5
+          },
+          "block_501": {
+            "credits": 153,
+            "n": 100,
+            "premium_pct": 26.5,
+            "success_pct": 54.766666666666666,
+            "timeouts": 30.7
+          },
+          "block_601": {
+            "credits": 153.26666666666668,
+            "n": 100,
+            "premium_pct": 26.633333333333333,
+            "success_pct": 54.766666666666666,
+            "timeouts": 30.666666666666668
+          },
+          "block_701": {
+            "credits": 158.4,
+            "n": 100,
+            "premium_pct": 29.2,
+            "success_pct": 57.63333333333333,
+            "timeouts": 27.866666666666667
+          },
+          "block_801": {
+            "credits": 153.33333333333334,
+            "n": 100,
+            "premium_pct": 26.666666666666668,
+            "success_pct": 55.766666666666666,
+            "timeouts": 30.366666666666667
+          },
+          "block_901": {
+            "credits": 156.26666666666668,
+            "n": 100,
+            "premium_pct": 28.133333333333333,
+            "success_pct": 56.266666666666666,
+            "timeouts": 28.633333333333333
+          },
+          "first_50": {
+            "credits": 74.93333333333334,
+            "n": 50,
+            "premium_pct": 24.933333333333334,
+            "success_pct": 57.8,
+            "timeouts": 14.833333333333334
+          },
+          "middle": {
+            "credits": 1131.2,
+            "n": 717,
+            "premium_pct": 28.884239888423988,
+            "success_pct": 56.53649465364946,
+            "timeouts": 209.7
+          },
+          "overall": {
+            "credits": 3440,
+            "n": 2150,
+            "premium_pct": 30.0,
+            "success_pct": 57.097674418604655,
+            "timeouts": 612.3333333333334
+          },
+          "restart_50": {
+            "credits": 82.46666666666667,
+            "n": 50,
+            "premium_pct": 32.46666666666667,
+            "success_pct": 56.46666666666667,
+            "timeouts": 14.5
+          }
+        },
+        "thompson": {
+          "after": {
+            "credits": 1394.4,
+            "n": 717,
+            "premium_pct": 47.23849372384937,
+            "success_pct": 58.04277080427708,
+            "timeouts": 194.6
+          },
+          "before": {
+            "credits": 971.2,
+            "n": 716,
+            "premium_pct": 17.821229050279328,
+            "success_pct": 51.22905027932961,
+            "timeouts": 267.3
+          },
+          "block_1": {
+            "credits": 149.66666666666666,
+            "n": 100,
+            "premium_pct": 24.833333333333332,
+            "success_pct": 54.7,
+            "timeouts": 34.43333333333333
+          },
+          "block_1001": {
+            "credits": 152.06666666666666,
+            "n": 100,
+            "premium_pct": 26.033333333333335,
+            "success_pct": 51.333333333333336,
+            "timeouts": 36.3
+          },
+          "block_101": {
+            "credits": 144.73333333333332,
+            "n": 100,
+            "premium_pct": 22.366666666666667,
+            "success_pct": 52.333333333333336,
+            "timeouts": 35.43333333333333
+          },
+          "block_1101": {
+            "credits": 160.13333333333333,
+            "n": 100,
+            "premium_pct": 30.066666666666666,
+            "success_pct": 52.9,
+            "timeouts": 34.7
+          },
+          "block_1201": {
+            "credits": 157.93333333333334,
+            "n": 100,
+            "premium_pct": 28.966666666666665,
+            "success_pct": 53.733333333333334,
+            "timeouts": 33.93333333333333
+          },
+          "block_1301": {
+            "credits": 147.73333333333332,
+            "n": 100,
+            "premium_pct": 23.866666666666667,
+            "success_pct": 53.2,
+            "timeouts": 34.5
+          },
+          "block_1401": {
+            "credits": 160.93333333333334,
+            "n": 100,
+            "premium_pct": 30.466666666666665,
+            "success_pct": 53.833333333333336,
+            "timeouts": 33.2
+          },
+          "block_1501": {
+            "credits": 166.33333333333334,
+            "n": 100,
+            "premium_pct": 33.166666666666664,
+            "success_pct": 56.0,
+            "timeouts": 31.233333333333334
+          },
+          "block_1601": {
+            "credits": 176.86666666666667,
+            "n": 100,
+            "premium_pct": 38.43333333333333,
+            "success_pct": 55.733333333333334,
+            "timeouts": 29.633333333333333
+          },
+          "block_1701": {
+            "credits": 191.46666666666667,
+            "n": 100,
+            "premium_pct": 45.733333333333334,
+            "success_pct": 56.733333333333334,
+            "timeouts": 28.1
+          },
+          "block_1801": {
+            "credits": 201.53333333333333,
+            "n": 100,
+            "premium_pct": 50.766666666666666,
+            "success_pct": 59.333333333333336,
+            "timeouts": 26.2
+          },
+          "block_1901": {
+            "credits": 213.53333333333333,
+            "n": 100,
+            "premium_pct": 56.766666666666666,
+            "success_pct": 60.3,
+            "timeouts": 24.366666666666667
+          },
+          "block_2001": {
+            "credits": 221.4,
+            "n": 100,
+            "premium_pct": 60.7,
+            "success_pct": 61.13333333333333,
+            "timeouts": 22.1
+          },
+          "block_201": {
+            "credits": 131.8,
+            "n": 100,
+            "premium_pct": 15.9,
+            "success_pct": 50.9,
+            "timeouts": 37.833333333333336
+          },
+          "block_2101": {
+            "credits": 113.6,
+            "n": 50,
+            "premium_pct": 63.6,
+            "success_pct": 61.6,
+            "timeouts": 11.1
+          },
+          "block_301": {
+            "credits": 132.4,
+            "n": 100,
+            "premium_pct": 16.2,
+            "success_pct": 50.7,
+            "timeouts": 37.7
+          },
+          "block_401": {
+            "credits": 133.26666666666668,
+            "n": 100,
+            "premium_pct": 16.633333333333333,
+            "success_pct": 50.666666666666664,
+            "timeouts": 37.56666666666667
+          },
+          "block_501": {
+            "credits": 128.8,
+            "n": 100,
+            "premium_pct": 14.4,
+            "success_pct": 50.266666666666666,
+            "timeouts": 38.766666666666666
+          },
+          "block_601": {
+            "credits": 129.4,
+            "n": 100,
+            "premium_pct": 14.7,
+            "success_pct": 49.7,
+            "timeouts": 39
+          },
+          "block_701": {
+            "credits": 137.8,
+            "n": 100,
+            "premium_pct": 18.9,
+            "success_pct": 50.166666666666664,
+            "timeouts": 37.2
+          },
+          "block_801": {
+            "credits": 139.86666666666667,
+            "n": 100,
+            "premium_pct": 19.933333333333334,
+            "success_pct": 51.43333333333333,
+            "timeouts": 37.06666666666667
+          },
+          "block_901": {
+            "credits": 145.46666666666667,
+            "n": 100,
+            "premium_pct": 22.733333333333334,
+            "success_pct": 51.03333333333333,
+            "timeouts": 36.8
+          },
+          "first_50": {
+            "credits": 75.8,
+            "n": 50,
+            "premium_pct": 25.8,
+            "success_pct": 55.666666666666664,
+            "timeouts": 16.7
+          },
+          "middle": {
+            "credits": 1071.1333333333334,
+            "n": 717,
+            "premium_pct": 24.695490469549046,
+            "success_pct": 52.15713621571362,
+            "timeouts": 255.26666666666668
+          },
+          "overall": {
+            "credits": 3436.733333333333,
+            "n": 2150,
+            "premium_pct": 29.92403100775194,
+            "success_pct": 53.81085271317829,
+            "timeouts": 717.1666666666666
+          },
+          "restart_50": {
+            "credits": 81.2,
+            "n": 50,
+            "premium_pct": 31.2,
+            "success_pct": 52.86666666666667,
+            "timeouts": 16.833333333333332
+          }
+        }
+      },
+      "stable_sparse": {
+        "adaptive": {
+          "after": {
+            "credits": 1217.6666666666667,
+            "n": 717,
+            "premium_pct": 34.913993491399346,
+            "success_pct": 58.484425848442584,
+            "timeouts": 192.8
+          },
+          "before": {
+            "credits": 1106.1333333333334,
+            "n": 716,
+            "premium_pct": 27.243947858473,
+            "success_pct": 55.90316573556797,
+            "timeouts": 215.8
+          },
+          "block_1": {
+            "credits": 151.06666666666666,
+            "n": 100,
+            "premium_pct": 25.533333333333335,
+            "success_pct": 56.666666666666664,
+            "timeouts": 30.166666666666668
+          },
+          "block_1001": {
+            "credits": 157.8,
+            "n": 100,
+            "premium_pct": 28.9,
+            "success_pct": 55.36666666666667,
+            "timeouts": 30.866666666666667
+          },
+          "block_101": {
+            "credits": 154.33333333333334,
+            "n": 100,
+            "premium_pct": 27.166666666666668,
+            "success_pct": 57.4,
+            "timeouts": 29.066666666666666
+          },
+          "block_1101": {
+            "credits": 156.8,
+            "n": 100,
+            "premium_pct": 28.4,
+            "success_pct": 55.93333333333333,
+            "timeouts": 30.766666666666666
+          },
+          "block_1201": {
+            "credits": 157.2,
+            "n": 100,
+            "premium_pct": 28.6,
+            "success_pct": 56.43333333333333,
+            "timeouts": 29.633333333333333
+          },
+          "block_1301": {
+            "credits": 153.13333333333333,
+            "n": 100,
+            "premium_pct": 26.566666666666666,
+            "success_pct": 55.766666666666666,
+            "timeouts": 31.3
+          },
+          "block_1401": {
+            "credits": 158,
+            "n": 100,
+            "premium_pct": 29.0,
+            "success_pct": 55.7,
+            "timeouts": 30.066666666666666
+          },
+          "block_1501": {
+            "credits": 160.33333333333334,
+            "n": 100,
+            "premium_pct": 30.166666666666668,
+            "success_pct": 58.666666666666664,
+            "timeouts": 27.933333333333334
+          },
+          "block_1601": {
+            "credits": 159.53333333333333,
+            "n": 100,
+            "premium_pct": 29.766666666666666,
+            "success_pct": 57.2,
+            "timeouts": 27.633333333333333
+          },
+          "block_1701": {
+            "credits": 161,
+            "n": 100,
+            "premium_pct": 30.5,
+            "success_pct": 57.63333333333333,
+            "timeouts": 27.733333333333334
+          },
+          "block_1801": {
+            "credits": 167.06666666666666,
+            "n": 100,
+            "premium_pct": 33.53333333333333,
+            "success_pct": 58.7,
+            "timeouts": 26.866666666666667
+          },
+          "block_1901": {
+            "credits": 169.86666666666667,
+            "n": 100,
+            "premium_pct": 34.93333333333333,
+            "success_pct": 58.56666666666667,
+            "timeouts": 26.933333333333334
+          },
+          "block_2001": {
+            "credits": 186.86666666666667,
+            "n": 100,
+            "premium_pct": 43.43333333333333,
+            "success_pct": 60.233333333333334,
+            "timeouts": 24.5
+          },
+          "block_201": {
+            "credits": 156.93333333333334,
+            "n": 100,
+            "premium_pct": 28.466666666666665,
+            "success_pct": 56.3,
+            "timeouts": 29.066666666666666
+          },
+          "block_2101": {
+            "credits": 105.93333333333334,
+            "n": 50,
+            "premium_pct": 55.93333333333333,
+            "success_pct": 62.2,
+            "timeouts": 11.2
+          },
+          "block_301": {
+            "credits": 155.4,
+            "n": 100,
+            "premium_pct": 27.7,
+            "success_pct": 55.9,
+            "timeouts": 30.3
+          },
+          "block_401": {
+            "credits": 155.66666666666666,
+            "n": 100,
+            "premium_pct": 27.833333333333332,
+            "success_pct": 56.3,
+            "timeouts": 29.5
+          },
+          "block_501": {
+            "credits": 152.53333333333333,
+            "n": 100,
+            "premium_pct": 26.266666666666666,
+            "success_pct": 54.63333333333333,
+            "timeouts": 31.366666666666667
+          },
+          "block_601": {
+            "credits": 153.73333333333332,
+            "n": 100,
+            "premium_pct": 26.866666666666667,
+            "success_pct": 54.2,
+            "timeouts": 31.466666666666665
+          },
+          "block_701": {
+            "credits": 158.13333333333333,
+            "n": 100,
+            "premium_pct": 29.066666666666666,
+            "success_pct": 57.06666666666667,
+            "timeouts": 28.866666666666667
+          },
+          "block_801": {
+            "credits": 152.2,
+            "n": 100,
+            "premium_pct": 26.1,
+            "success_pct": 55.06666666666667,
+            "timeouts": 31.166666666666668
+          },
+          "block_901": {
+            "credits": 155.73333333333332,
+            "n": 100,
+            "premium_pct": 27.866666666666667,
+            "success_pct": 55.63333333333333,
+            "timeouts": 29.8
+          },
+          "first_50": {
+            "credits": 75,
+            "n": 50,
+            "premium_pct": 25.0,
+            "success_pct": 57.266666666666666,
+            "timeouts": 14.966666666666667
+          },
+          "middle": {
+            "credits": 1115.4666666666667,
+            "n": 717,
+            "premium_pct": 27.787075778707578,
+            "success_pct": 55.908879590887956,
+            "timeouts": 217.6
+          },
+          "overall": {
+            "credits": 3439.266666666667,
+            "n": 2150,
+            "premium_pct": 29.982945736434107,
+            "success_pct": 56.76589147286822,
+            "timeouts": 626.2
+          },
+          "restart_50": {
+            "credits": 80.4,
+            "n": 50,
+            "premium_pct": 30.4,
+            "success_pct": 54.86666666666667,
+            "timeouts": 15.333333333333334
+          }
+        },
+        "exploring": {
+          "after": {
+            "credits": 1212.5333333333333,
+            "n": 717,
+            "premium_pct": 34.556020455602045,
+            "success_pct": 58.675034867503484,
+            "timeouts": 190.7
+          },
+          "before": {
+            "credits": 1096.6666666666667,
+            "n": 716,
+            "premium_pct": 26.5828677839851,
+            "success_pct": 55.754189944134076,
+            "timeouts": 215.66666666666666
+          },
+          "block_1": {
+            "credits": 150.93333333333334,
+            "n": 100,
+            "premium_pct": 25.466666666666665,
+            "success_pct": 56.833333333333336,
+            "timeouts": 30.1
+          },
+          "block_1001": {
+            "credits": 160.4,
+            "n": 100,
+            "premium_pct": 30.2,
+            "success_pct": 55.63333333333333,
+            "timeouts": 30.233333333333334
+          },
+          "block_101": {
+            "credits": 151.4,
+            "n": 100,
+            "premium_pct": 25.7,
+            "success_pct": 56.833333333333336,
+            "timeouts": 29.466666666666665
+          },
+          "block_1101": {
+            "credits": 156.86666666666667,
+            "n": 100,
+            "premium_pct": 28.433333333333334,
+            "success_pct": 55.96666666666667,
+            "timeouts": 30.466666666666665
+          },
+          "block_1201": {
+            "credits": 159.33333333333334,
+            "n": 100,
+            "premium_pct": 29.666666666666668,
+            "success_pct": 56.53333333333333,
+            "timeouts": 28.933333333333334
+          },
+          "block_1301": {
+            "credits": 158.06666666666666,
+            "n": 100,
+            "premium_pct": 29.033333333333335,
+            "success_pct": 56.86666666666667,
+            "timeouts": 29.7
+          },
+          "block_1401": {
+            "credits": 162.6,
+            "n": 100,
+            "premium_pct": 31.3,
+            "success_pct": 56.766666666666666,
+            "timeouts": 28.866666666666667
+          },
+          "block_1501": {
+            "credits": 162.26666666666668,
+            "n": 100,
+            "premium_pct": 31.133333333333333,
+            "success_pct": 58.9,
+            "timeouts": 27.333333333333332
+          },
+          "block_1601": {
+            "credits": 164,
+            "n": 100,
+            "premium_pct": 32.0,
+            "success_pct": 57.96666666666667,
+            "timeouts": 26.8
+          },
+          "block_1701": {
+            "credits": 163.06666666666666,
+            "n": 100,
+            "premium_pct": 31.533333333333335,
+            "success_pct": 57.9,
+            "timeouts": 27.133333333333333
+          },
+          "block_1801": {
+            "credits": 166.26666666666668,
+            "n": 100,
+            "premium_pct": 33.13333333333333,
+            "success_pct": 59.06666666666667,
+            "timeouts": 26.633333333333333
+          },
+          "block_1901": {
+            "credits": 172.6,
+            "n": 100,
+            "premium_pct": 36.3,
+            "success_pct": 59.266666666666666,
+            "timeouts": 26.033333333333335
+          },
+          "block_2001": {
+            "credits": 181.33333333333334,
+            "n": 100,
+            "premium_pct": 40.666666666666664,
+            "success_pct": 59.4,
+            "timeouts": 24.933333333333334
+          },
+          "block_201": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 55.733333333333334,
+            "timeouts": 29.633333333333333
+          },
+          "block_2101": {
+            "credits": 94,
+            "n": 50,
+            "premium_pct": 44.0,
+            "success_pct": 60.4,
+            "timeouts": 12.566666666666666
+          },
+          "block_301": {
+            "credits": 154.2,
+            "n": 100,
+            "premium_pct": 27.1,
+            "success_pct": 55.93333333333333,
+            "timeouts": 30.233333333333334
+          },
+          "block_401": {
+            "credits": 153.6,
+            "n": 100,
+            "premium_pct": 26.8,
+            "success_pct": 55.766666666666666,
+            "timeouts": 29.766666666666666
+          },
+          "block_501": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 54.6,
+            "timeouts": 30.966666666666665
+          },
+          "block_601": {
+            "credits": 154.06666666666666,
+            "n": 100,
+            "premium_pct": 27.033333333333335,
+            "success_pct": 54.666666666666664,
+            "timeouts": 30.6
+          },
+          "block_701": {
+            "credits": 159.06666666666666,
+            "n": 100,
+            "premium_pct": 29.533333333333335,
+            "success_pct": 57.4,
+            "timeouts": 28.233333333333334
+          },
+          "block_801": {
+            "credits": 152.86666666666667,
+            "n": 100,
+            "premium_pct": 26.433333333333334,
+            "success_pct": 55.43333333333333,
+            "timeouts": 30.666666666666668
+          },
+          "block_901": {
+            "credits": 156.66666666666666,
+            "n": 100,
+            "premium_pct": 28.333333333333332,
+            "success_pct": 56.233333333333334,
+            "timeouts": 28.766666666666666
+          },
+          "first_50": {
+            "credits": 75.2,
+            "n": 50,
+            "premium_pct": 25.2,
+            "success_pct": 57.46666666666667,
+            "timeouts": 14.866666666666667
+          },
+          "middle": {
+            "credits": 1130.8,
+            "n": 717,
+            "premium_pct": 28.85634588563459,
+            "success_pct": 56.34588563458856,
+            "timeouts": 211.7
+          },
+          "overall": {
+            "credits": 3440,
+            "n": 2150,
+            "premium_pct": 30.0,
+            "success_pct": 56.925581395348836,
+            "timeouts": 618.0666666666667
+          },
+          "restart_50": {
+            "credits": 82.06666666666666,
+            "n": 50,
+            "premium_pct": 32.06666666666667,
+            "success_pct": 56.06666666666667,
+            "timeouts": 14.633333333333333
+          }
+        },
+        "frozen": {
+          "after": {
+            "credits": 1215.2666666666667,
+            "n": 717,
+            "premium_pct": 34.746629474662946,
+            "success_pct": 58.865643886564385,
+            "timeouts": 188.13333333333333
+          },
+          "before": {
+            "credits": 1093.5333333333333,
+            "n": 716,
+            "premium_pct": 26.36405959031657,
+            "success_pct": 55.88919925512104,
+            "timeouts": 214.5
+          },
+          "block_1": {
+            "credits": 150.8,
+            "n": 100,
+            "premium_pct": 25.4,
+            "success_pct": 57.13333333333333,
+            "timeouts": 29.966666666666665
+          },
+          "block_1001": {
+            "credits": 160.46666666666667,
+            "n": 100,
+            "premium_pct": 30.233333333333334,
+            "success_pct": 55.96666666666667,
+            "timeouts": 29.966666666666665
+          },
+          "block_101": {
+            "credits": 150.8,
+            "n": 100,
+            "premium_pct": 25.4,
+            "success_pct": 56.9,
+            "timeouts": 29.333333333333332
+          },
+          "block_1101": {
+            "credits": 157.06666666666666,
+            "n": 100,
+            "premium_pct": 28.533333333333335,
+            "success_pct": 56.2,
+            "timeouts": 30.233333333333334
+          },
+          "block_1201": {
+            "credits": 159.06666666666666,
+            "n": 100,
+            "premium_pct": 29.533333333333335,
+            "success_pct": 56.56666666666667,
+            "timeouts": 28.7
+          },
+          "block_1301": {
+            "credits": 158.6,
+            "n": 100,
+            "premium_pct": 29.3,
+            "success_pct": 57.0,
+            "timeouts": 29.3
+          },
+          "block_1401": {
+            "credits": 163.26666666666668,
+            "n": 100,
+            "premium_pct": 31.633333333333333,
+            "success_pct": 57.2,
+            "timeouts": 28.4
+          },
+          "block_1501": {
+            "credits": 161.8,
+            "n": 100,
+            "premium_pct": 30.9,
+            "success_pct": 58.96666666666667,
+            "timeouts": 27.133333333333333
+          },
+          "block_1601": {
+            "credits": 163.93333333333334,
+            "n": 100,
+            "premium_pct": 31.966666666666665,
+            "success_pct": 58.06666666666667,
+            "timeouts": 26.6
+          },
+          "block_1701": {
+            "credits": 164.6,
+            "n": 100,
+            "premium_pct": 32.3,
+            "success_pct": 58.333333333333336,
+            "timeouts": 26.466666666666665
+          },
+          "block_1801": {
+            "credits": 166.4,
+            "n": 100,
+            "premium_pct": 33.2,
+            "success_pct": 59.03333333333333,
+            "timeouts": 26.333333333333332
+          },
+          "block_1901": {
+            "credits": 172.26666666666668,
+            "n": 100,
+            "premium_pct": 36.13333333333333,
+            "success_pct": 59.46666666666667,
+            "timeouts": 25.666666666666668
+          },
+          "block_2001": {
+            "credits": 182,
+            "n": 100,
+            "premium_pct": 41.0,
+            "success_pct": 59.5,
+            "timeouts": 24.766666666666666
+          },
+          "block_201": {
+            "credits": 153.2,
+            "n": 100,
+            "premium_pct": 26.6,
+            "success_pct": 55.733333333333334,
+            "timeouts": 29.433333333333334
+          },
+          "block_2101": {
+            "credits": 94.73333333333333,
+            "n": 50,
+            "premium_pct": 44.733333333333334,
+            "success_pct": 60.8,
+            "timeouts": 12.2
+          },
+          "block_301": {
+            "credits": 153.8,
+            "n": 100,
+            "premium_pct": 26.9,
+            "success_pct": 56.0,
+            "timeouts": 30.1
+          },
+          "block_401": {
+            "credits": 152.93333333333334,
+            "n": 100,
+            "premium_pct": 26.466666666666665,
+            "success_pct": 55.93333333333333,
+            "timeouts": 29.5
+          },
+          "block_501": {
+            "credits": 153,
+            "n": 100,
+            "premium_pct": 26.5,
+            "success_pct": 54.766666666666666,
+            "timeouts": 30.7
+          },
+          "block_601": {
+            "credits": 153.26666666666668,
+            "n": 100,
+            "premium_pct": 26.633333333333333,
+            "success_pct": 54.766666666666666,
+            "timeouts": 30.666666666666668
+          },
+          "block_701": {
+            "credits": 158.4,
+            "n": 100,
+            "premium_pct": 29.2,
+            "success_pct": 57.63333333333333,
+            "timeouts": 27.866666666666667
+          },
+          "block_801": {
+            "credits": 153.33333333333334,
+            "n": 100,
+            "premium_pct": 26.666666666666668,
+            "success_pct": 55.766666666666666,
+            "timeouts": 30.366666666666667
+          },
+          "block_901": {
+            "credits": 156.26666666666668,
+            "n": 100,
+            "premium_pct": 28.133333333333333,
+            "success_pct": 56.266666666666666,
+            "timeouts": 28.633333333333333
+          },
+          "first_50": {
+            "credits": 74.93333333333334,
+            "n": 50,
+            "premium_pct": 24.933333333333334,
+            "success_pct": 57.8,
+            "timeouts": 14.833333333333334
+          },
+          "middle": {
+            "credits": 1131.2,
+            "n": 717,
+            "premium_pct": 28.884239888423988,
+            "success_pct": 56.53649465364946,
+            "timeouts": 209.7
+          },
+          "overall": {
+            "credits": 3440,
+            "n": 2150,
+            "premium_pct": 30.0,
+            "success_pct": 57.097674418604655,
+            "timeouts": 612.3333333333334
+          },
+          "restart_50": {
+            "credits": 82.46666666666667,
+            "n": 50,
+            "premium_pct": 32.46666666666667,
+            "success_pct": 56.46666666666667,
+            "timeouts": 14.5
+          }
+        },
+        "thompson": {
+          "after": {
+            "credits": 1265.6,
+            "n": 717,
+            "premium_pct": 38.256624825662485,
+            "success_pct": 55.74616457461646,
+            "timeouts": 215.96666666666667
+          },
+          "before": {
+            "credits": 1073.8666666666666,
+            "n": 716,
+            "premium_pct": 24.990689013035382,
+            "success_pct": 52.849162011173185,
+            "timeouts": 249.96666666666667
+          },
+          "block_1": {
+            "credits": 150.06666666666666,
+            "n": 100,
+            "premium_pct": 25.033333333333335,
+            "success_pct": 54.8,
+            "timeouts": 34.166666666666664
+          },
+          "block_1001": {
+            "credits": 142.8,
+            "n": 100,
+            "premium_pct": 21.4,
+            "success_pct": 51.36666666666667,
+            "timeouts": 36.1
+          },
+          "block_101": {
+            "credits": 157.86666666666667,
+            "n": 100,
+            "premium_pct": 28.933333333333334,
+            "success_pct": 54.2,
+            "timeouts": 32.96666666666667
+          },
+          "block_1101": {
+            "credits": 146.53333333333333,
+            "n": 100,
+            "premium_pct": 23.266666666666666,
+            "success_pct": 50.3,
+            "timeouts": 37.1
+          },
+          "block_1201": {
+            "credits": 144.26666666666668,
+            "n": 100,
+            "premium_pct": 22.133333333333333,
+            "success_pct": 51.96666666666667,
+            "timeouts": 35.8
+          },
+          "block_1301": {
+            "credits": 141.93333333333334,
+            "n": 100,
+            "premium_pct": 20.966666666666665,
+            "success_pct": 51.86666666666667,
+            "timeouts": 36
+          },
+          "block_1401": {
+            "credits": 151.4,
+            "n": 100,
+            "premium_pct": 25.7,
+            "success_pct": 51.6,
+            "timeouts": 35.4
+          },
+          "block_1501": {
+            "credits": 157.33333333333334,
+            "n": 100,
+            "premium_pct": 28.666666666666668,
+            "success_pct": 55.166666666666664,
+            "timeouts": 31.866666666666667
+          },
+          "block_1601": {
+            "credits": 162.26666666666668,
+            "n": 100,
+            "premium_pct": 31.133333333333333,
+            "success_pct": 54.46666666666667,
+            "timeouts": 31.766666666666666
+          },
+          "block_1701": {
+            "credits": 166.6,
+            "n": 100,
+            "premium_pct": 33.3,
+            "success_pct": 54.2,
+            "timeouts": 31.933333333333334
+          },
+          "block_1801": {
+            "credits": 181.13333333333333,
+            "n": 100,
+            "premium_pct": 40.56666666666667,
+            "success_pct": 56.666666666666664,
+            "timeouts": 29.366666666666667
+          },
+          "block_1901": {
+            "credits": 187.93333333333334,
+            "n": 100,
+            "premium_pct": 43.96666666666667,
+            "success_pct": 56.733333333333334,
+            "timeouts": 29.166666666666668
+          },
+          "block_2001": {
+            "credits": 199.8,
+            "n": 100,
+            "premium_pct": 49.9,
+            "success_pct": 58.03333333333333,
+            "timeouts": 25.766666666666666
+          },
+          "block_201": {
+            "credits": 150.93333333333334,
+            "n": 100,
+            "premium_pct": 25.466666666666665,
+            "success_pct": 52.666666666666664,
+            "timeouts": 34.8
+          },
+          "block_2101": {
+            "credits": 107.86666666666666,
+            "n": 50,
+            "premium_pct": 57.86666666666667,
+            "success_pct": 59.53333333333333,
+            "timeouts": 12.733333333333333
+          },
+          "block_301": {
+            "credits": 146.86666666666667,
+            "n": 100,
+            "premium_pct": 23.433333333333334,
+            "success_pct": 52.233333333333334,
+            "timeouts": 36.06666666666667
+          },
+          "block_401": {
+            "credits": 151.26666666666668,
+            "n": 100,
+            "premium_pct": 25.633333333333333,
+            "success_pct": 52.86666666666667,
+            "timeouts": 33.766666666666666
+          },
+          "block_501": {
+            "credits": 151,
+            "n": 100,
+            "premium_pct": 25.5,
+            "success_pct": 52.9,
+            "timeouts": 35.1
+          },
+          "block_601": {
+            "credits": 142.13333333333333,
+            "n": 100,
+            "premium_pct": 21.066666666666666,
+            "success_pct": 50.8,
+            "timeouts": 37.03333333333333
+          },
+          "block_701": {
+            "credits": 147.13333333333333,
+            "n": 100,
+            "premium_pct": 23.566666666666666,
+            "success_pct": 51.833333333333336,
+            "timeouts": 34.93333333333333
+          },
+          "block_801": {
+            "credits": 147.26666666666668,
+            "n": 100,
+            "premium_pct": 23.633333333333333,
+            "success_pct": 51.5,
+            "timeouts": 36.3
+          },
+          "block_901": {
+            "credits": 148.66666666666666,
+            "n": 100,
+            "premium_pct": 24.333333333333332,
+            "success_pct": 52.166666666666664,
+            "timeouts": 35.5
+          },
+          "first_50": {
+            "credits": 74.53333333333333,
+            "n": 50,
+            "premium_pct": 24.533333333333335,
+            "success_pct": 54.93333333333333,
+            "timeouts": 17.366666666666667
+          },
+          "middle": {
+            "credits": 1043.6,
+            "n": 717,
+            "premium_pct": 22.775453277545328,
+            "success_pct": 51.60390516039052,
+            "timeouts": 257.7
+          },
+          "overall": {
+            "credits": 3383.0666666666666,
+            "n": 2150,
+            "premium_pct": 28.675968992248063,
+            "success_pct": 53.4,
+            "timeouts": 723.6333333333333
+          },
+          "restart_50": {
+            "credits": 77,
+            "n": 50,
+            "premium_pct": 27.0,
+            "success_pct": 50.86666666666667,
+            "timeouts": 17.833333333333332
+          }
+        }
+      }
+    }
+  },
+  "static": {
+    "by_family": {
+      "binary": {
+        "frozen": 35,
+        "frozen_only": 1,
+        "length": 40,
+        "length_only": 6,
+        "n": 50
+      },
+      "extended_choice": {
+        "frozen": 199,
+        "frozen_only": 19,
+        "length": 187,
+        "length_only": 7,
+        "n": 524
+      },
+      "short_choice": {
+        "frozen": 993,
+        "frozen_only": 81,
+        "length": 945,
+        "length_only": 33,
+        "n": 1576
+      }
+    },
+    "cells": {
+      "both": 878,
+      "neither": 522,
+      "premium_only": 614,
+      "standard_only": 136
+    },
+    "effect_pp": 2.558139534883722,
+    "oracle_calls": 614,
+    "oracle_successes": 1628,
+    "primary": {
+      "frozen": {
+        "cap": 3440,
+        "credits": 3440,
+        "credits_per_success": 2.8035859820700897,
+        "n": 2150,
+        "p50_elapsed_s": 0.484,
+        "p95_elapsed_s": 0.502,
+        "premium_calls": 645,
+        "premium_pct": 30.0,
+        "success_pct": 57.06976744186046,
+        "successes": 1227,
+        "timeouts": 612
+      },
+      "length": {
+        "cap": 3440,
+        "credits": 3440,
+        "credits_per_success": 2.9351535836177476,
+        "n": 2150,
+        "p50_elapsed_s": 0.485,
+        "p95_elapsed_s": 0.502,
+        "premium_calls": 645,
+        "premium_pct": 30.0,
+        "success_pct": 54.51162790697674,
+        "successes": 1172,
+        "timeouts": 651
+      }
+    },
+    "sensitivity": {
+      "accuracy_only_30": {
+        "max_pp": 0.6976744186046512,
+        "mean_pp": 0.009302325581395347,
+        "min_pp": -0.46511627906976744,
+        "ties": 1,
+        "wins": 14
+      },
+      "deadline_0.49_30": {
+        "max_pp": 2.0,
+        "mean_pp": 0.9271317829457364,
+        "min_pp": 0.37209302325581395,
+        "ties": 0,
+        "wins": 30
+      },
+      "deadline_0.5545_30": {
+        "max_pp": 2.4186046511627906,
+        "mean_pp": 1.3767441860465117,
+        "min_pp": 0.6046511627906976,
+        "ties": 0,
+        "wins": 30
+      },
+      "original_0": {
+        "max_pp": 0.0,
+        "mean_pp": 0.0,
+        "min_pp": 0.0,
+        "ties": 30,
+        "wins": 0
+      },
+      "original_10": {
+        "max_pp": 0.5581395348837209,
+        "mean_pp": 0.10542635658914729,
+        "min_pp": -0.37209302325581395,
+        "ties": 2,
+        "wins": 17
+      },
+      "original_100": {
+        "max_pp": -0.23255813953488372,
+        "mean_pp": -0.23255813953488372,
+        "min_pp": -0.23255813953488372,
+        "ties": 0,
+        "wins": 0
+      },
+      "original_30": {
+        "max_pp": 2.558139534883721,
+        "mean_pp": 1.3550387596899225,
+        "min_pp": 0.6976744186046512,
+        "ties": 0,
+        "wins": 30
+      },
+      "original_50": {
+        "max_pp": 1.7674418604651163,
+        "mean_pp": 1.2015503875968991,
+        "min_pp": 0.46511627906976744,
+        "ties": 0,
+        "wins": 30
+      }
+    },
+    "target_met": true
+  },
+  "supported": true,
+  "workers": {
+    "premium": {
+      "correct": 1585.0,
+      "late": 216,
+      "on_time_correct": 1492,
+      "p50_seconds": 0.29,
+      "p95_seconds": 1.1732
+    },
+    "standard": {
+      "correct": 1582.0,
+      "late": 933,
+      "on_time_correct": 1014,
+      "p50_seconds": 0.496,
+      "p95_seconds": 9.4485
+    }
+  }
+}

@@ -1,0 +1,1431 @@
+{
+  "demo": {
+    "cpu_ids": [
+      0,
+      2
+    ],
+    "os": "Windows-11-10.0.26300-SP0",
+    "passed": true,
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "psutil": "7.0.0",
+    "python": "3.12.2",
+    "runs": [
+      {
+        "cached_decisions": 40,
+        "extra_cpu_ids": [],
+        "limits_met": true,
+        "live": {
+          "attempts": 102,
+          "debits": 102,
+          "feedback": 102,
+          "outcomes": {
+            "incorrect": 2,
+            "success": 98
+          },
+          "tasks": 100,
+          "unresolved": 0
+        },
+        "max_children": 6,
+        "max_gap_ms": 289.6,
+        "mean_gap_ms": 50.02,
+        "peak_mib": 173.96,
+        "samples": 298,
+        "seconds": 14.909
+      },
+      {
+        "cached_decisions": 40,
+        "extra_cpu_ids": [],
+        "limits_met": true,
+        "live": {
+          "attempts": 102,
+          "debits": 102,
+          "feedback": 102,
+          "outcomes": {
+            "incorrect": 2,
+            "success": 98
+          },
+          "tasks": 100,
+          "unresolved": 0
+        },
+        "max_children": 6,
+        "max_gap_ms": 125.37,
+        "mean_gap_ms": 50.02,
+        "peak_mib": 173.31,
+        "samples": 260,
+        "seconds": 13.012
+      },
+      {
+        "cached_decisions": 40,
+        "extra_cpu_ids": [],
+        "limits_met": true,
+        "live": {
+          "attempts": 102,
+          "debits": 102,
+          "feedback": 102,
+          "outcomes": {
+            "incorrect": 2,
+            "success": 98
+          },
+          "tasks": 100,
+          "unresolved": 0
+        },
+        "max_children": 6,
+        "max_gap_ms": 138.06,
+        "mean_gap_ms": 50.02,
+        "peak_mib": 173.79,
+        "samples": 260,
+        "seconds": 13.008
+      }
+    ],
+    "sample_target_ms": 50
+  },
+  "deterministic": {
+    "data/local/cutoffs.json": "301ea92ec702516cc5d07f4e68917c18b943c3c1b4a1cd1c2dd81300e4dd7b03",
+    "data/local/development.sqlite": "9b031c05afa7f0ea16e4bca00c119682bc8bdea0dd6863587118277ec3985c12",
+    "data/local/manifest.csv": "7770b9529a4803ed9f4efa23504f0a897f7aa5b920d7fe28e48821f46a7ce57f",
+    "data/local/router.json": "f743da9130b0e50e885c29f025b688feaf574ca848217b2b00eda4bcab20e6a4",
+    "data/local/v2/deadline_grid.npz": "ac6017858e67434d9a70e0455dd212482bf67eead3a915d62275b8a99237434e",
+    "data/local/v2/development.json": "71e2ffff870b676e9d29636f399b5102d8ccf095f2211429f21eacb67c007252",
+    "data/local/v2/gsm8k.json": "a8848d73c6054a67f0883e10e39c887fda12d5a38a340492407fddad92ac1fe7",
+    "data/local/v2/numeric.json": "a6d0057c544318d9fb8d326bb134d7260a4570c955e4ad1a7a01e1005ad601f6",
+    "data/local/v2/selection.json": "d0b478f44cb5b76ed494089987dbc18db3a27470783ccf18960323ccf916df62",
+    "reports/AgentHub.html": "7c5cf163199c1977ccc32dabde56e34733526775a3d61104df32c93b5e7b37ac",
+    "reports/audit.json": "db629e8ee8678cbfe55c60b4e7446e8c46861e53888bf86327b1d3acccc73a3b",
+    "reports/broker/examples.json": "a9cedf1666e4494132a7905ca64d57de218668d7ec3801368730a3055de3b477",
+    "reports/development/calibration.svg": "8c030c769004f56fe6b768f884fa6afa73b3eab56492b6e3d71cb3a260e63e4c",
+    "reports/development/online.csv": "1ea7c5cc5cbc394800043ce1689f3b1bed62d7fb5d93b3c95e60a218b0aadd76",
+    "reports/development/slowdown.svg": "9e803fc84f939793cf07458b44839a4919dc13e95631a137fb843c7be0d2d23d",
+    "reports/development/static.csv": "06a7596e40a1681fa53f03a289da0a8a35fcf2199df54709ddb66b4793fb697d",
+    "reports/development/summary.json": "cecdfebbe2b0c9408564ad27a8f1c7f10415ae7e02e18bb0e692011e5674ec36",
+    "reports/pilot.json": "81ee6b5e653379d2f39f9fae044ecef52e3c3f9c2db9b9dbc4ea5ff41dfd8a2f",
+    "reports/runs.csv": "33eecbb4217c231b23be671c988499b2cdfb881c5873d123cec1b782a852b877",
+    "reports/study/audit.json": "34c33888c51f942e4a1ef342f7ac6c34705abea0f3b3d30b9e7c4d10b801fc61",
+    "reports/study/blocks.csv": "22d0629b5d46d473db1ba3b91ce14c96997a17c134b8b25b1878ab5d38f75b9e",
+    "reports/study/bootstrap.csv": "31729035a9162c37d4b9367b36d7e8d163575a21a95f60fb52a633600f8423e7",
+    "reports/study/calibration.svg": "3e5ffdc8cd6d8eea2e534565d987351eb5ecf34d15dc41864f48102cad389d85",
+    "reports/study/online.csv": "1a93e79d7af45660d95640d2cbc761ce5a85524a09908b6d84653ccd6c91fd61",
+    "reports/study/simulation.csv": "4dac67412438cb0cd4486e6d6806ea6782c9adb234cf9df0f0ec0ea8181b0107",
+    "reports/study/simulation.json": "48a8e46e87661e9e265db67e3ee8d54718f039fd9b74b845790f895bfce680e2",
+    "reports/study/slowdown.svg": "893bdaf2c44172ffc515296543518694bd976106bbe16a3a8243d60b6942c758",
+    "reports/study/spend.csv": "28242b8bedc06d40b1c5af44ee183535fac58824529029093886123b04c8e84a",
+    "reports/study/spend.svg": "213688b031c4fd78aac11dde0ccc058497911b0c357425ba879e3e11228c4573",
+    "reports/study/static.csv": "7da610f0168926431be66ec83d4a6c35b8af51eba8015a5adb74c4f40a384b6b",
+    "reports/study/summary.json": "7485cf42d939d52d5108b5e4119d8ed2064150ebdbedd1fc9c0dc8ad10b10c40",
+    "reports/study/swap.svg": "e00fc23d7ed50ae76633e5c9177da2f5987a7b372b59d5cff5299b5244a55d8d",
+    "reports/v2/all_pairs.csv": "fe8c91e85e0eb9e6f81712060ff709de22b2a5c8cf511932efac3b0f6b41fd62",
+    "reports/v2/audit.json": "0a7ee3ef96681c3f6aefefc74e7c1dff0c779a86f2974f143637d309dfd22826",
+    "reports/v2/bootstrap.csv": "72c0ea0769561ae4f33e62e1745b37f6761c2dd3744ccc0199be4bd3aad99a24",
+    "reports/v2/orders.csv": "3d60989492e126c295d3b2039dff1b12de183a8689201aa6f2e4ef5a2c7e39d8",
+    "reports/v2/regression.csv": "38fffe827b86fca6c6374c16acdac15d511203acdf5fe77a7d6ef264b69fe48c",
+    "reports/v2/summary.json": "472b2fd4cad087927d9eb509cb2b1b0899046c3494e19e6628ad9d61f16c1d47",
+    "reports/v2/switches.csv": "5d1820bdbc802c6a25679f71f612c3f2b8d245a2adfaf0c644481bf3bc08ec2d",
+    "reports/v2/week5/coverage.json": "781434536386e3f36d613a440c763ba8210a952f9d69951022c968f2e2583caf"
+  },
+  "faults": {
+    "indexed": true,
+    "trials": [
+      {
+        "ack_lag_ms": 222,
+        "attempts": 115,
+        "background": 108,
+        "cap": 115,
+        "crash_to_batch_done_ms": 724,
+        "debits": 115,
+        "feedback": 115,
+        "integrity": "ok",
+        "late_replies": 4,
+        "occupied_restart_ms": 568.031,
+        "outcomes": {
+          "rejected": 1,
+          "success": 106,
+          "timeout": 8
+        },
+        "precrash_tasks": 12,
+        "precrash_timeouts": 6,
+        "quarantined_restart_ms": 662.863,
+        "race": [
+          "rejected",
+          "success"
+        ],
+        "spent": 115,
+        "sum_timeline": [
+          {
+            "attempt": 13,
+            "cancelled_ms": 716,
+            "issued_ms": 0,
+            "reason": "ack",
+            "released_ms": 922
+          },
+          {
+            "attempt": 22,
+            "cancelled_ms": null,
+            "issued_ms": 922,
+            "reason": "result",
+            "released_ms": 977
+          },
+          {
+            "attempt": 27,
+            "cancelled_ms": 1691,
+            "issued_ms": 987,
+            "reason": "ack",
+            "released_ms": 1699
+          },
+          {
+            "attempt": 56,
+            "cancelled_ms": null,
+            "issued_ms": 1699,
+            "reason": "result",
+            "released_ms": 1703
+          },
+          {
+            "attempt": 65,
+            "cancelled_ms": 2702,
+            "issued_ms": 1991,
+            "reason": "replacement",
+            "released_ms": 4670
+          },
+          {
+            "attempt": 114,
+            "cancelled_ms": null,
+            "issued_ms": 4670,
+            "reason": "result",
+            "released_ms": 4679
+          },
+          {
+            "attempt": 115,
+            "cancelled_ms": null,
+            "issued_ms": 4688,
+            "reason": "result",
+            "released_ms": 4694
+          }
+        ],
+        "tasks": 115,
+        "unresolved": 0,
+        "worker_attempts": {
+          "sorter": 108,
+          "sum": 7
+        }
+      },
+      {
+        "ack_lag_ms": 195,
+        "attempts": 115,
+        "background": 108,
+        "cap": 115,
+        "crash_to_batch_done_ms": 714,
+        "debits": 115,
+        "feedback": 115,
+        "integrity": "ok",
+        "late_replies": 6,
+        "occupied_restart_ms": 595.969,
+        "outcomes": {
+          "rejected": 1,
+          "success": 100,
+          "timeout": 14
+        },
+        "precrash_tasks": 12,
+        "precrash_timeouts": 12,
+        "quarantined_restart_ms": 459.248,
+        "race": [
+          "rejected",
+          "success"
+        ],
+        "spent": 115,
+        "sum_timeline": [
+          {
+            "attempt": 13,
+            "cancelled_ms": 702,
+            "issued_ms": 0,
+            "reason": "ack",
+            "released_ms": 895
+          },
+          {
+            "attempt": 22,
+            "cancelled_ms": null,
+            "issued_ms": 895,
+            "reason": "result",
+            "released_ms": 928
+          },
+          {
+            "attempt": 27,
+            "cancelled_ms": 1668,
+            "issued_ms": 967,
+            "reason": "ack",
+            "released_ms": 1683
+          },
+          {
+            "attempt": 56,
+            "cancelled_ms": null,
+            "issued_ms": 1683,
+            "reason": "result",
+            "released_ms": 1689
+          },
+          {
+            "attempt": 65,
+            "cancelled_ms": 2668,
+            "issued_ms": 1967,
+            "reason": "replacement",
+            "released_ms": 4355
+          },
+          {
+            "attempt": 114,
+            "cancelled_ms": null,
+            "issued_ms": 4355,
+            "reason": "result",
+            "released_ms": 4376
+          },
+          {
+            "attempt": 115,
+            "cancelled_ms": null,
+            "issued_ms": 4382,
+            "reason": "result",
+            "released_ms": 4418
+          }
+        ],
+        "tasks": 115,
+        "unresolved": 0,
+        "worker_attempts": {
+          "sorter": 108,
+          "sum": 7
+        }
+      },
+      {
+        "ack_lag_ms": 172,
+        "attempts": 115,
+        "background": 108,
+        "cap": 115,
+        "crash_to_batch_done_ms": 634,
+        "debits": 115,
+        "feedback": 115,
+        "integrity": "ok",
+        "late_replies": 0,
+        "occupied_restart_ms": 466.243,
+        "outcomes": {
+          "rejected": 1,
+          "success": 112,
+          "timeout": 2
+        },
+        "precrash_tasks": 12,
+        "precrash_timeouts": 0,
+        "quarantined_restart_ms": 466.87,
+        "race": [
+          "rejected",
+          "success"
+        ],
+        "spent": 115,
+        "sum_timeline": [
+          {
+            "attempt": 13,
+            "cancelled_ms": 707,
+            "issued_ms": 0,
+            "reason": "ack",
+            "released_ms": 872
+          },
+          {
+            "attempt": 26,
+            "cancelled_ms": null,
+            "issued_ms": 872,
+            "reason": "result",
+            "released_ms": 900
+          },
+          {
+            "attempt": 27,
+            "cancelled_ms": 1610,
+            "issued_ms": 908,
+            "reason": "ack",
+            "released_ms": 1625
+          },
+          {
+            "attempt": 60,
+            "cancelled_ms": null,
+            "issued_ms": 1625,
+            "reason": "result",
+            "released_ms": 1653
+          },
+          {
+            "attempt": 65,
+            "cancelled_ms": 2498,
+            "issued_ms": 1797,
+            "reason": "replacement",
+            "released_ms": 4059
+          },
+          {
+            "attempt": 114,
+            "cancelled_ms": null,
+            "issued_ms": 4059,
+            "reason": "result",
+            "released_ms": 4069
+          },
+          {
+            "attempt": 115,
+            "cancelled_ms": null,
+            "issued_ms": 4076,
+            "reason": "result",
+            "released_ms": 4083
+          }
+        ],
+        "tasks": 115,
+        "unresolved": 0,
+        "worker_attempts": {
+          "sorter": 108,
+          "sum": 7
+        }
+      }
+    ]
+  },
+  "fresh": {
+    "device": "cuda",
+    "encoder_cache_hit": false,
+    "encoding_s": 27.65647750000005,
+    "gpu": {
+      "device_used_end_mib": 1414.5,
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "peak_allocated_mib": 234.96435546875,
+      "peak_reserved_mib": 324.0
+    },
+    "numeric_pct": 74.56978967495222,
+    "overhead": {
+      "gsm8k": {
+        "p50_ms": 0.0791,
+        "p95_ms": 0.12672,
+        "sha256": "87d44a1fc1730b41685f730fe8272c9657e43fade424c0520d8f629182a63dc0"
+      },
+      "multiple_choice": {
+        "p50_ms": 0.1037,
+        "p95_ms": 0.2625099999999999,
+        "sha256": "3f023220d2c68fb0efa55776112789e374d5eb2db631bcdf6a53f76326609e1e"
+      }
+    },
+    "parity": {
+      "burst": {
+        "cap": 3440,
+        "counts": {
+          "attempts": 1948,
+          "correct": 895,
+          "debits": 1948,
+          "events": 0,
+          "expired": 202,
+          "feedback": 1948,
+          "issued": 1948,
+          "late_release": 841,
+          "pending": 0,
+          "premium": 645,
+          "spent": 3238,
+          "tasks": 2150,
+          "timeout": 841,
+          "wrong": 212
+        },
+        "examples": {
+          "correct": {
+            "arrival": 0,
+            "credits": 3,
+            "finished": 438376,
+            "index": 5,
+            "issued": 376,
+            "model": "deepseek-v3.1",
+            "released": 438376,
+            "status": "correct",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {
+                  "4": [
+                    372,
+                    502000
+                  ]
+                },
+                "gemma-2-9b-it": {
+                  "1": [
+                    360,
+                    502000
+                  ],
+                  "8": [
+                    362,
+                    502000
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "6": [
+                    333,
+                    502000
+                  ],
+                  "7": [
+                    352,
+                    502000
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "0": [
+                    328,
+                    502000
+                  ],
+                  "9": [
+                    322,
+                    502000
+                  ]
+                }
+              },
+              "credits": 3427,
+              "remaining": 2143,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          },
+          "expired": {
+            "arrival": 2822805,
+            "credits": 0,
+            "finished": 3324805,
+            "index": 35,
+            "issued": null,
+            "model": "qwen2.5-7b-instruct",
+            "released": null,
+            "status": "expired",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {
+                  "31": [
+                    2823177,
+                    3324805
+                  ],
+                  "38": [
+                    2823183,
+                    3324805
+                  ]
+                },
+                "gemma-2-9b-it": {
+                  "32": [
+                    2823132,
+                    3324805
+                  ],
+                  "39": [
+                    2823143,
+                    3324805
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "30": [
+                    2823174,
+                    3324805
+                  ],
+                  "34": [
+                    2823161,
+                    3324805
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "33": [
+                    2823155,
+                    3324805
+                  ],
+                  "36": [
+                    2823152,
+                    3324805
+                  ]
+                }
+              },
+              "credits": 3369,
+              "remaining": 2111,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {
+                  "37": 3324805
+                }
+              }
+            }
+          },
+          "timeout": {
+            "arrival": 0,
+            "credits": 1,
+            "finished": 502000,
+            "index": 2,
+            "issued": 266328,
+            "model": "qwen2.5-7b-instruct",
+            "released": 526328,
+            "status": "timeout",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {
+                  "4": [
+                    372,
+                    502000
+                  ],
+                  "5": [
+                    376,
+                    502000
+                  ]
+                },
+                "gemma-2-9b-it": {
+                  "1": [
+                    360,
+                    502000
+                  ],
+                  "8": [
+                    362,
+                    502000
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "6": [
+                    333,
+                    502000
+                  ],
+                  "7": [
+                    352,
+                    502000
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "0": [
+                    328,
+                    502000
+                  ],
+                  "9": [
+                    322,
+                    502000
+                  ]
+                }
+              },
+              "credits": 3423,
+              "remaining": 2141,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {
+                  "3": 502000
+                }
+              }
+            }
+          },
+          "wrong": {
+            "arrival": 0,
+            "credits": 1,
+            "finished": 266328,
+            "index": 0,
+            "issued": 328,
+            "model": "qwen2.5-7b-instruct",
+            "released": 266328,
+            "status": "wrong",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {
+                  "9": [
+                    322,
+                    502000
+                  ]
+                }
+              },
+              "credits": 3439,
+              "remaining": 2149,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          }
+        },
+        "identity": "named-5480162b74fd2f6d3785be7a91b4de0f53fbddbabfbf8332a35a198e7d362c69-burst-81000-3f023220d2c68fb0efa55776112789e374d5eb2db631bcdf6a53f76326609e1e-aware",
+        "mismatches": 0,
+        "restart": {
+          "feedback": 1045,
+          "now": 108738707,
+          "occupied": 6,
+          "position": 1076,
+          "remaining": 1529
+        },
+        "seed": 81000
+      },
+      "primary": {
+        "cap": 3440,
+        "counts": {
+          "attempts": 2150,
+          "correct": 1256,
+          "debits": 2150,
+          "events": 0,
+          "feedback": 2150,
+          "issued": 2150,
+          "late_release": 479,
+          "pending": 0,
+          "premium": 644,
+          "spent": 3438,
+          "tasks": 2150,
+          "timeout": 479,
+          "wrong": 415
+        },
+        "examples": {
+          "correct": {
+            "arrival": 179092,
+            "credits": 1,
+            "finished": 481493,
+            "index": 3,
+            "issued": 179493,
+            "model": "qwen2.5-7b-instruct",
+            "released": 481493,
+            "status": "correct",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {
+                  "1": [
+                    63304,
+                    564944
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "2": [
+                    137611,
+                    639131
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "0": [
+                    328,
+                    502000
+                  ]
+                }
+              },
+              "credits": 3435,
+              "remaining": 2147,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          },
+          "timeout": {
+            "arrival": 197362,
+            "credits": 1,
+            "finished": 699362,
+            "index": 4,
+            "issued": 266328,
+            "model": "qwen2.5-7b-instruct",
+            "released": 799362,
+            "status": "timeout",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {
+                  "1": [
+                    63304,
+                    564944
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "2": [
+                    137611,
+                    639131
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "0": [
+                    328,
+                    502000
+                  ],
+                  "3": [
+                    179493,
+                    681092
+                  ]
+                }
+              },
+              "credits": 3434,
+              "remaining": 2146,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          },
+          "wrong": {
+            "arrival": 0,
+            "credits": 1,
+            "finished": 266328,
+            "index": 0,
+            "issued": 328,
+            "model": "qwen2.5-7b-instruct",
+            "released": 266328,
+            "status": "wrong",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              },
+              "credits": 3440,
+              "remaining": 2150,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          }
+        },
+        "identity": "named-5480162b74fd2f6d3785be7a91b4de0f53fbddbabfbf8332a35a198e7d362c69-primary-81000-3f023220d2c68fb0efa55776112789e374d5eb2db631bcdf6a53f76326609e1e-aware",
+        "mismatches": 0,
+        "restart": {
+          "feedback": 1071,
+          "now": 109182811,
+          "occupied": 4,
+          "position": 1076,
+          "remaining": 1775
+        },
+        "seed": 81000
+      }
+    },
+    "pilot": {
+      "high_pp": 6.1187061822817075,
+      "low_pp": 4.767367750159338,
+      "mean_pp": 5.411089866156788,
+      "ties": 0,
+      "wins": 30
+    },
+    "primary": {
+      "high_pp": 10.010852713178293,
+      "low_pp": 9.24031007751938,
+      "mean_pp": 9.61860465116279,
+      "ties": 0,
+      "wins": 30
+    },
+    "selected_scheduler": "aware",
+    "selected_scorer": "numeric",
+    "semantic_gain_pp": -10.26768642447422,
+    "semantic_pct": 64.302103250478,
+    "transfer": {
+      "bootstrap_draws": 1000,
+      "high_pp": 23.28683333333333,
+      "low_pp": 16.173,
+      "max_pp": 22.4,
+      "mean_pp": 19.76,
+      "min_pp": 17.4,
+      "orders": 30,
+      "ties": 0,
+      "wins": 30
+    },
+    "versions": {
+      "numpy": "1.26.4",
+      "scikit-learn": "1.5.1",
+      "torch": "2.8.0+cu126",
+      "transformers": "4.53.3"
+    }
+  },
+  "observed": {
+    "data/local/v2/embeddings.npz": {
+      "fresh": "0d636a111df64fa46952d1844257438cbfb725501a7f92b597e252062db4a653",
+      "reference": "0d636a111df64fa46952d1844257438cbfb725501a7f92b597e252062db4a653"
+    },
+    "data/local/v2/heads.npz": {
+      "fresh": "3bbda8fa1a2024f39cf150b21e9c7bfc11eba75641041af51ee5f83db94c279e",
+      "reference": "3bbda8fa1a2024f39cf150b21e9c7bfc11eba75641041af51ee5f83db94c279e"
+    },
+    "reports/v2/semantic_calibration.csv": {
+      "fresh": "138455c1bfe80d8a454787b2e09fb2cd876f32d30a8487a1860f4ef276d02231",
+      "reference": "138455c1bfe80d8a454787b2e09fb2cd876f32d30a8487a1860f4ef276d02231"
+    },
+    "reports/v2/week5/queue_runs.csv": {
+      "fresh": "c8f2e64969267dc0371b533b0d27e7ff16e8ad9da8bc90950c11c392c1df9040",
+      "reference": "892d28121c08affd773853ea05aa99e665abbe45c7af820163e846bce0443099"
+    },
+    "reports/v2/week5/transfer.json": {
+      "fresh": "c86f17d4310a26283d3c9657e7530139c3ac9b27f441ddb6bdc1cba9ea72eff7",
+      "reference": "c86f17d4310a26283d3c9657e7530139c3ac9b27f441ddb6bdc1cba9ea72eff7"
+    },
+    "reports/v2/week5/transfer_bootstrap.csv": {
+      "fresh": "3c878e7aa1a45327a9c20699811abb64b2e4c3b8f0430d4a86747886c1e0a17d",
+      "reference": "3c878e7aa1a45327a9c20699811abb64b2e4c3b8f0430d4a86747886c1e0a17d"
+    },
+    "reports/v2/week5/transfer_runs.csv": {
+      "fresh": "74756b9003228964b3f136e739e7bf052a0d906dfa72f2fbeb7f4ee42dbd875c",
+      "reference": "74756b9003228964b3f136e739e7bf052a0d906dfa72f2fbeb7f4ee42dbd875c"
+    },
+    "reports/v2/week7/parity.json": {
+      "fresh": "21580882b411eb0aac6e9e9895e6f3928c935c068289a7477b63dff3fe965d6a",
+      "reference": "3cbc231c30c1d3caaeb2b132a7794461b41b5e000f2702d3a130afe8f82c286c"
+    }
+  },
+  "reference": {
+    "device": "cuda",
+    "encoder_cache_hit": false,
+    "encoding_s": 34.35409459999937,
+    "gpu": {
+      "device_used_end_mib": 1414.5,
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "peak_allocated_mib": 234.96435546875,
+      "peak_reserved_mib": 324.0
+    },
+    "numeric_pct": 74.56978967495222,
+    "overhead": {
+      "gsm8k": {
+        "p50_ms": 0.11965,
+        "p95_ms": 0.274225,
+        "sha256": "6898cc6415ebbed3f4b2e46e5ecb927e3bc990402e1f254264624f4979bdab3c"
+      },
+      "multiple_choice": {
+        "p50_ms": 0.1342,
+        "p95_ms": 0.35299499999999934,
+        "sha256": "0005c770b611464520de58210c44c10dec6edc4ab66de34816773f35024000a7"
+      }
+    },
+    "parity": {
+      "burst": {
+        "cap": 3440,
+        "counts": {
+          "attempts": 1950,
+          "correct": 897,
+          "debits": 1950,
+          "events": 0,
+          "expired": 200,
+          "feedback": 1950,
+          "issued": 1950,
+          "late_release": 853,
+          "pending": 0,
+          "premium": 645,
+          "spent": 3240,
+          "tasks": 2150,
+          "timeout": 853,
+          "wrong": 200
+        },
+        "examples": {
+          "correct": {
+            "arrival": 0,
+            "credits": 3,
+            "finished": 438427,
+            "index": 5,
+            "issued": 427,
+            "model": "deepseek-v3.1",
+            "released": 438427,
+            "status": "correct",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {
+                  "4": [
+                    381,
+                    502000
+                  ]
+                },
+                "gemma-2-9b-it": {
+                  "1": [
+                    416,
+                    502000
+                  ],
+                  "8": [
+                    394,
+                    502000
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "6": [
+                    356,
+                    502000
+                  ],
+                  "7": [
+                    378,
+                    502000
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "0": [
+                    348,
+                    502000
+                  ],
+                  "9": [
+                    343,
+                    502000
+                  ]
+                }
+              },
+              "credits": 3427,
+              "remaining": 2143,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          },
+          "expired": {
+            "arrival": 2822805,
+            "credits": 0,
+            "finished": 3324805,
+            "index": 37,
+            "issued": null,
+            "model": "qwen2.5-7b-instruct",
+            "released": null,
+            "status": "expired",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {
+                  "35": [
+                    2823217,
+                    3324805
+                  ],
+                  "38": [
+                    2823213,
+                    3324805
+                  ]
+                },
+                "gemma-2-9b-it": {
+                  "32": [
+                    2823154,
+                    3324805
+                  ],
+                  "39": [
+                    2823183,
+                    3324805
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "31": [
+                    2823211,
+                    3324805
+                  ],
+                  "34": [
+                    2823191,
+                    3324805
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "33": [
+                    2823179,
+                    3324805
+                  ],
+                  "36": [
+                    2823162,
+                    3324805
+                  ]
+                }
+              },
+              "credits": 3369,
+              "remaining": 2111,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {
+                  "30": 3324805
+                }
+              }
+            }
+          },
+          "timeout": {
+            "arrival": 0,
+            "credits": 1,
+            "finished": 502000,
+            "index": 2,
+            "issued": 266348,
+            "model": "qwen2.5-7b-instruct",
+            "released": 526348,
+            "status": "timeout",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {
+                  "4": [
+                    381,
+                    502000
+                  ],
+                  "5": [
+                    427,
+                    502000
+                  ]
+                },
+                "gemma-2-9b-it": {
+                  "1": [
+                    416,
+                    502000
+                  ],
+                  "8": [
+                    394,
+                    502000
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "6": [
+                    356,
+                    502000
+                  ],
+                  "7": [
+                    378,
+                    502000
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "0": [
+                    348,
+                    502000
+                  ],
+                  "9": [
+                    343,
+                    502000
+                  ]
+                }
+              },
+              "credits": 3423,
+              "remaining": 2141,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {
+                  "3": 502000
+                }
+              }
+            }
+          },
+          "wrong": {
+            "arrival": 0,
+            "credits": 1,
+            "finished": 266348,
+            "index": 0,
+            "issued": 348,
+            "model": "qwen2.5-7b-instruct",
+            "released": 266348,
+            "status": "wrong",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {
+                  "9": [
+                    343,
+                    502000
+                  ]
+                }
+              },
+              "credits": 3439,
+              "remaining": 2149,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          }
+        },
+        "identity": "named-5480162b74fd2f6d3785be7a91b4de0f53fbddbabfbf8332a35a198e7d362c69-burst-81000-0005c770b611464520de58210c44c10dec6edc4ab66de34816773f35024000a7-aware",
+        "mismatches": 0,
+        "restart": {
+          "feedback": 1046,
+          "now": 108738767,
+          "occupied": 6,
+          "position": 1076,
+          "remaining": 1528
+        },
+        "seed": 81000
+      },
+      "primary": {
+        "cap": 3440,
+        "counts": {
+          "attempts": 2150,
+          "correct": 1256,
+          "debits": 2150,
+          "events": 0,
+          "feedback": 2150,
+          "issued": 2150,
+          "late_release": 479,
+          "pending": 0,
+          "premium": 644,
+          "spent": 3438,
+          "tasks": 2150,
+          "timeout": 479,
+          "wrong": 415
+        },
+        "examples": {
+          "correct": {
+            "arrival": 179092,
+            "credits": 1,
+            "finished": 481529,
+            "index": 3,
+            "issued": 179529,
+            "model": "qwen2.5-7b-instruct",
+            "released": 481529,
+            "status": "correct",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {
+                  "1": [
+                    63360,
+                    564944
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "2": [
+                    137670,
+                    639131
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "0": [
+                    348,
+                    502000
+                  ]
+                }
+              },
+              "credits": 3435,
+              "remaining": 2147,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          },
+          "timeout": {
+            "arrival": 197362,
+            "credits": 1,
+            "finished": 699362,
+            "index": 4,
+            "issued": 266348,
+            "model": "qwen2.5-7b-instruct",
+            "released": 799362,
+            "status": "timeout",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {
+                  "1": [
+                    63360,
+                    564944
+                  ]
+                },
+                "llama3-70b-instruct": {
+                  "2": [
+                    137670,
+                    639131
+                  ]
+                },
+                "qwen2.5-7b-instruct": {
+                  "0": [
+                    348,
+                    502000
+                  ],
+                  "3": [
+                    179529,
+                    681092
+                  ]
+                }
+              },
+              "credits": 3434,
+              "remaining": 2146,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          },
+          "wrong": {
+            "arrival": 0,
+            "credits": 1,
+            "finished": 266348,
+            "index": 0,
+            "issued": 348,
+            "model": "qwen2.5-7b-instruct",
+            "released": 266348,
+            "status": "wrong",
+            "view": {
+              "active": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              },
+              "credits": 3440,
+              "remaining": 2150,
+              "waiting": {
+                "deepseek-v3.1": {},
+                "gemma-2-9b-it": {},
+                "llama3-70b-instruct": {},
+                "qwen2.5-7b-instruct": {}
+              }
+            }
+          }
+        },
+        "identity": "named-5480162b74fd2f6d3785be7a91b4de0f53fbddbabfbf8332a35a198e7d362c69-primary-81000-0005c770b611464520de58210c44c10dec6edc4ab66de34816773f35024000a7-aware",
+        "mismatches": 0,
+        "restart": {
+          "feedback": 1071,
+          "now": 109182841,
+          "occupied": 4,
+          "position": 1076,
+          "remaining": 1773
+        },
+        "seed": 81000
+      }
+    },
+    "pilot": {
+      "high_pp": 6.118546845124282,
+      "low_pp": 4.7546207775653295,
+      "mean_pp": 5.404716379859783,
+      "ties": 0,
+      "wins": 30
+    },
+    "primary": {
+      "high_pp": 10.006240310077521,
+      "low_pp": 9.243410852713177,
+      "mean_pp": 9.61860465116279,
+      "ties": 0,
+      "wins": 30
+    },
+    "selected_scheduler": "aware",
+    "selected_scorer": "numeric",
+    "semantic_gain_pp": -13.779477374123651,
+    "semantic_pct": 60.79031230082857,
+    "transfer": {
+      "bootstrap_draws": 1000,
+      "high_pp": 23.28683333333333,
+      "low_pp": 16.173,
+      "max_pp": 22.4,
+      "mean_pp": 19.76,
+      "min_pp": 17.4,
+      "orders": 30,
+      "ties": 0,
+      "wins": 30
+    },
+    "versions": {
+      "numpy": "1.26.4",
+      "scikit-learn": "1.5.1",
+      "torch": "2.8.0+cu126",
+      "transformers": "4.53.3"
+    }
+  },
+  "repeated_80": {
+    "baseline": {
+      "median_p95_ms": 1287.7843000001121,
+      "on_time": 4135,
+      "passed": 0,
+      "peak_rss_mib": 96.26171875,
+      "qualified": false
+    },
+    "indexed": {
+      "median_p95_ms": 387.7168999999867,
+      "on_time": 23934,
+      "passed": 4,
+      "peak_rss_mib": 98.3046875,
+      "qualified": true
+    }
+  },
+  "resources": {
+    "cpu_ids": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "python": "3.12.2",
+    "sample_ms": 200,
+    "stages": {
+      "demo": {
+        "peak_mib": 178.16,
+        "peak_threads": 33,
+        "seconds": 41.62
+      },
+      "develop": {
+        "peak_mib": 118.18,
+        "peak_threads": 10,
+        "seconds": 27.94
+      },
+      "evaluate-v2": {
+        "peak_mib": 142.27,
+        "peak_threads": 25,
+        "seconds": 204.59
+      },
+      "faults": {
+        "seconds": 18.62
+      },
+      "pilot": {
+        "peak_mib": 33.16,
+        "peak_threads": 7,
+        "seconds": 3.46
+      },
+      "pools": {
+        "peak_mib": 196.67,
+        "peak_threads": 25,
+        "seconds": 43.21
+      },
+      "prepare": {
+        "peak_mib": 62.28,
+        "peak_threads": 22,
+        "seconds": 1.42
+      },
+      "queues": {
+        "peak_mib": 120.37,
+        "peak_threads": 10,
+        "seconds": 20.84
+      },
+      "replay-v2": {
+        "peak_mib": 181.3,
+        "peak_threads": 30,
+        "seconds": 31.05
+      },
+      "report": {
+        "peak_mib": 28.34,
+        "peak_threads": 7,
+        "seconds": 0.62
+      },
+      "semantics": {
+        "peak_mib": 1395.96,
+        "peak_threads": 44,
+        "seconds": 76.43
+      },
+      "study": {
+        "peak_mib": 138.69,
+        "peak_threads": 25,
+        "seconds": 217.57
+      },
+      "sweep": {
+        "seconds": 713.47
+      }
+    },
+    "system": "Windows"
+  },
+  "sweep_setup": {
+    "args": {
+      "mode": "paired",
+      "name": "release",
+      "rates": [
+        5,
+        10,
+        20,
+        40,
+        80
+      ],
+      "rounds": 1,
+      "smoke": false,
+      "workers": null
+    },
+    "sources": {
+      "__init__.py": "9f0cd5aa1ee0d01f105b1a3d305bdba88d33831108dd97505b264b007348acf4",
+      "broker.py": "95af0cc875cef7e7677880f7006a5bf66e6f4f03b8b7d12499dd5c7fd39af469",
+      "driver.py": "1cae0bf28cd24ac1174c2f79ac04182fec6e55d03797d1b94a6f3ddfbf364116",
+      "http.py": "c546c59a42fb46ae8e2478885a01aec45b9fc0e7ffeb8a056e36765a1e288bdf",
+      "indexed.py": "9a748c083c3fe7c67f94aca11ddfdfef6a5a3c7642dd68ceb8a5a516f1d92d06",
+      "load.toml": "ed5bd947eab081add4284574dc3b93bf7b31bdce93241911b6a039b0c2e95045",
+      "metrics.py": "af37166c66a767999602ee3d77e9ba46dc905b502d1e7b83aff61e4e1367d604",
+      "parity.py": "2423018bbeaaab829af9de724459f4d07df57c259f376d1fbcd5e512a7c62dce",
+      "profile.py": "4d9f69c116e96715e2ef306f9c592a81116f2909a3220153194d540270f868d4",
+      "recovery.py": "a0744c6f55371e0e54f921186770980d1ea4a19cae06411374cec00672cdfa0d",
+      "report.py": "75b674e1d4731fa8f53cfd3b35b330ebd29683a1df2402d90dfc969b035885e4",
+      "run.py": "e888d8221781c76f30b682851a8042af7d042ae4f7c0bbdeb65671151fc97a7f"
+    }
+  }
+}

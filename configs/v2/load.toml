@@ -1,0 +1,29 @@
+# Loopback arithmetic only. Same workload for both implementations.
+version = 1
+cpu_ids = [0, 2, 4, 6]
+warm_s = 10
+window_s = 60
+drain_s = 5
+deadline_ms = 1000
+attempt_ms = 1500
+payload_ints = 32
+delay_ms = [20, 40] # alternating sum, sort
+claim_pause_ms = 200 # after empty claim, drain consecutive assignments immediately
+status_pause_ms = 100
+lease_ms = 30000
+renew_s = 10
+slots = 100
+workers = 10
+identities = [4, 10, 25, 50, 100]
+rates = [5, 10, 20, 40, 80, 160, 320]
+repeat = 5
+min_pass = 4
+min_success = 0.99
+max_p95_ms = 500
+max_lag_p95_ms = 25
+# Average unfinished DB tasks in last vs first 10 seconds. Allow one task of noise.
+backlog_tolerance = 1
+resource_stop_mib = 512
+max_http_s = 2
+control_broker_sha256 = "95af0cc875cef7e7677880f7006a5bf66e6f4f03b8b7d12499dd5c7fd39af469"
+control_http_sha256 = "c546c59a42fb46ae8e2478885a01aec45b9fc0e7ffeb8a056e36765a1e288bdf"

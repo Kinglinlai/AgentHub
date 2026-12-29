@@ -1,0 +1,492 @@
+{
+  "accuracy_only": {
+    "caps": {
+      "30": {
+        "headroom_pp": 5.812619502868074,
+        "oracle": {
+          "premium": 37,
+          "success_pct": 89.48374760994264,
+          "successes": 468
+        },
+        "policies": {
+          "family": {
+            "max_pct": 81.83556405353728,
+            "mean_credits": 833.1333333333333,
+            "mean_premium": 155.06666666666666,
+            "mean_success_pct": 81.62523900573613,
+            "mean_timeouts": 0,
+            "min_pct": 81.26195028680688
+          },
+          "length": {
+            "max_pct": 83.93881453154876,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 83.67112810707457,
+            "mean_timeouts": 0,
+            "min_pct": 83.36520076481835
+          },
+          "random": {
+            "max_pct": 83.93881453154876,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 82.48565965583174,
+            "mean_timeouts": 0,
+            "min_pct": 81.45315487571702
+          },
+          "standard": {
+            "max_pct": 82.40917782026769,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 82.40917782026769,
+            "mean_timeouts": 0,
+            "min_pct": 82.40917782026769
+          }
+        },
+        "winner": "length"
+      }
+    },
+    "cells": {
+      "both": 399,
+      "neither": 55,
+      "premium_only": 37,
+      "standard_only": 32
+    },
+    "deadline_s": null
+  },
+  "config": {
+    "deadline_percentile": 80,
+    "family_prior_count": 20,
+    "min_fit": 1000,
+    "min_headroom_pp": 2,
+    "min_validation": 300,
+    "order_seed": 1000,
+    "orders": 30,
+    "premium": "llama3-70b-instruct",
+    "primary_percent": 30,
+    "split_seed": 42,
+    "standard": "gemma-2-9b-it",
+    "sweep": [
+      0,
+      10,
+      30,
+      50,
+      100
+    ]
+  },
+  "deadline_s": 0.502,
+  "diagnostics": {
+    "families": {
+      "binary": {
+        "both": 54,
+        "fit_estimate": 0.12282510705431599,
+        "n": 80,
+        "neither": 7,
+        "premium_only": 17,
+        "standard_only": 2
+      },
+      "extended_choice": {
+        "both": 35,
+        "fit_estimate": 0.1860883283848272,
+        "n": 93,
+        "neither": 25,
+        "premium_only": 21,
+        "standard_only": 12
+      },
+      "short_choice": {
+        "both": 170,
+        "fit_estimate": 0.28000037854514287,
+        "n": 350,
+        "neither": 41,
+        "premium_only": 124,
+        "standard_only": 15
+      }
+    },
+    "length": {
+      "cutoff_chars": 931.9,
+      "fit": {
+        "above": {
+          "n": 627,
+          "net_accuracy_wins": -10,
+          "net_on_time_wins": 210
+        },
+        "at_or_below": {
+          "n": 1461,
+          "net_accuracy_wins": 13,
+          "net_on_time_wins": 287
+        }
+      },
+      "validation": {
+        "above": {
+          "n": 165,
+          "net_accuracy_wins": 7,
+          "net_on_time_wins": 65
+        },
+        "at_or_below": {
+          "n": 358,
+          "net_accuracy_wins": -2,
+          "net_on_time_wins": 68
+        }
+      }
+    },
+    "premium_only_standard_correct_but_late": 127,
+    "standard_only_premium_correct_but_late": 7,
+    "workers": {
+      "premium": {
+        "correct": 436,
+        "late": 22,
+        "on_time_correct": 421,
+        "p50_seconds": 0.293,
+        "p95_seconds": 0.44079999999999997
+      },
+      "standard": {
+        "correct": 431,
+        "late": 177,
+        "on_time_correct": 288,
+        "p50_seconds": 0.493,
+        "p95_seconds": 2.3583
+      }
+    }
+  },
+  "fit": 2088,
+  "gate": {
+    "fit": true,
+    "headroom": true,
+    "validation": true
+  },
+  "p70": {
+    "caps": {
+      "30": {
+        "headroom_pp": 10.274059910771193,
+        "oracle": {
+          "premium": 156,
+          "success_pct": 64.24474187380497,
+          "successes": 336
+        },
+        "policies": {
+          "family": {
+            "max_pct": 51.24282982791587,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 49.636711281070745,
+            "mean_timeouts": 209.46666666666667,
+            "min_pct": 47.60994263862333
+          },
+          "length": {
+            "max_pct": 54.493307839388144,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 53.970681963033776,
+            "mean_timeouts": 184.4,
+            "min_pct": 53.154875717017205
+          },
+          "random": {
+            "max_pct": 49.7131931166348,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 48.202676864244744,
+            "mean_timeouts": 214.86666666666667,
+            "min_pct": 46.08030592734226
+          },
+          "standard": {
+            "max_pct": 34.41682600382409,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 34.41682600382409,
+            "mean_timeouts": 299,
+            "min_pct": 34.41682600382409
+          }
+        },
+        "winner": "length"
+      }
+    },
+    "cells": {
+      "both": 163,
+      "neither": 85,
+      "premium_only": 258,
+      "standard_only": 17
+    },
+    "deadline_s": 0.49
+  },
+  "p90": {
+    "caps": {
+      "30": {
+        "headroom_pp": 12.383683875079669,
+        "oracle": {
+          "premium": 84,
+          "success_pct": 87.38049713193116,
+          "successes": 457
+        },
+        "policies": {
+          "family": {
+            "max_pct": 76.48183556405354,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 74.9968132568515,
+            "mean_timeouts": 57.766666666666666,
+            "min_pct": 72.08413001912047
+          },
+          "length": {
+            "max_pct": 74.5697896749522,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 74.11089866156787,
+            "mean_timeouts": 63.96666666666667,
+            "min_pct": 73.80497131931166
+          },
+          "random": {
+            "max_pct": 75.33460803059273,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 73.8750796685787,
+            "mean_timeouts": 60.733333333333334,
+            "min_pct": 71.70172084130019
+          },
+          "standard": {
+            "max_pct": 71.31931166347992,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 71.31931166347992,
+            "mean_timeouts": 78,
+            "min_pct": 71.31931166347992
+          }
+        },
+        "winner": "family"
+      }
+    },
+    "cells": {
+      "both": 338,
+      "neither": 66,
+      "premium_only": 84,
+      "standard_only": 35
+    },
+    "deadline_s": 0.5545
+  },
+  "primary": {
+    "caps": {
+      "0": {
+        "headroom_pp": 0.0,
+        "oracle": {
+          "premium": 0,
+          "success_pct": 55.06692160611855,
+          "successes": 288
+        },
+        "policies": {
+          "family": {
+            "max_pct": 55.06692160611855,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 55.06692160611855,
+            "mean_timeouts": 177,
+            "min_pct": 55.06692160611855
+          },
+          "length": {
+            "max_pct": 55.06692160611855,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 55.06692160611855,
+            "mean_timeouts": 177,
+            "min_pct": 55.06692160611855
+          },
+          "random": {
+            "max_pct": 55.06692160611855,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 55.06692160611855,
+            "mean_timeouts": 177,
+            "min_pct": 55.06692160611855
+          },
+          "standard": {
+            "max_pct": 55.06692160611855,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 55.06692160611855,
+            "mean_timeouts": 177,
+            "min_pct": 55.06692160611855
+          }
+        },
+        "winner": "family"
+      },
+      "10": {
+        "headroom_pp": 4.282982791587003,
+        "oracle": {
+          "premium": 52,
+          "success_pct": 65.00956022944551,
+          "successes": 340
+        },
+        "policies": {
+          "family": {
+            "max_pct": 60.22944550669216,
+            "mean_credits": 627,
+            "mean_premium": 52,
+            "mean_success_pct": 58.081580624601656,
+            "mean_timeouts": 159.53333333333333,
+            "min_pct": 55.831739961759084
+          },
+          "length": {
+            "max_pct": 61.5678776290631,
+            "mean_credits": 627,
+            "mean_premium": 52,
+            "mean_success_pct": 60.72657743785851,
+            "mean_timeouts": 141.83333333333334,
+            "min_pct": 60.22944550669216
+          },
+          "random": {
+            "max_pct": 59.08221797323136,
+            "mean_credits": 627,
+            "mean_premium": 52,
+            "mean_success_pct": 57.53983428935628,
+            "mean_timeouts": 161.4,
+            "min_pct": 55.831739961759084
+          },
+          "standard": {
+            "max_pct": 55.06692160611855,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 55.06692160611855,
+            "mean_timeouts": 177,
+            "min_pct": 55.06692160611855
+          }
+        },
+        "winner": "length"
+      },
+      "100": {
+        "headroom_pp": 5.544933078393882,
+        "oracle": {
+          "premium": 162,
+          "success_pct": 86.04206500956023,
+          "successes": 450
+        },
+        "policies": {
+          "family": {
+            "max_pct": 80.49713193116635,
+            "mean_credits": 1569,
+            "mean_premium": 523,
+            "mean_success_pct": 80.49713193116635,
+            "mean_timeouts": 22,
+            "min_pct": 80.49713193116635
+          },
+          "length": {
+            "max_pct": 80.49713193116635,
+            "mean_credits": 1569,
+            "mean_premium": 523,
+            "mean_success_pct": 80.49713193116635,
+            "mean_timeouts": 22,
+            "min_pct": 80.49713193116635
+          },
+          "random": {
+            "max_pct": 80.49713193116635,
+            "mean_credits": 1569,
+            "mean_premium": 523,
+            "mean_success_pct": 80.49713193116635,
+            "mean_timeouts": 22,
+            "min_pct": 80.49713193116635
+          },
+          "standard": {
+            "max_pct": 55.06692160611855,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 55.06692160611855,
+            "mean_timeouts": 177,
+            "min_pct": 55.06692160611855
+          }
+        },
+        "winner": "family"
+      },
+      "30": {
+        "headroom_pp": 17.871255576800507,
+        "oracle": {
+          "premium": 156,
+          "success_pct": 84.89483747609943,
+          "successes": 444
+        },
+        "policies": {
+          "family": {
+            "max_pct": 65.77437858508604,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 64.01529636711281,
+            "mean_timeouts": 124.8,
+            "min_pct": 62.1414913957935
+          },
+          "length": {
+            "max_pct": 67.49521988527725,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 67.02358189929892,
+            "mean_timeouts": 107.16666666666667,
+            "min_pct": 66.1567877629063
+          },
+          "random": {
+            "max_pct": 64.05353728489484,
+            "mean_credits": 835,
+            "mean_premium": 156,
+            "mean_success_pct": 62.38368387507967,
+            "mean_timeouts": 130.63333333333333,
+            "min_pct": 59.08221797323136
+          },
+          "standard": {
+            "max_pct": 55.06692160611855,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 55.06692160611855,
+            "mean_timeouts": 177,
+            "min_pct": 55.06692160611855
+          }
+        },
+        "winner": "length"
+      },
+      "50": {
+        "headroom_pp": 14.021669853409819,
+        "oracle": {
+          "premium": 162,
+          "success_pct": 86.04206500956023,
+          "successes": 450
+        },
+        "policies": {
+          "family": {
+            "max_pct": 73.4225621414914,
+            "mean_credits": 1045,
+            "mean_premium": 261,
+            "mean_success_pct": 70.66284257488846,
+            "mean_timeouts": 89.2,
+            "min_pct": 68.83365200764818
+          },
+          "length": {
+            "max_pct": 72.65774378585085,
+            "mean_credits": 1045,
+            "mean_premium": 261,
+            "mean_success_pct": 72.02039515615041,
+            "mean_timeouts": 76.63333333333334,
+            "min_pct": 71.70172084130019
+          },
+          "random": {
+            "max_pct": 70.5544933078394,
+            "mean_credits": 1045,
+            "mean_premium": 261,
+            "mean_success_pct": 67.60994263862332,
+            "mean_timeouts": 99.8,
+            "min_pct": 65.00956022944551
+          },
+          "standard": {
+            "max_pct": 55.06692160611855,
+            "mean_credits": 523,
+            "mean_premium": 0,
+            "mean_success_pct": 55.06692160611855,
+            "mean_timeouts": 177,
+            "min_pct": 55.06692160611855
+          }
+        },
+        "winner": "length"
+      }
+    },
+    "cells": {
+      "both": 259,
+      "neither": 73,
+      "premium_only": 162,
+      "standard_only": 29
+    },
+    "deadline_s": 0.502
+  },
+  "revision": "ea4b6e1b29d9a734f55f0a637baf326bad6aa681",
+  "validation": 523
+}

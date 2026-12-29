@@ -1,0 +1,17 @@
+# The frozen study protocol includes a file-level SHA-256 digest.
+configs/*.toml text eol=lf
+configs/v2/*.toml text eol=lf
+reports/v2/*.json text eol=lf
+reports/v2/week5/*.json text eol=lf
+reports/v2/week7/*.json text eol=lf
+reports/v2/week8/*.json text eol=lf
+*.py text eol=lf
+*.svg text eol=lf
+*.html text eol=lf
+*.csv text eol=crlf
+reports/*.json text eol=crlf
+reports/broker/**/*.json text eol=crlf
+reports/reproduction/**/*.json text eol=crlf
+reports/broker/examples.json text eol=lf
+reports/study/*.json text eol=lf
+reports/development/*.json text eol=lf

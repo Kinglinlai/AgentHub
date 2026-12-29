@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="490" viewBox="0 0 920 490" font-family="Segoe UI,Arial,sans-serif">
+<title>The router moved calls away from the slower worker</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="34" y="41" font-size="24" fill="#162c42" font-weight="700" text-anchor="start">The router moved calls away from the slower worker</text>
+<text x="34" y="69" font-size="15" fill="#466079" font-weight="400" text-anchor="start">Premium duration tripled in the middle third. Both policies explored on 5% of decisions and saw immediate feedback.</text>
+<rect x="35" y="92" width="13" height="13" fill="#3955a3"/>
+<text x="55" y="104" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">Fixed weights</text>
+<rect x="222" y="92" width="13" height="13" fill="#057667"/>
+<text x="242" y="104" font-size="15" fill="#162c42" font-weight="400" text-anchor="start">Online updates</text>
+<text x="82" y="149" font-size="17" fill="#162c42" font-weight="700" text-anchor="start">Premium share</text>
+<line x1="82" y1="436" x2="432" y2="436" stroke="#dce3ec"/>
+<text x="74" y="441" font-size="13" fill="#466079" font-weight="400" text-anchor="end">0%</text>
+<line x1="82" y1="376" x2="432" y2="376" stroke="#dce3ec"/>
+<text x="74" y="381" font-size="13" fill="#466079" font-weight="400" text-anchor="end">20%</text>
+<line x1="82" y1="316" x2="432" y2="316" stroke="#dce3ec"/>
+<text x="74" y="321" font-size="13" fill="#466079" font-weight="400" text-anchor="end">40%</text>
+<line x1="82" y1="256" x2="432" y2="256" stroke="#dce3ec"/>
+<text x="74" y="261" font-size="13" fill="#466079" font-weight="400" text-anchor="end">60%</text>
+<line x1="82" y1="196" x2="432" y2="196" stroke="#dce3ec"/>
+<text x="74" y="201" font-size="13" fill="#466079" font-weight="400" text-anchor="end">80%</text>
+<text x="140" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Before</text>
+<rect x="98" y="356.2513966480447" width="38" height="79.7486033519553" fill="#3955a3"/>
+<text x="117" y="348.2513966480447" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">26.6</text>
+<rect x="144" y="364.03072625698326" width="38" height="71.96927374301674" fill="#057667"/>
+<text x="163" y="356.03072625698326" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">24.0</text>
+<text x="256" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Slowdown</text>
+<rect x="214" y="349.4309623430962" width="38" height="86.56903765690379" fill="#3955a3"/>
+<text x="233" y="341.4309623430962" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">28.9</text>
+<rect x="260" y="412.98744769874475" width="38" height="23.012552301255255" fill="#057667"/>
+<text x="279" y="404.98744769874475" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">7.7</text>
+<text x="372" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Restored</text>
+<rect x="330" y="332.3319386331939" width="38" height="103.66806136680611" fill="#3955a3"/>
+<text x="349" y="324.3319386331939" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">34.6</text>
+<rect x="376" y="261.55090655509065" width="38" height="174.44909344490935" fill="#057667"/>
+<text x="395" y="253.55090655509065" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">58.1</text>
+<text x="530" y="149" font-size="17" fill="#162c42" font-weight="700" text-anchor="start">On-time success</text>
+<line x1="530" y1="436" x2="880" y2="436" stroke="#dce3ec"/>
+<text x="522" y="441" font-size="13" fill="#466079" font-weight="400" text-anchor="end">0%</text>
+<line x1="530" y1="376" x2="880" y2="376" stroke="#dce3ec"/>
+<text x="522" y="381" font-size="13" fill="#466079" font-weight="400" text-anchor="end">20%</text>
+<line x1="530" y1="316" x2="880" y2="316" stroke="#dce3ec"/>
+<text x="522" y="321" font-size="13" fill="#466079" font-weight="400" text-anchor="end">40%</text>
+<line x1="530" y1="256" x2="880" y2="256" stroke="#dce3ec"/>
+<text x="522" y="261" font-size="13" fill="#466079" font-weight="400" text-anchor="end">60%</text>
+<line x1="530" y1="196" x2="880" y2="196" stroke="#dce3ec"/>
+<text x="522" y="201" font-size="13" fill="#466079" font-weight="400" text-anchor="end">80%</text>
+<text x="588" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Before</text>
+<rect x="546" y="268.7374301675978" width="38" height="167.26256983240222" fill="#3955a3"/>
+<text x="565" y="260.7374301675978" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">55.8</text>
+<rect x="592" y="270.91620111731845" width="38" height="165.08379888268155" fill="#057667"/>
+<text x="611" y="262.91620111731845" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">55.0</text>
+<text x="704" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Slowdown</text>
+<rect x="662" y="321.03486750348674" width="38" height="114.96513249651326" fill="#3955a3"/>
+<text x="681" y="313.03486750348674" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">38.3</text>
+<rect x="708" y="302.10878661087867" width="38" height="133.89121338912133" fill="#057667"/>
+<text x="727" y="294.10878661087867" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">44.6</text>
+<text x="820" y="461" font-size="14" fill="#466079" font-weight="400" text-anchor="middle">Restored</text>
+<rect x="778" y="259.97489539748955" width="38" height="176.02510460251045" fill="#3955a3"/>
+<text x="797" y="251.97489539748955" font-size="13" fill="#3955a3" font-weight="700" text-anchor="middle">58.7</text>
+<rect x="824" y="250.64435146443515" width="38" height="185.35564853556485" fill="#057667"/>
+<text x="843" y="242.64435146443515" font-size="13" fill="#057667" font-weight="700" text-anchor="middle">61.8</text>
+</svg>

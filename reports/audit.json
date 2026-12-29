@@ -1,0 +1,284 @@
+{
+  "candidate_audit": [
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 1,
+      "missing": 0,
+      "null_task_ids": 450,
+      "rows": 450,
+      "task": "arc_challenge",
+      "worker": "gemma-2-9b-it"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 1,
+      "missing": 0,
+      "null_task_ids": 450,
+      "rows": 450,
+      "task": "arc_challenge",
+      "worker": "llama3-70b-instruct"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 400,
+      "rows": 400,
+      "task": "boolq",
+      "worker": "gemma-2-9b-it"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 400,
+      "rows": 400,
+      "task": "boolq",
+      "worker": "llama3-70b-instruct"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 400,
+      "rows": 400,
+      "task": "commonsense_qa",
+      "worker": "gemma-2-9b-it"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 400,
+      "rows": 400,
+      "task": "commonsense_qa",
+      "worker": "llama3-70b-instruct"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 0,
+      "rows": 400,
+      "task": "hellaswag",
+      "worker": "gemma-2-9b-it"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 0,
+      "rows": 400,
+      "task": "hellaswag",
+      "worker": "llama3-70b-instruct"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 450,
+      "rows": 450,
+      "task": "mmlu",
+      "worker": "gemma-2-9b-it"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 450,
+      "rows": 450,
+      "task": "mmlu",
+      "worker": "llama3-70b-instruct"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 0,
+      "rows": 63,
+      "task": "mmlu_pro",
+      "worker": "gemma-2-9b-it"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 0,
+      "rows": 63,
+      "task": "mmlu_pro",
+      "worker": "llama3-70b-instruct"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 450,
+      "rows": 450,
+      "task": "openbook_qa",
+      "worker": "gemma-2-9b-it"
+    },
+    {
+      "bad_score": 0,
+      "bad_time": 0,
+      "extra_rows": 0,
+      "missing": 0,
+      "null_task_ids": 450,
+      "rows": 450,
+      "task": "openbook_qa",
+      "worker": "llama3-70b-instruct"
+    }
+  ],
+  "candidate_keys": 2612,
+  "disposition": {
+    "ambiguous_pair": 1,
+    "retained": 2611
+  },
+  "models": [
+    "gemma-2-9b-it",
+    "llama3-70b-instruct"
+  ],
+  "remaining_test_overlap": 0,
+  "revision": "ea4b6e1b29d9a734f55f0a637baf326bad6aa681",
+  "sha256": {
+    "test": "cc7f33f03298c734c1f4b3c380d8d9b84dc8723eb0d08f850de033d2645778f4",
+    "train": "6ae53d6b619396271e345a242bd32c253fc9796a45a75d3c122ad74843f8a7ef"
+  },
+  "sizes": {
+    "fit": 2088,
+    "validation": 523
+  },
+  "split_seed": 42,
+  "tasks": {
+    "arc_challenge": {
+      "ambiguous_pair": 1,
+      "fit": 358,
+      "retained": 448,
+      "validation": 90
+    },
+    "boolq": {
+      "fit": 320,
+      "retained": 400,
+      "validation": 80
+    },
+    "commonsense_qa": {
+      "fit": 320,
+      "retained": 400,
+      "validation": 80
+    },
+    "hellaswag": {
+      "fit": 320,
+      "retained": 400,
+      "validation": 80
+    },
+    "mmlu": {
+      "fit": 360,
+      "retained": 450,
+      "validation": 90
+    },
+    "mmlu_pro": {
+      "fit": 50,
+      "retained": 63,
+      "validation": 13
+    },
+    "openbook_qa": {
+      "fit": 360,
+      "retained": 450,
+      "validation": 90
+    }
+  },
+  "test_unique_prompt_digests": 3729,
+  "train_inventory": [
+    {
+      "metric": "GSM8K",
+      "rows": 1926,
+      "task": "aime_2020_2024",
+      "workers": 18
+    },
+    {
+      "metric": "em_mc",
+      "rows": 8100,
+      "task": "arc_challenge",
+      "workers": 18
+    },
+    {
+      "metric": "em_mc",
+      "rows": 7200,
+      "task": "boolq",
+      "workers": 18
+    },
+    {
+      "metric": "em_mc",
+      "rows": 7200,
+      "task": "commonsense_qa",
+      "workers": 18
+    },
+    {
+      "metric": "GSM8K",
+      "rows": 8100,
+      "task": "gsm8k",
+      "workers": 18
+    },
+    {
+      "metric": "em_mc",
+      "rows": 7200,
+      "task": "hellaswag",
+      "workers": 18
+    },
+    {
+      "metric": "code_eval",
+      "rows": 2376,
+      "task": "human_eval",
+      "workers": 18
+    },
+    {
+      "metric": "MATH",
+      "rows": 8100,
+      "task": "math",
+      "workers": 18
+    },
+    {
+      "metric": "code_eval",
+      "rows": 6066,
+      "task": "mbpp",
+      "workers": 18
+    },
+    {
+      "metric": "em_mc",
+      "rows": 8100,
+      "task": "mmlu",
+      "workers": 18
+    },
+    {
+      "metric": "em_mc",
+      "rows": 1134,
+      "task": "mmlu_pro",
+      "workers": 18
+    },
+    {
+      "metric": "em_mc",
+      "rows": 8100,
+      "task": "openbook_qa",
+      "workers": 18
+    },
+    {
+      "metric": "f1_score",
+      "rows": 7200,
+      "task": "squad",
+      "workers": 18
+    }
+  ],
+  "train_rows": 80802
+}

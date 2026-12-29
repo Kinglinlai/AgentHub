@@ -1,0 +1,900 @@
+{
+  "audit_sha256": "0a7ee3ef96681c3f6aefefc74e7c1dff0c779a86f2974f143637d309dfd22826",
+  "best_score_pool": "pool_4",
+  "bootstrap": {
+    "conditional_on": "pair_3",
+    "draws": 1000,
+    "intervals": {
+      "length_4": {
+        "high_pp": 7.839388145315487,
+        "low_pp": 2.863288718929254
+      },
+      "pool_18": {
+        "high_pp": 9.177820267686425,
+        "low_pp": 2.48565965583174
+      },
+      "pool_4": {
+        "high_pp": 8.800191204588911,
+        "low_pp": 3.2504780114722753
+      },
+      "pool_8": {
+        "high_pp": 8.98661567877629,
+        "low_pp": 3.2504780114722753
+      }
+    }
+  },
+  "cap": 835,
+  "deadline_s": 0.502,
+  "exploratory_best_pairs": {
+    "gain": {
+      "credits": 834.8666666666667,
+      "four_losses": 0,
+      "four_minus_pair_pp": 6.073932441045252,
+      "four_wins": 30,
+      "policy": "gain",
+      "premium": "llama3-70b-instruct",
+      "standard": "qwen2.5-7b-instruct",
+      "success_pct": 68.89738687061822,
+      "ties": 0
+    },
+    "length": {
+      "credits": 835,
+      "four_losses": 0,
+      "four_minus_pair_pp": 5.315487571701721,
+      "four_wins": 30,
+      "policy": "length",
+      "premium": "llama3-70b-instruct",
+      "standard": "qwen2.5-7b-instruct",
+      "success_pct": 69.7195666029318,
+      "ties": 0
+    }
+  },
+  "orders": 30,
+  "pair_vs_original": {
+    "losses": 6,
+    "max_pp": 1.7208413001912046,
+    "mean_pp": 0.45251752708731674,
+    "min_pp": -0.3824091778202677,
+    "ties": 3,
+    "wins": 21
+  },
+  "premium_pct": 30,
+  "results": {
+    "pair_1": {
+      "cheap": {
+        "mean_calls": {
+          "gemma-2-9b-it": 523.0,
+          "llama3-70b-instruct": 0.0
+        },
+        "mean_credits": 523,
+        "mean_timeouts": 177,
+        "mean_unused": 156,
+        "mean_upgrades": 0,
+        "success_pct": 55.06692160611855
+      },
+      "gain": {
+        "mean_calls": {
+          "gemma-2-9b-it": 367.0,
+          "llama3-70b-instruct": 156.0
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 96.73333333333333,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 68.44486934353091
+      },
+      "gain_vs_length": {
+        "losses": 0,
+        "max_pp": 2.294455066921606,
+        "mean_pp": 1.421287444231995,
+        "min_pp": 0.3824091778202677,
+        "ties": 0,
+        "wins": 30
+      },
+      "length": {
+        "mean_calls": {
+          "gemma-2-9b-it": 367.0,
+          "llama3-70b-instruct": 156.0
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 107.16666666666667,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 67.02358189929892
+      },
+      "length_vs_pair_length": {
+        "losses": 30,
+        "max_pp": -2.1032504780114722,
+        "mean_pp": -2.6959847036328872,
+        "min_pp": -3.8240917782026767,
+        "ties": 0,
+        "wins": 0
+      },
+      "oracle_pct": 84.89483747609943,
+      "premium": [
+        "llama3-70b-instruct"
+      ],
+      "standard": [
+        "gemma-2-9b-it"
+      ],
+      "vs_four": {
+        "losses": 30,
+        "max_pp": -5.927342256214149,
+        "mean_pp": -6.526449968132568,
+        "min_pp": -7.648183556405353,
+        "ties": 0,
+        "wins": 0
+      },
+      "vs_pair": {
+        "losses": 21,
+        "max_pp": 0.3824091778202677,
+        "mean_pp": -0.45251752708731674,
+        "min_pp": -1.7208413001912046,
+        "ties": 3,
+        "wins": 6
+      }
+    },
+    "pair_2": {
+      "cheap": {
+        "mean_calls": {
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 523.0
+        },
+        "mean_credits": 523,
+        "mean_timeouts": 177,
+        "mean_unused": 156,
+        "mean_upgrades": 0,
+        "success_pct": 55.06692160611855
+      },
+      "gain": {
+        "mean_calls": {
+          "deepseek-v3.1": 155.46666666666667,
+          "gemma-2-9b-it": 367.53333333333336
+        },
+        "mean_credits": 833.9333333333333,
+        "mean_timeouts": 146.56666666666666,
+        "mean_unused": 0.5333333333333333,
+        "mean_upgrades": 155.46666666666667,
+        "success_pct": 58.9929891650733
+      },
+      "gain_vs_length": {
+        "losses": 0,
+        "max_pp": 3.0592734225621414,
+        "mean_pp": 2.084130019120459,
+        "min_pp": 1.5296367112810707,
+        "ties": 0,
+        "wins": 30
+      },
+      "length": {
+        "mean_calls": {
+          "deepseek-v3.1": 156.0,
+          "gemma-2-9b-it": 367.0
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 155.5,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 56.90885914595284
+      },
+      "length_vs_pair_length": {
+        "losses": 30,
+        "max_pp": -12.045889101338432,
+        "mean_pp": -12.810707456978967,
+        "min_pp": -14.149139579349905,
+        "ties": 0,
+        "wins": 0
+      },
+      "oracle_pct": 73.04015296367113,
+      "premium": [
+        "deepseek-v3.1"
+      ],
+      "standard": [
+        "gemma-2-9b-it"
+      ],
+      "vs_four": {
+        "losses": 30,
+        "max_pp": -15.48757170172084,
+        "mean_pp": -15.978330146590185,
+        "min_pp": -16.44359464627151,
+        "ties": 0,
+        "wins": 0
+      },
+      "vs_pair": {
+        "losses": 30,
+        "max_pp": -8.98661567877629,
+        "mean_pp": -9.904397705544934,
+        "min_pp": -10.898661567877628,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "pair_3": {
+      "cheap": {
+        "mean_calls": {
+          "llama3-70b-instruct": 0.0,
+          "qwen2.5-7b-instruct": 523.0
+        },
+        "mean_credits": 523,
+        "mean_timeouts": 40,
+        "mean_unused": 156,
+        "mean_upgrades": 0,
+        "success_pct": 54.11089866156788
+      },
+      "gain": {
+        "mean_calls": {
+          "llama3-70b-instruct": 155.93333333333334,
+          "qwen2.5-7b-instruct": 367.06666666666666
+        },
+        "mean_credits": 834.8666666666667,
+        "mean_timeouts": 35.8,
+        "mean_unused": 0.06666666666666667,
+        "mean_upgrades": 155.93333333333334,
+        "success_pct": 68.89738687061822
+      },
+      "gain_vs_length": {
+        "losses": 29,
+        "max_pp": 0.19120458891013384,
+        "mean_pp": -0.8221797323135756,
+        "min_pp": -1.9120458891013383,
+        "ties": 0,
+        "wins": 1
+      },
+      "length": {
+        "mean_calls": {
+          "llama3-70b-instruct": 156.0,
+          "qwen2.5-7b-instruct": 367.0
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 38.13333333333333,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 69.7195666029318
+      },
+      "length_vs_pair_length": {
+        "losses": 0,
+        "max_pp": 0.0,
+        "mean_pp": 0.0,
+        "min_pp": 0.0,
+        "ties": 30,
+        "wins": 0
+      },
+      "oracle_pct": 83.93881453154876,
+      "premium": [
+        "llama3-70b-instruct"
+      ],
+      "standard": [
+        "qwen2.5-7b-instruct"
+      ],
+      "vs_four": {
+        "losses": 30,
+        "max_pp": -5.353728489483748,
+        "mean_pp": -6.073932441045252,
+        "min_pp": -7.074569789674952,
+        "ties": 0,
+        "wins": 0
+      },
+      "vs_pair": {
+        "losses": 0,
+        "max_pp": 0.0,
+        "mean_pp": 0.0,
+        "min_pp": 0.0,
+        "ties": 30,
+        "wins": 0
+      }
+    },
+    "pair_4": {
+      "cheap": {
+        "mean_calls": {
+          "deepseek-v3.1": 0.0,
+          "qwen2.5-7b-instruct": 523.0
+        },
+        "mean_credits": 523,
+        "mean_timeouts": 40,
+        "mean_unused": 156,
+        "mean_upgrades": 0,
+        "success_pct": 54.11089866156788
+      },
+      "gain": {
+        "mean_calls": {
+          "deepseek-v3.1": 155.86666666666667,
+          "qwen2.5-7b-instruct": 367.1333333333333
+        },
+        "mean_credits": 834.7333333333333,
+        "mean_timeouts": 83.9,
+        "mean_unused": 0.13333333333333333,
+        "mean_upgrades": 155.86666666666667,
+        "success_pct": 61.13448056086679
+      },
+      "gain_vs_length": {
+        "losses": 0,
+        "max_pp": 2.8680688336520075,
+        "mean_pp": 1.5296367112810707,
+        "min_pp": 0.0,
+        "ties": 1,
+        "wins": 29
+      },
+      "length": {
+        "mean_calls": {
+          "deepseek-v3.1": 156.0,
+          "qwen2.5-7b-instruct": 367.0
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 86.46666666666667,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 59.60484384958573
+      },
+      "length_vs_pair_length": {
+        "losses": 30,
+        "max_pp": -9.751434034416826,
+        "mean_pp": -10.114722753346081,
+        "min_pp": -10.898661567877628,
+        "ties": 0,
+        "wins": 0
+      },
+      "oracle_pct": 73.61376673040154,
+      "premium": [
+        "deepseek-v3.1"
+      ],
+      "standard": [
+        "qwen2.5-7b-instruct"
+      ],
+      "vs_four": {
+        "losses": 30,
+        "max_pp": -13.193116634799235,
+        "mean_pp": -13.836838750796685,
+        "min_pp": -14.722753346080307,
+        "ties": 0,
+        "wins": 0
+      },
+      "vs_pair": {
+        "losses": 30,
+        "max_pp": -6.692160611854685,
+        "mean_pp": -7.762906309751434,
+        "min_pp": -8.795411089866157,
+        "ties": 0,
+        "wins": 0
+      }
+    },
+    "pool_18": {
+      "cheap": {
+        "mean_calls": {
+          "cogito-v2-1-671b": 0.0,
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 224.0,
+          "gpt-oss-120b": 0.0,
+          "gpt-oss-20b": 0.0,
+          "llama-3-8b-instruct-lite": 21.0,
+          "llama-3.3-70b-instruct-turbo": 0.0,
+          "llama-4-maverick": 0.0,
+          "llama3-70b-instruct": 0.0,
+          "mistral-7b-instruct-v0.3": 0.0,
+          "mistral-small-3-24b-instruct": 0.0,
+          "mixtral-8x22b-instruct-v0.1": 0.0,
+          "mixtral-8x7b-instruct-v0.1": 0.0,
+          "qwen2.5-7b-instruct": 39.0,
+          "qwen2.5-7b-instruct-turbo": 239.0,
+          "qwen3-coder-next": 0.0,
+          "qwen3-next-80b-a3b-instruct": 0.0,
+          "rnj-1-instruct": 0.0
+        },
+        "mean_credits": 523,
+        "mean_timeouts": 116,
+        "mean_unused": 156,
+        "mean_upgrades": 0,
+        "success_pct": 63.2887189292543
+      },
+      "gain": {
+        "mean_calls": {
+          "cogito-v2-1-671b": 0.0,
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 95.2,
+          "gpt-oss-120b": 0.0,
+          "gpt-oss-20b": 0.0,
+          "llama-3-8b-instruct-lite": 0.06666666666666667,
+          "llama-3.3-70b-instruct-turbo": 0.0,
+          "llama-4-maverick": 0.0,
+          "llama3-70b-instruct": 154.96666666666667,
+          "mistral-7b-instruct-v0.3": 0.0,
+          "mistral-small-3-24b-instruct": 1.0,
+          "mixtral-8x22b-instruct-v0.1": 0.0,
+          "mixtral-8x7b-instruct-v0.1": 0.0,
+          "qwen2.5-7b-instruct": 33.03333333333333,
+          "qwen2.5-7b-instruct-turbo": 238.73333333333332,
+          "qwen3-coder-next": 0.0,
+          "qwen3-next-80b-a3b-instruct": 0.0,
+          "rnj-1-instruct": 0.0
+        },
+        "mean_credits": 834.9333333333333,
+        "mean_timeouts": 55.166666666666664,
+        "mean_unused": 0.03333333333333333,
+        "mean_upgrades": 155.96666666666667,
+        "success_pct": 74.59528362014022
+      },
+      "gain_vs_length": {
+        "losses": 13,
+        "max_pp": 0.5736137667304015,
+        "mean_pp": -0.05098789037603569,
+        "min_pp": -0.5736137667304015,
+        "ties": 11,
+        "wins": 6
+      },
+      "length": {
+        "mean_calls": {
+          "cogito-v2-1-671b": 0.0,
+          "deepseek-v3.1": 0.03333333333333333,
+          "gemma-2-9b-it": 97.06666666666666,
+          "gpt-oss-120b": 0.0,
+          "gpt-oss-20b": 0.0,
+          "llama-3-8b-instruct-lite": 0.06666666666666667,
+          "llama-3.3-70b-instruct-turbo": 0.0,
+          "llama-4-maverick": 0.0,
+          "llama3-70b-instruct": 154.96666666666667,
+          "mistral-7b-instruct-v0.3": 0.0,
+          "mistral-small-3-24b-instruct": 1.0,
+          "mixtral-8x22b-instruct-v0.1": 0.0,
+          "mixtral-8x7b-instruct-v0.1": 0.0,
+          "qwen2.5-7b-instruct": 31.966666666666665,
+          "qwen2.5-7b-instruct-turbo": 237.9,
+          "qwen3-coder-next": 0.0,
+          "qwen3-next-80b-a3b-instruct": 0.0,
+          "rnj-1-instruct": 0.0
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 56.333333333333336,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 74.64627151051626
+      },
+      "length_vs_pair_length": {
+        "losses": 0,
+        "max_pp": 5.544933078393881,
+        "mean_pp": 4.926704907584449,
+        "min_pp": 3.8240917782026767,
+        "ties": 0,
+        "wins": 30
+      },
+      "oracle_pct": 94.07265774378585,
+      "premium": [
+        "llama3-70b-instruct",
+        "deepseek-v3.1",
+        "llama-3.3-70b-instruct-turbo",
+        "gpt-oss-120b",
+        "cogito-v2-1-671b",
+        "gpt-oss-20b",
+        "llama-4-maverick",
+        "mistral-small-3-24b-instruct",
+        "mixtral-8x22b-instruct-v0.1",
+        "mixtral-8x7b-instruct-v0.1",
+        "qwen3-coder-next",
+        "qwen3-next-80b-a3b-instruct"
+      ],
+      "standard": [
+        "gemma-2-9b-it",
+        "qwen2.5-7b-instruct",
+        "llama-3-8b-instruct-lite",
+        "mistral-7b-instruct-v0.3",
+        "qwen2.5-7b-instruct-turbo",
+        "rnj-1-instruct"
+      ],
+      "vs_four": {
+        "losses": 30,
+        "max_pp": -0.19120458891013384,
+        "mean_pp": -0.3760356915232632,
+        "min_pp": -0.5736137667304015,
+        "ties": 0,
+        "wins": 0
+      },
+      "vs_pair": {
+        "losses": 0,
+        "max_pp": 6.692160611854685,
+        "mean_pp": 5.6978967495219885,
+        "min_pp": 4.97131931166348,
+        "ties": 0,
+        "wins": 30
+      }
+    },
+    "pool_4": {
+      "cheap": {
+        "mean_calls": {
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 231.0,
+          "llama3-70b-instruct": 0.0,
+          "qwen2.5-7b-instruct": 292.0
+        },
+        "mean_credits": 523,
+        "mean_timeouts": 104,
+        "mean_unused": 156,
+        "mean_upgrades": 0,
+        "success_pct": 63.47992351816443
+      },
+      "gain": {
+        "mean_calls": {
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 95.23333333333333,
+          "llama3-70b-instruct": 155.96666666666667,
+          "qwen2.5-7b-instruct": 271.8
+        },
+        "mean_credits": 834.9333333333333,
+        "mean_timeouts": 51.166666666666664,
+        "mean_unused": 0.03333333333333333,
+        "mean_upgrades": 155.96666666666667,
+        "success_pct": 74.97131931166348
+      },
+      "gain_vs_length": {
+        "losses": 13,
+        "max_pp": 0.5736137667304015,
+        "mean_pp": -0.06373486297004462,
+        "min_pp": -0.5736137667304015,
+        "ties": 11,
+        "wins": 6
+      },
+      "length": {
+        "mean_calls": {
+          "deepseek-v3.1": 0.03333333333333333,
+          "gemma-2-9b-it": 97.06666666666666,
+          "llama3-70b-instruct": 155.96666666666667,
+          "qwen2.5-7b-instruct": 269.93333333333334
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 52.266666666666666,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 75.03505417463353
+      },
+      "length_vs_pair_length": {
+        "losses": 0,
+        "max_pp": 5.927342256214149,
+        "mean_pp": 5.315487571701721,
+        "min_pp": 4.2065009560229445,
+        "ties": 0,
+        "wins": 30
+      },
+      "oracle_pct": 91.77820267686424,
+      "premium": [
+        "llama3-70b-instruct",
+        "deepseek-v3.1"
+      ],
+      "standard": [
+        "gemma-2-9b-it",
+        "qwen2.5-7b-instruct"
+      ],
+      "vs_four": {
+        "losses": 0,
+        "max_pp": 0.0,
+        "mean_pp": 0.0,
+        "min_pp": 0.0,
+        "ties": 30,
+        "wins": 0
+      },
+      "vs_pair": {
+        "losses": 0,
+        "max_pp": 7.074569789674952,
+        "mean_pp": 6.073932441045252,
+        "min_pp": 5.353728489483748,
+        "ties": 0,
+        "wins": 30
+      }
+    },
+    "pool_8": {
+      "cheap": {
+        "mean_calls": {
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 224.0,
+          "gpt-oss-120b": 0.0,
+          "llama-3-8b-instruct-lite": 21.0,
+          "llama-3.3-70b-instruct-turbo": 0.0,
+          "llama3-70b-instruct": 0.0,
+          "mistral-7b-instruct-v0.3": 0.0,
+          "qwen2.5-7b-instruct": 278.0
+        },
+        "mean_credits": 523,
+        "mean_timeouts": 113,
+        "mean_unused": 156,
+        "mean_upgrades": 0,
+        "success_pct": 63.67112810707457
+      },
+      "gain": {
+        "mean_calls": {
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 95.23333333333333,
+          "gpt-oss-120b": 0.0,
+          "llama-3-8b-instruct-lite": 0.06666666666666667,
+          "llama-3.3-70b-instruct-turbo": 0.0,
+          "llama3-70b-instruct": 155.96666666666667,
+          "mistral-7b-instruct-v0.3": 0.0,
+          "qwen2.5-7b-instruct": 271.73333333333335
+        },
+        "mean_credits": 834.9333333333333,
+        "mean_timeouts": 51.2,
+        "mean_unused": 0.03333333333333333,
+        "mean_upgrades": 155.96666666666667,
+        "success_pct": 74.97131931166348
+      },
+      "gain_vs_length": {
+        "losses": 13,
+        "max_pp": 0.5736137667304015,
+        "mean_pp": -0.05736137667304015,
+        "min_pp": -0.5736137667304015,
+        "ties": 11,
+        "wins": 6
+      },
+      "length": {
+        "mean_calls": {
+          "deepseek-v3.1": 0.03333333333333333,
+          "gemma-2-9b-it": 97.06666666666666,
+          "gpt-oss-120b": 0.0,
+          "llama-3-8b-instruct-lite": 0.06666666666666667,
+          "llama-3.3-70b-instruct-turbo": 0.0,
+          "llama3-70b-instruct": 155.96666666666667,
+          "mistral-7b-instruct-v0.3": 0.0,
+          "qwen2.5-7b-instruct": 269.8666666666667
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 52.333333333333336,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 75.02868068833652
+      },
+      "length_vs_pair_length": {
+        "losses": 0,
+        "max_pp": 5.927342256214149,
+        "mean_pp": 5.309114085404716,
+        "min_pp": 4.2065009560229445,
+        "ties": 0,
+        "wins": 30
+      },
+      "oracle_pct": 93.30783938814531,
+      "premium": [
+        "llama3-70b-instruct",
+        "deepseek-v3.1",
+        "llama-3.3-70b-instruct-turbo",
+        "gpt-oss-120b"
+      ],
+      "standard": [
+        "gemma-2-9b-it",
+        "qwen2.5-7b-instruct",
+        "llama-3-8b-instruct-lite",
+        "mistral-7b-instruct-v0.3"
+      ],
+      "vs_four": {
+        "losses": 1,
+        "max_pp": 0.19120458891013384,
+        "mean_pp": 0.0,
+        "min_pp": -0.19120458891013384,
+        "ties": 28,
+        "wins": 1
+      },
+      "vs_pair": {
+        "losses": 0,
+        "max_pp": 7.074569789674952,
+        "mean_pp": 6.073932441045252,
+        "min_pp": 5.353728489483748,
+        "ties": 0,
+        "wins": 30
+      }
+    },
+    "repriced_18": {
+      "cheap": {
+        "mean_calls": {
+          "cogito-v2-1-671b": 0.0,
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 523.0,
+          "gpt-oss-120b": 0.0,
+          "gpt-oss-20b": 0.0,
+          "llama-3-8b-instruct-lite": 0.0,
+          "llama-3.3-70b-instruct-turbo": 0.0,
+          "llama-4-maverick": 0.0,
+          "llama3-70b-instruct": 0.0,
+          "mistral-7b-instruct-v0.3": 0.0,
+          "mistral-small-3-24b-instruct": 0.0,
+          "mixtral-8x22b-instruct-v0.1": 0.0,
+          "mixtral-8x7b-instruct-v0.1": 0.0,
+          "qwen2.5-7b-instruct": 0.0,
+          "qwen2.5-7b-instruct-turbo": 0.0,
+          "qwen3-coder-next": 0.0,
+          "qwen3-next-80b-a3b-instruct": 0.0,
+          "rnj-1-instruct": 0.0
+        },
+        "mean_credits": 523,
+        "mean_timeouts": 177,
+        "mean_unused": 156,
+        "mean_upgrades": 0,
+        "success_pct": 55.06692160611855
+      },
+      "gain": {
+        "mean_calls": {
+          "cogito-v2-1-671b": 0.0,
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 367.0,
+          "gpt-oss-120b": 0.0,
+          "gpt-oss-20b": 0.0,
+          "llama-3-8b-instruct-lite": 0.0,
+          "llama-3.3-70b-instruct-turbo": 0.0,
+          "llama-4-maverick": 0.0,
+          "llama3-70b-instruct": 144.2,
+          "mistral-7b-instruct-v0.3": 0.0,
+          "mistral-small-3-24b-instruct": 1.0,
+          "mixtral-8x22b-instruct-v0.1": 0.0,
+          "mixtral-8x7b-instruct-v0.1": 0.0,
+          "qwen2.5-7b-instruct": 4.966666666666667,
+          "qwen2.5-7b-instruct-turbo": 5.833333333333333,
+          "qwen3-coder-next": 0.0,
+          "qwen3-next-80b-a3b-instruct": 0.0,
+          "rnj-1-instruct": 0.0
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 99.46666666666667,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 67.97323135755258
+      },
+      "gain_vs_length": {
+        "losses": 0,
+        "max_pp": 1.7208413001912046,
+        "mean_pp": 0.9496494582536648,
+        "min_pp": 0.19120458891013384,
+        "ties": 0,
+        "wins": 30
+      },
+      "length": {
+        "mean_calls": {
+          "cogito-v2-1-671b": 0.0,
+          "deepseek-v3.1": 0.0,
+          "gemma-2-9b-it": 367.0,
+          "gpt-oss-120b": 0.0,
+          "gpt-oss-20b": 0.0,
+          "llama-3-8b-instruct-lite": 0.0,
+          "llama-3.3-70b-instruct-turbo": 0.0,
+          "llama-4-maverick": 0.0,
+          "llama3-70b-instruct": 153.1,
+          "mistral-7b-instruct-v0.3": 0.0,
+          "mistral-small-3-24b-instruct": 1.0,
+          "mixtral-8x22b-instruct-v0.1": 0.0,
+          "mixtral-8x7b-instruct-v0.1": 0.0,
+          "qwen2.5-7b-instruct": 1.0,
+          "qwen2.5-7b-instruct-turbo": 0.9,
+          "qwen3-coder-next": 0.0,
+          "qwen3-next-80b-a3b-instruct": 0.0,
+          "rnj-1-instruct": 0.0
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 108.2,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 67.02358189929892
+      },
+      "length_vs_pair_length": {
+        "losses": 30,
+        "max_pp": -2.1032504780114722,
+        "mean_pp": -2.6959847036328872,
+        "min_pp": -3.8240917782026767,
+        "ties": 0,
+        "wins": 0
+      },
+      "oracle_pct": 84.89483747609943,
+      "premium": [
+        "llama3-70b-instruct",
+        "qwen2.5-7b-instruct",
+        "deepseek-v3.1",
+        "llama-3-8b-instruct-lite",
+        "llama-3.3-70b-instruct-turbo",
+        "mistral-7b-instruct-v0.3",
+        "gpt-oss-120b",
+        "cogito-v2-1-671b",
+        "gpt-oss-20b",
+        "llama-4-maverick",
+        "mistral-small-3-24b-instruct",
+        "mixtral-8x22b-instruct-v0.1",
+        "mixtral-8x7b-instruct-v0.1",
+        "qwen2.5-7b-instruct-turbo",
+        "qwen3-coder-next",
+        "qwen3-next-80b-a3b-instruct",
+        "rnj-1-instruct"
+      ],
+      "standard": [
+        "gemma-2-9b-it"
+      ],
+      "vs_four": {
+        "losses": 30,
+        "max_pp": -6.500956022944551,
+        "mean_pp": -6.998087954110899,
+        "min_pp": -7.648183556405353,
+        "ties": 0,
+        "wins": 0
+      },
+      "vs_pair": {
+        "losses": 28,
+        "max_pp": 0.19120458891013384,
+        "mean_pp": -0.9241555130656469,
+        "min_pp": -1.9120458891013383,
+        "ties": 1,
+        "wins": 1
+      }
+    },
+    "without_deepseek": {
+      "cheap": {
+        "mean_calls": {
+          "gemma-2-9b-it": 231.0,
+          "llama3-70b-instruct": 0.0,
+          "qwen2.5-7b-instruct": 292.0
+        },
+        "mean_credits": 523,
+        "mean_timeouts": 104,
+        "mean_unused": 156,
+        "mean_upgrades": 0,
+        "success_pct": 63.47992351816443
+      },
+      "gain": {
+        "mean_calls": {
+          "gemma-2-9b-it": 95.23333333333333,
+          "llama3-70b-instruct": 155.96666666666667,
+          "qwen2.5-7b-instruct": 271.8
+        },
+        "mean_credits": 834.9333333333333,
+        "mean_timeouts": 51.166666666666664,
+        "mean_unused": 0.03333333333333333,
+        "mean_upgrades": 155.96666666666667,
+        "success_pct": 74.97131931166348
+      },
+      "gain_vs_length": {
+        "losses": 13,
+        "max_pp": 0.5736137667304015,
+        "mean_pp": -0.06373486297004462,
+        "min_pp": -0.5736137667304015,
+        "ties": 11,
+        "wins": 6
+      },
+      "length": {
+        "mean_calls": {
+          "gemma-2-9b-it": 97.06666666666666,
+          "llama3-70b-instruct": 156.0,
+          "qwen2.5-7b-instruct": 269.93333333333334
+        },
+        "mean_credits": 835,
+        "mean_timeouts": 52.233333333333334,
+        "mean_unused": 0,
+        "mean_upgrades": 156,
+        "success_pct": 75.03505417463353
+      },
+      "length_vs_pair_length": {
+        "losses": 0,
+        "max_pp": 5.927342256214149,
+        "mean_pp": 5.315487571701721,
+        "min_pp": 4.2065009560229445,
+        "ties": 0,
+        "wins": 30
+      },
+      "oracle_pct": 89.8661567877629,
+      "premium": [
+        "llama3-70b-instruct"
+      ],
+      "standard": [
+        "gemma-2-9b-it",
+        "qwen2.5-7b-instruct"
+      ],
+      "vs_four": {
+        "losses": 0,
+        "max_pp": 0.0,
+        "mean_pp": 0.0,
+        "min_pp": 0.0,
+        "ties": 30,
+        "wins": 0
+      },
+      "vs_pair": {
+        "losses": 0,
+        "max_pp": 7.074569789674952,
+        "mean_pp": 6.073932441045252,
+        "min_pp": 5.353728489483748,
+        "ties": 0,
+        "wins": 30
+      }
+    }
+  },
+  "selected_pair": "pair_3",
+  "selected_pool": "pool_4",
+  "selection_sha256": "d0b478f44cb5b76ed494089987dbc18db3a27470783ccf18960323ccf916df62",
+  "selection_split": "validation",
+  "simplicity_margin_pp": 0.5,
+  "validation": 523
+}

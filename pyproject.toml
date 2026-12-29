@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agenthub-pilot"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["duckdb==1.4.4", "psutil==7.0.0"]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+train = ["numpy==1.26.4", "scipy==1.14.0", "scikit-learn==1.5.1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.package-data]
+agenthub = ["portfolio.html", "showcase.html"]

@@ -1,0 +1,14 @@
+# Python 3.12, runtime and test dependencies. Install the checkout separately.
+colorama==0.4.6 ; sys_platform == "win32"
+duckdb==1.4.4
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+Pygments==2.21.1
+pytest==8.4.2
+numpy==1.26.4
+scipy==1.14.0
+scikit-learn==1.5.1
+joblib==1.4.2
+threadpoolctl==3.5.0
+psutil==7.0.0
