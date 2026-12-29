@@ -1,0 +1,11 @@
+# Separate follow-up. Never change the week 5 protocol or its ledgers.
+fresh_start = 121000
+runs = 30
+primary = "primary"
+selection = "highest mean on-time correctness among prompt-free rules on week 5 primary streams"
+contrast = "aware minus selected on fresh primary streams"
+bootstrap_seed = 621504
+bootstrap_draws = 10000
+minimum_gain_pp = 2.0
+profile_passes = 3
+# All stress cases, the matched scoring ablation and measured-cost replay are descriptive.

@@ -5,6 +5,7 @@ reports/v2/*.json text eol=lf
 reports/v2/week5/*.json text eol=lf
 reports/v2/week7/*.json text eol=lf
 reports/v2/week8/*.json text eol=lf
+reports/v2/baselines/*.json text eol=lf
 *.py text eol=lf
 *.svg text eol=lf
 *.html text eol=lf

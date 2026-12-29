@@ -32,6 +32,24 @@ Ten synthetic arrivals exercise four named workers, a premium quota and delayed 
 
 At 20 simulated model requests/s, on-time correctness fell to 29.73%. At 40 live arithmetic tasks/s, the index reduced p95 by only 4.15%. These results are conditional on their workloads. No live LLM inference, paid endpoints or cross-machine deployment were measured.
 
+### How much do prompt predictions add?
+
+**The trained router delivered about 77 more correct answers by the deadline per 2,150 requests than the strongest prompt-free rule.** We compared 13 simple rules on the original traffic and selected a lookup table that estimates how often each model answered correctly within the remaining time. On 30 fresh simulated traffic streams, the router beat it in all 30 pairs by **3.56 percentage points** on average (paired 95% interval **+3.17 to +3.94**). Mean spend differed by 0.40 credits under a 3,440-credit cap.
+
+| Policy at 10 requests/s | Correct within 502 ms | Median routing time |
+|---|---:|---:|
+| Uniform random | 36.89% | 3 µs |
+| Round robin | 41.58% | 5 µs |
+| Shortest queue across affordable models | 43.87% | 5 µs |
+| Original least-loaded with learned tier selection | 48.43% | 167 µs |
+| Shortest expected completion with quota pacing | 49.71% | 11 µs |
+| Historical deadline lookup | **54.57%** | **27 µs** |
+| Trained queue-aware router | **58.13%** | **194 µs** |
+
+The fresh runs reused the same recorded prompts, with two slots per model and 100 ms cancellation delay. Charging each rule its measured routing time instead of the shared allowance left a **3.49-point** lead. **The lookup won under heavier contention** by 1.42 points at 20 requests/s and 2.21 points with one slot per model. The original 9.62-point gain above remains specific to the week 5 least-loaded comparison.
+
+[All 17 policies, confidence intervals and stress tests](reports/v2/BASELINES.md) · [Per-stream results](reports/v2/baselines/runs.csv)
+
 ## How it works
 
 1. **Fit a model per worker.** [Numeric logistic heads](src/agenthub/experiments/pool_replay.py) predict the probability of a correct answer by several deadlines. Model parameters use 2,088 fit prompts. Validation selects the candidate pool and calibrates the upgrade cutoff.
@@ -102,6 +120,15 @@ After weeks 1–4, use the project environment to run the [frozen queue comparis
 ```powershell
 .\.venv\Scripts\python.exe -m agenthub evaluate-v2
 .\.venv\Scripts\python.exe -m pytest -q
+```
+
+### Reproduce the additional routing benchmarks
+
+After `evaluate-v2`, run the following from the checkout root. The first command checks the 90 original primary results before generating any new traffic. It writes a separate [benchmark ledger](reports/v2/baselines/). The second refreshes the offline case study.
+
+```powershell
+.\.venv\Scripts\python.exe -m agenthub baselines
+.\.venv\Scripts\python.exe -m agenthub showcase
 ```
 
 ### Reproduce v2 weeks 6–7

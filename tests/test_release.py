@@ -46,7 +46,7 @@ class Offline(HTMLParser):
 
 def test_case_study_regenerates_without_data_and_embeds_all_figures(tmp_path):
     inputs = ("study/spend.csv","v2/summary.json","v2/semantics.json",
-              "v2/week5/queue.json","v2/week5/transfer.json","v2/week7/decision.json",
+              "v2/week5/queue.json","v2/week5/transfer.json","v2/baselines/results.json","v2/week7/decision.json",
               "v2/week7/recovery_indexed.json","v2/week7/parity.json","v2/week8/sweep.csv","v2/week8/rebuild.json")
     for name in inputs:
         path = tmp_path/"reports"/name

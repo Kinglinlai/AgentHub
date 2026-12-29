@@ -163,6 +163,7 @@ def build(root):
     spend = ledger(root/"reports/study/spend.csv")
     pool = read(folder/"summary.json")
     queue = read(folder/"week5/queue.json")
+    supplement = read(folder/"baselines/results.json")
     decision = read(folder/"week7/decision.json")
     recovery = read(folder/"week7/recovery_indexed.json")["trials"]
     parity = read(folder/"week7/parity.json")
@@ -180,6 +181,7 @@ def build(root):
                  burst="Bursts of ten", one_slot="One slot per model", four_slots="Four slots per model",
                  slowdown="3× premium slowdown", no_cancel="No cancellation", instant_cancel="Instant cancellation")
     scenarios = {}
+    comparisons = []
     for key, title in names.items():
         case = queue["scenarios"][key]
         comparison = case["paired_vs_control"]
@@ -187,6 +189,12 @@ def build(root):
                               high=comparison["high_pp"], wins=comparison["wins"],
                               values=[case["metrics"][p]["success_pct"]
                                       for p in ("aware", "least_loaded", "fixed")])
+        extra = supplement["primary"] if key == "primary" else supplement["stress"][key]
+        empirical = extra["empirical"]
+        comparisons.append(
+            f'<tr><th scope="row">{escape(title)}</th><td>{extra["aware"]["success_pct"]:.2f}%</td>'
+            f'<td>{empirical["success_pct"]:.2f}%</td><td>{empirical["mean_pp"]:+.2f}</td>'
+            f'<td>{empirical["low_pp"]:+.2f} to {empirical["high_pp"]:+.2f}</td></tr>')
     charts = {"spend":spending(spend), "pool":pool_size(pool), "latency":throughput(sweep),
               "useful":throughput(sweep, completed=True),
               "release":timeline(recovery[0])}
@@ -201,7 +209,12 @@ def build(root):
                      f'<td>{m["broker_cpu_s"]:.1f} s</td><td>{row["passed"]}/5</td></tr>')
     premium = pool["results"]["pool_4"]
     trial = recovery[0]["sum_timeline"][0]
+    focus = supplement["primary"]
+    lookup = focus["empirical"]
     data = dict(**charts, scenario_json=json.dumps(scenarios,ensure_ascii=False),
+                comparison_rows="".join(comparisons), fresh_router=f'{focus["aware"]["success_pct"]:.2f}',
+                lookup=f'{lookup["success_pct"]:.2f}', lookup_delta=f'{lookup["mean_pp"]:+.2f}',
+                extra_answers=f'{focus["aware"]["success"] - lookup["success"]:.0f}',
                 baseline=decision["highest_passing"]["baseline"], indexed=decision["highest_passing"]["indexed"],
                 repeat_passes=repeat["passed"], repeat_p95=f'{repeat["median_p95_ms"]:.0f}',
                 fresh_missed=sum(r["precrash_timeouts"] for r in fresh["faults"]["trials"]),

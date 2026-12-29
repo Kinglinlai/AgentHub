@@ -21,6 +21,7 @@ def main():
     sem.add_argument("--fetch", action="store_true", help="download missing pinned MiniLM files")
     commands.add_parser("queues", help="run the v2 queue simulation on validation and freeze the protocol")
     commands.add_parser("evaluate-v2", help="run the frozen week 5 queue and GSM8K transfer evaluations")
+    commands.add_parser("baselines", help="compare prompt-free schedulers on original and fresh traffic")
     commands.add_parser("replay-v2", help="check named HTTP replay against week 5 virtual traces")
     commands.add_parser("fixture", help="run ten synthetic requests and reconcile the SQLite event trace")
     commands.add_parser("showcase", help="build the standalone v2 case study from published measurements")
@@ -71,7 +72,7 @@ def main():
     if args.command == "demo":
         from .demo.monitor import demo
         return demo(root, args.runs, args.control)
-    v2 = ("pools", "semantics", "queues", "evaluate-v2", "replay-v2", "faults-v2")
+    v2 = ("pools", "semantics", "queues", "evaluate-v2", "baselines", "replay-v2", "faults-v2")
     if args.command in ("study", "develop", *v2):
         for variable in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS"):
             os.environ[variable] = "1"
@@ -85,6 +86,9 @@ def main():
             ids = config["cpu_ids"]
             process.cpu_affinity(ids if set(ids) <= set(allowed) else allowed[:4])
         try:
+            if args.command == "baselines":
+                from .experiments.benchmark import run
+                return run(root)
             if args.command == "replay-v2":
                 from .load.parity import run
                 return run(root)

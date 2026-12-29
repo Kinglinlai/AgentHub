@@ -13,6 +13,7 @@ section{padding:40px 0;border-top:1px solid var(--rule)}.tag{color:var(--green)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fill{transition:none}}@media print{body{background:#fff;print-color-adjust:exact}section,.panel,.hero{break-inside:avoid}nav,details{display:none}.hero{padding:22px;grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr 1fr}h1{font-size:32px}h2{font-size:26px}.panel{padding:6px}td,th{padding:4px;font-size:11px}}
 .switch{display:flex;gap:4px;background:#eff3ef;padding:4px;border-radius:9px;margin:6px 10px 2px}.switch button{flex:1;padding:7px 4px;font:600 14px "Segoe UI",Arial,sans-serif;border:0;cursor:pointer;color:var(--muted);background:transparent;border-radius:6px}.switch button[aria-pressed=true]{background:#0e534d;color:white}
 .footnote{max-width:100%}
+.followup{margin:0 0 30px}.followup details{margin-top:8px}.followup tbody tr:nth-child(even){color:inherit;font-weight:400}.followup tbody th{font-weight:600}
 @media(max-width:420px){body>header{flex-wrap:wrap;gap:9px;padding:13px 0}nav{width:100%;justify-content:space-between;font-size:14px}.scenario select{font-size:13px}.hero{grid-template-columns:minmax(0,1fr)}.score{flex-wrap:wrap}}
 </style>
 </head>
@@ -38,6 +39,16 @@ section{padding:40px 0;border-top:1px solid var(--rule)}.tag{color:var(--green)}
 </div>
 </div>
 <p class="fine footnote">Each scenario pairs 30 traffic streams on the same 2,150 previously evaluated prompts. The 95% interval resamples traffic streams. The primary case uses 10 requests/s, two slots per model and a 100 ms cancellation delay. Other scenarios change one condition.</p>
+<div class="note followup">
+<h3>Can a lookup table do as well?</h3>
+<p>We tested 13 rules that ignore prompt content. The strongest on the original traffic used the fraction of past answers that were correct within the time left after waiting. On 30 fresh traffic streams at 10 requests/s, the trained router scored <strong>$fresh_router% versus $lookup%</strong> for that rule. The difference of $lookup_delta percentage points meant about $extra_answers extra correct answers by the deadline per 2,150 requests.</p>
+<details><summary>Where the lookup wins · See nine fresh comparisons</summary>
+<p>At 20 requests/s or one slot per model, the lookup won. In bursts of ten, the interval included zero. Only the 10 requests/s comparison with the original capacity was primary.</p>
+<div class="scroll"><table aria-label="Trained router versus historical lookup on fresh simulated traffic">
+<thead><tr><th>Traffic or capacity</th><th>Trained</th><th>Lookup</th><th>Gain (pp)</th><th>95% interval (pp)</th></tr></thead>
+<tbody>$comparison_rows</tbody></table></div>
+<p>The paired intervals resample traffic streams on the same recorded prompts. All policies shared the deadline, credit cap and simulated processing allowance.</p>
+</details></div>
 <section id="models"><div class="tag">02 &nbsp; / &nbsp; Recorded model outcomes</div>
 <h2>Where does a premium call help?</h2>
 <p>Two logistic regressions estimated on-time correctness for Gemma and Llama. The router ranked upgrades by the difference in their predictions and reserved one credit per remaining request. The next experiment added choices within each price tier.</p>

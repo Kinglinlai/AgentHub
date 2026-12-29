@@ -94,3 +94,7 @@ The first report export failed while serializing a NumPy timeout count. Converti
 As an additional check, the first and last seed of every scenario and policy were replayed with event traces, covering 116,100 submissions. All 54 runs agreed with the ledger. Full decision traces also reproduced all 120 transfer runs and the first five transfer bootstrap draws.
 
 [Input, timing and output hashes](week5/receipt.json) · [Evaluation code](../../src/agenthub/experiments/locked_eval.py) · [Transfer code](../../src/agenthub/experiments/transfer.py) · [Regression checks](../../tests/test_locked_eval.py)
+
+## Follow-up with stronger controls
+
+The [additional benchmarks](BASELINES.md) reproduced all 90 primary runs and compared 13 prompt-free alternatives. The historical deadline lookup scored 54.72% on the original traffic, ahead of least-loaded at 48.50%. On 30 fresh traffic pairs the trained router scored 58.13% versus 54.57% for that lookup, a gain of **3.56 points** (95% interval +3.17 to +3.94). The lookup won at 20 requests/s and with one slot per model. This separate experiment leaves the locked week 5 decision and ledgers intact.
